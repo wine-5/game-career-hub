@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-27T11:45:24.270Z",
+  "updatedAt": "2026-12-06T03:30:25.760Z",
   "companies": {
     "8ing": [
       {
@@ -431,23 +431,6 @@
         "name": "Go",
         "kind": "lang",
         "sourceUrl": "https://www.cyberagent.co.jp/careers/students/tech/internship/"
-      }
-    ],
-    "dico4u": [
-      {
-        "name": "Unreal Engine",
-        "kind": "engine",
-        "sourceUrl": "https://www.dico4u.com/careers-engineertraining"
-      },
-      {
-        "name": "Unity",
-        "kind": "engine",
-        "sourceUrl": "https://www.dico4u.com/careers-engineertraining"
-      },
-      {
-        "name": "C#",
-        "kind": "lang",
-        "sourceUrl": "https://www.dico4u.com/careers-engineertraining"
       }
     ],
     "digisite-g": [
@@ -1256,13 +1239,6 @@
         "sourceUrl": "https://one-or-eight.co.jp/recruit/entry_newgraduatelist.html"
       }
     ],
-    "orca-inc": [
-      {
-        "name": "C++",
-        "kind": "lang",
-        "sourceUrl": "https://www.orca-inc.co.jp/wp/recruit/entry/"
-      }
-    ],
     "pascal": [
       {
         "name": "Unreal Engine",
@@ -1475,38 +1451,6 @@
         "name": "Unity",
         "kind": "engine",
         "sourceUrl": "http://www.raylinestudio.co.jp/graduates2025/"
-      }
-    ],
-    "rengame": [
-      {
-        "name": "Unreal Engine",
-        "kind": "engine",
-        "sourceUrl": "https://rengame.co.jp/recruit/"
-      },
-      {
-        "name": "Unity",
-        "kind": "engine",
-        "sourceUrl": "https://rengame.co.jp/recruit/"
-      },
-      {
-        "name": "C++",
-        "kind": "lang",
-        "sourceUrl": "https://rengame.co.jp/recruit/"
-      },
-      {
-        "name": "C#",
-        "kind": "lang",
-        "sourceUrl": "https://rengame.co.jp/recruit/"
-      },
-      {
-        "name": "HLSL",
-        "kind": "gfx",
-        "sourceUrl": "https://rengame.co.jp/recruit/"
-      },
-      {
-        "name": "DirectX",
-        "kind": "gfx",
-        "sourceUrl": "https://rengame.co.jp/recruit/"
       }
     ],
     "sas-sakata": [
@@ -2036,11 +1980,38 @@
         "sourceUrl": "https://www.zuiki-recruit.com/new-graduate/"
       }
     ],
-    "lunch-inc": [
+    "astro-production": [
+      {
+        "name": "Unreal Engine",
+        "kind": "engine",
+        "sourceUrl": "https://astropro.co.jp/recruitment/"
+      },
       {
         "name": "Unity",
         "kind": "engine",
-        "sourceUrl": "https://lunch-inc.jp/blog/freshers-interview-2026/"
+        "sourceUrl": "https://astropro.co.jp/recruitment/"
+      },
+      {
+        "name": "自社エンジン",
+        "kind": "engine",
+        "sourceUrl": "https://astropro.co.jp/recruitment/"
+      },
+      {
+        "name": "C++",
+        "kind": "lang",
+        "sourceUrl": "https://astropro.co.jp/recruitment/"
+      },
+      {
+        "name": "C#",
+        "kind": "lang",
+        "sourceUrl": "https://astropro.co.jp/recruitment/"
+      }
+    ],
+    "cri-mw": [
+      {
+        "name": "C++",
+        "kind": "lang",
+        "sourceUrl": "https://recruit.cri-mw.co.jp/parttime/cid4024.html"
       }
     ]
   }
