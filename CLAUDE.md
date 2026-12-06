@@ -24,6 +24,7 @@
    - `git add public/data/jobs.json data/state.json` だけ
    - メッセージ例: `chore: 募集データを更新（3社）`
    - `git push origin main`。push すると Actions が GitHub Pages に公開する（1〜2 分）
+   - push したら `gh run list` で CI を確かめ、**失敗していたら成功するまでやり直す**（`gh run rerun <id>`。権限が無いと言われたら `git commit --allow-empty -m "chore: 公開をやり直す"` を push する）。公開の段は GitHub 側の一時的な不具合で落ちることがあり、ワークフローでも 2 回まで自動でやり直す
 7. 報告（短く）:
    - 変化のあった会社と、新しく見つかった募集（apply の出力を使う）
    - 7 日以内に締切の募集
