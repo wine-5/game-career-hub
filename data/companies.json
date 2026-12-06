@@ -846,6 +846,7 @@
     {"id":"epicgames","name":"Epic Games Japan","tags":["開発会社"],"url":"https://www.epicgames.com/site/ja/about","site":"https://www.epicgames.com/","enabled":false,"locations":["神奈川"],"note":"公式サイトを自動で読めない（robots.txt の禁止や拒否など）"},
     {"id":"pearlabyss","name":"パールアビスジャパン","tags":["開発会社"],"url":"https://www.pearlabyss.com/ja-JP","site":"https://www.pearlabyss.com/","enabled":false,"locations":["東京"],"logo":"logos/pearlabyss.ico","links":{"philosophy":"https://www.pearlabyss.com/Company/About"},"note":"日本での新卒・インターンの募集ページが見当たらない"},
     {"id":"505games","name":"505 Games Japan","tags":["開発会社"],"url":"https://careersat505games.com/","site":"https://505games.com/","enabled":false,"locations":["東京"],"note":"新卒・インターンの募集が見当たらない（中途採用のみの可能性）","logo":"logos/505games.jpg","links":{}},
-    {"id":"semo","name":"SEモバイル・アンド・オンライン","tags":["開発会社"],"url":"https://www.semo.co.jp/recruit/","site":"https://www.semo.co.jp/","enabled":false,"locations":["東京"],"note":"新卒・インターンの募集が見当たらない（中途採用のみの可能性）","logo":"logos/semo.png","links":{}}
+    {"id":"semo","name":"SEモバイル・アンド・オンライン","tags":["開発会社"],"url":"https://www.semo.co.jp/recruit/","site":"https://www.semo.co.jp/","enabled":false,"locations":["東京"],"note":"新卒・インターンの募集が見当たらない（中途採用のみの可能性）","logo":"logos/semo.png","links":{}},
+    {"id":"astro-production","name":"Astro Production","tags":["開発会社"],"url":"https://astropro.co.jp/recruitment/","site":"https://astropro.co.jp/","enabled":true,"locations":["東京","大阪"],"links":{"newgrad":"https://astropro.co.jp/recruitment/","philosophy":"https://astropro.co.jp/company/#:~:text=Philosophy%20%E2%80%93%20%E4%BC%81%E6%A5%AD%E7%90%86%E5%BF%B5"},"logo":"logos/astro-production.png"}
   ]
 }

@@ -24792,6 +24792,30 @@
         "東京"
       ],
       "site": "https://www.semo.co.jp/"
+    },
+    {
+      "lastChecked": null,
+      "lastChanged": null,
+      "error": null,
+      "digest": "",
+      "openings": [],
+      "id": "astro-production",
+      "name": "Astro Production",
+      "tags": [
+        "開発会社"
+      ],
+      "url": "https://astropro.co.jp/recruitment/",
+      "enabled": true,
+      "links": {
+        "newgrad": "https://astropro.co.jp/recruitment/",
+        "philosophy": "https://astropro.co.jp/company/#:~:text=Philosophy%20%E2%80%93%20%E4%BC%81%E6%A5%AD%E7%90%86%E5%BF%B5"
+      },
+      "logo": "logos/astro-production.png",
+      "locations": [
+        "東京",
+        "大阪"
+      ],
+      "site": "https://astropro.co.jp/"
     }
   ],
   "targetGraduationYear": 2028,
