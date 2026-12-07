@@ -630,3 +630,9 @@ p { margin: 0; }
 .rail__roles { display: flex; flex-wrap: wrap; gap: 2px 8px; margin-top: 2px; }
 .rail__role { display: inline-flex; align-items: center; gap: 4px; font-size: 10.5px; color: var(--text-3); }
 .rail__role::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: var(--role); }
+.rail__round { font-size: 11px; color: var(--c-warn); }
+.card__round { font-size: 11px; font-weight: 700; margin-right: 4px; color: var(--text-2); }
+.rounds { display: flex; flex-wrap: wrap; gap: 4px 6px; }
+.rounds__item { font-size: 12px; padding: 1px 6px; border-radius: 4px; background: var(--surface-2, #f1f3f5); }
+.rounds__item.is-past { opacity: .45; text-decoration: line-through; }
+.rounds__item.is-next { font-weight: 700; outline: 1px solid var(--c-warn); }

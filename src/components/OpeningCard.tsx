@@ -1,7 +1,7 @@
 import type { CSSProperties } from "react";
 import type { CompanyResult, Opening, Role } from "../types.ts";
 import { DESIGN_LABEL, FORMAT_LABEL, ROLE_LABEL, TYPE_LABEL } from "../types.ts";
-import { daysUntil, formatDate, isNewOpening, ROLE_COLOR, statusOf, STATUS_LABEL } from "../lib/util.ts";
+import { currentRound, daysUntil, formatDate, isNewOpening, ROLE_COLOR, statusOf, STATUS_LABEL } from "../lib/util.ts";
 import { useAuth } from "../lib/auth.tsx";
 import { Icon } from "./Icon.tsx";
 import { CompanyLogo } from "./CompanyLogo.tsx";
@@ -31,11 +31,13 @@ export function OpeningCard({ o, company, role = "all", lastRun }: { o: Opening;
 
   // 分かっている項目だけを並べる（空欄の「—」を並べない）
   const meta: { label: string; value: React.ReactNode; wide?: boolean }[] = [];
+  const round = currentRound(o);
   if (o.deadline)
     meta.push({
       label: "締切",
       value: (
         <>
+          {round && <span className="card__round">{round.label}</span>}
           {formatDate(o.deadline)}
           {left !== null && left >= 0 && (
             <span className={`countdown ${left <= 3 ? "is-hot" : left <= 7 ? "is-warm" : ""}`}>
@@ -43,6 +45,21 @@ export function OpeningCard({ o, company, role = "all", lastRun }: { o: Opening;
             </span>
           )}
         </>
+      ),
+    });
+  // 締切が何回かある時は全部の回を並べる（過ぎた回は薄く）
+  if (o.rounds && o.rounds.length > 1)
+    meta.push({
+      label: "締切の回",
+      wide: true,
+      value: (
+        <span className="rounds">
+          {o.rounds.map((r, i) => (
+            <span key={r.deadline} className={`rounds__item ${(daysUntil(r.deadline) ?? 0) < 0 ? "is-past" : ""} ${i === round?.index ? "is-next" : ""}`}>
+              {r.label} {formatDate(r.deadline)}
+            </span>
+          ))}
+        </span>
       ),
     });
   if (o.applyStart) meta.push({ label: "受付開始", value: formatDate(o.applyStart) });

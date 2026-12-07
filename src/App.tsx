@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useState } from "react";
 import type { CompanyResult, DesignKind, JobsData, Opening, Role } from "./types.ts";
 import { DESIGN_KINDS, ROLES } from "./types.ts";
-import { daysUntil, isNewOpening, openingInPref, sortPrefs, statusOf } from "./lib/util.ts";
+import { daysUntil, isNewOpening, openingInPref, sortPrefs, statusOf, withCurrentDeadline } from "./lib/util.ts";
 import { useAuth } from "./lib/auth.tsx";
 import { companyTargets, fold, score } from "./lib/search.ts";
 import { conditionKey, isConditionSort, matchConditions } from "./lib/conditions.ts";
@@ -70,7 +70,8 @@ export function App() {
   useEffect(() => {
     fetch(`${import.meta.env.BASE_URL}data/jobs.json`, { cache: "no-cache" })
       .then((r) => r.json() as Promise<JobsData>)
-      .then(setData)
+      // 締切が何回かある募集は、今日に合わせて次の回の締切にしておく
+      .then((d) => setData({ ...d, companies: d.companies.map((c) => ({ ...c, openings: c.openings.map(withCurrentDeadline) })) }))
       .catch(() => setLoadError(true));
   }, []);
 

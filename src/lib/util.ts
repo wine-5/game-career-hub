@@ -15,7 +15,22 @@ export function daysUntil(date: string): number | null {
   return Math.round((b - a) / 86_400_000);
 }
 
-export type Status = "open" | "upcoming" | "closed" | "unknown";
+/** 締切が何回かある募集の、今日以降でいちばん近い回（全部過ぎていれば最後の回） */
+export function currentRound(o: Opening): (NonNullable<Opening["rounds"]>[number] & { index: number }) | null {
+  if (!o.rounds?.length) return null;
+  const t = todayJst();
+  const i = o.rounds.findIndex((r) => r.deadline >= t);
+  const index = i < 0 ? o.rounds.length - 1 : i;
+  return { ...o.rounds[index], index };
+}
+
+/** 読み込んだ募集の締切を、今日に合わせて決め直す（回がある物は次の回の締切にする） */
+export function withCurrentDeadline(o: Opening): Opening {
+  const r = currentRound(o);
+  return r ? { ...o, deadline: r.deadline } : o;
+}
+
+export type Status ="open" | "upcoming" | "closed" | "unknown";
 export const STATUS_LABEL: Record<Status, string> = {
   open: "募集中",
   upcoming: "近日開始",

@@ -1,7 +1,7 @@
 import type { CSSProperties } from "react";
 import type { CompanyResult, Opening, Role } from "../types.ts";
 import { ROLE_LABEL } from "../types.ts";
-import { ROLE_COLOR, daysUntil, formatDate } from "../lib/util.ts";
+import { ROLE_COLOR, currentRound, daysUntil, formatDate } from "../lib/util.ts";
 import { Icon } from "./Icon.tsx";
 
 /** 30 日以内の締切を時系列で並べる（上で選んだ職種・条件で絞った募集だけ） */
@@ -36,6 +36,10 @@ export function DeadlineRail({ items, companies, role }: {
               <a className="rail__body" href={o.sourceUrl} target="_blank" rel="noopener noreferrer">
                 <span className="rail__company">{companies.get(o.companyId)?.name}</span>
                 <span className="rail__name">{o.title}</span>
+                {/* 締切が何回かある時は、何回目の締切かを出す */}
+                {o.rounds && o.rounds.length > 1 && (
+                  <span className="rail__round">{currentRound(o)?.label}の締切（全{o.rounds.length}回）</span>
+                )}
                 {/* 職種を選んでいない時は、どの職種の募集かを色の点で出す */}
                 {role === "all" && o.roles.length > 0 && (
                   <span className="rail__roles">
