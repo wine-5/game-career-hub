@@ -72,7 +72,20 @@ const SCHEMA = {
           },
           graduationYears: { type: "array", items: { type: "integer" } },
           applyStart: { type: "string", description: "YYYY-MM-DD。不明なら空文字" },
-          deadline: { type: "string", description: "YYYY-MM-DD。不明なら空文字" },
+          deadline: { type: "string", description: "YYYY-MM-DD。不明なら空文字。回があれば今日以降でいちばん近い回" },
+          rounds: {
+            type: "array",
+            description: "締切・提出期限が何回かある時の全部の回（日付の順）。1 回だけなら空配列",
+            items: {
+              type: "object",
+              properties: {
+                label: { type: "string", description: "ページの表記を短く（例: 第1回）" },
+                deadline: { type: "string", description: "YYYY-MM-DD" },
+              },
+              required: ["label", "deadline"],
+              additionalProperties: false,
+            },
+          },
           period: { type: "string", description: "開催期間・選考時期など。不明なら空文字" },
           format: { type: "string", enum: ["online", "onsite", "hybrid", "unknown"] },
           location: { type: "string", description: "開催地・勤務地。不明なら空文字" },

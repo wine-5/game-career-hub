@@ -5,7 +5,7 @@ import path from "node:path";
 import { fileURLToPath } from "node:url";
 import type { CompanyEntry, CompanyResult, JobsData, Opening } from "../src/types.ts";
 import { DESIGN_KINDS, FLOW_KINDS, ROLES, type DesignKind } from "../src/types.ts";
-import { fetchPage, isAllowed, pickSubpages, sleep, type FetchedPage } from "./fetch.ts";
+import { fetchPage, isAllowed, pickDeepLinks, pickSubpages, sleep, type FetchedPage } from "./fetch.ts";
 
 export const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 export const COMPANIES_FILE = path.join(ROOT, "data/companies.json");
@@ -17,7 +17,8 @@ export const SETTINGS_FILE = path.join(ROOT, "data/settings.json");
 export const WORK_DIR = path.join(ROOT, ".work");
 
 export const MAX_SUBPAGES = 4; // 入口ページから辿る下のページの数
-export const MAX_CHARS_PER_PAGE = 20_000; // 1 ページから整理に回す文字数の上限
+export const MAX_DEEP_PAGES = 8; // 下のページからさらに辿る、職種ごとの募集・応募の受付ページの数
+export const MAX_CHARS_PER_PAGE = 30_000; // 1 ページから整理に回す文字数の上限
 export const WAIT_MS = 1_500; // 同じサイトへの連続アクセスの間隔
 
 /** 会社ごとの「最後に整理した時のページの中身」の hash */
@@ -37,6 +38,7 @@ export interface ExtractedOpening {
   graduationYears: number[];
   applyStart: string;
   deadline: string;
+  rounds?: { label: string; deadline: string }[];
   period: string;
   format: Opening["format"];
   location: string;
@@ -133,15 +135,20 @@ export async function collectPages(startUrl: string, extra: string[] = []): Prom
   const subs = [...new Set([...extra, ...pickSubpages(start, MAX_SUBPAGES)])]
     .filter((u) => u !== start.url && u !== startUrl)
     .slice(0, MAX_SUBPAGES + extra.length);
-  for (const sub of subs) {
+  const tryFetch = async (u: string) => {
     await sleep(WAIT_MS);
     try {
-      if (!(await isAllowed(sub))) continue;
-      pages.push(await fetchPage(sub));
+      if (!(await isAllowed(u))) return;
+      const p = await fetchPage(u);
+      if (!pages.some((x) => x.url === p.url)) pages.push(p);
     } catch (e) {
-      console.warn(`    下のページを取れなかった ${sub}: ${(e as Error).message}`);
+      console.warn(`    下のページを取れなかった ${u}: ${(e as Error).message}`);
     }
-  }
+  };
+  for (const sub of subs) await tryFetch(sub);
+  // もう 1 段: 職種ごとの募集ページ・応募の受付サイト（締切の回が書かれていることが多い）
+  const done = new Set([startUrl, ...subs, ...pages.map((p) => p.url)]);
+  for (const deep of pickDeepLinks(pages, done, MAX_DEEP_PAGES)) await tryFetch(deep);
   return pages;
 }
 
@@ -190,6 +197,15 @@ export function validateExtracted(x: unknown): string[] {
       errs.push(`${at}.graduationYears は西暦の整数の配列にする`);
     for (const k of ["applyStart", "deadline"] as const)
       if (typeof o[k] !== "string" || !DATE.test(o[k])) errs.push(`${at}.${k} は YYYY-MM-DD か空文字にする: ${o[k]}`);
+    if (o.rounds !== undefined) {
+      if (!Array.isArray(o.rounds)) errs.push(`${at}.rounds は配列にする`);
+      else
+        o.rounds.forEach((r, j) => {
+          if (typeof r.label !== "string" || !r.label) errs.push(`${at}.rounds[${j}].label が無い`);
+          if (typeof r.deadline !== "string" || !/^\d{4}-\d{2}-\d{2}$/.test(r.deadline))
+            errs.push(`${at}.rounds[${j}].deadline は YYYY-MM-DD にする: ${r.deadline}`);
+        });
+    }
     for (const k of ["period", "location", "summary", "sourceUrl"] as const)
       if (typeof o[k] !== "string") errs.push(`${at}.${k} が文字列ではない`);
     if (!FORMATS.includes(o.format)) errs.push(`${at}.format が ${FORMATS.join("/")} のどれでもない: ${o.format}`);
@@ -205,6 +221,17 @@ export function validateExtracted(x: unknown): string[] {
     }
   });
   return errs;
+}
+
+/**
+ * 締切が何回かある募集は、回を日付の順に並べ、deadline を今日以降でいちばん近い回にする
+ * （全部過ぎていれば最後の回）。画面でも読み込む時に同じように決め直す。
+ */
+function withRounds(o: ExtractedOpening, today: string): Pick<Opening, "rounds" | "deadline"> {
+  const rounds = [...new Map((o.rounds ?? []).map((r) => [r.deadline, { label: r.label.trim(), deadline: r.deadline }])).values()]
+    .sort((a, b) => a.deadline.localeCompare(b.deadline));
+  if (rounds.length < 2) return { rounds: undefined, deadline: o.deadline || rounds[0]?.deadline || "" };
+  return { rounds, deadline: (rounds.find((r) => r.deadline >= today) ?? rounds.at(-1)!).deadline };
 }
 
 /**
@@ -242,6 +269,7 @@ export function mergeExtracted(
         o.designKinds?.length && o.roles.some((r) => r === "artist" || r === "effect")
           ? ([...new Set(o.designKinds)] as DesignKind[])
           : undefined,
+      ...withRounds(o, today),
       sourceUrl: pageUrls.has(o.sourceUrl) ? o.sourceUrl : result.url,
       // 流れの出典は読んだページの中の URL に限る（無ければ募集のページ）
       flowSourceUrl: o.flow?.length ? (o.flowSourceUrl && pageUrls.has(o.flowSourceUrl) ? o.flowSourceUrl : undefined) : undefined,

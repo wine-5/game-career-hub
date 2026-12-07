@@ -70,6 +70,14 @@ export interface FlowStep {
   roles?: Role[];
 }
 
+/** 何回かある締切の 1 回分 */
+export interface DeadlineRound {
+  /** ページの表記を短く（例:「第1回」「一次締切」） */
+  label: string;
+  /** YYYY-MM-DD */
+  deadline: string;
+}
+
 export interface Opening {
   /** 会社 ID と題名から作る安定した ID（お気に入りのキー） */
   id: string;
@@ -83,7 +91,10 @@ export interface Opening {
   graduationYears: number[];
   /** YYYY-MM-DD。空文字は不明 */
   applyStart: string;
+  /** YYYY-MM-DD。締切が何回かある時は、今日以降でいちばん近い回（画面で読み込む時に決め直す） */
   deadline: string;
+  /** 締切が何回かある時（「第1回 12/13・第2回 12/27」など）の各回。ページに書かれている時だけ */
+  rounds?: DeadlineRound[];
   /** 開催・選考の期間などの自由記述 */
   period: string;
   format: WorkFormat;

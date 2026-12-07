@@ -118,4 +118,52 @@ export function pickSubpages(page: FetchedPage, max: number): string[] {
     .map(([u]) => u);
 }
 
-export const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms));
+/** 会社が使う応募の受付サイト（ATS）。職種ごとの募集ページ・締切の回はここに書かれていることが多い */
+const ATS_HOSTS =
+  /(^|\.)(snar\.jp|hrmos\.co|herp\.careers|i-webs\.jp|i-web\.jpn\.com|axol\.jp|talentio\.com|jobcan\.jp|lever\.co|greenhouse\.io|smartrecruiters\.com|workable\.com|recruiterbox\.com|e2r\.jp|miws\.jp|saiyo\.page|jposting\.net|airwork\.net|en-gage\.net|ashbyhq\.com|teamtailor\.com|n-ats\.hrmos\.co|bizreach\.biz|recop\.jp|sonar-ats\.jp|job-gear\.jp)$/i;
+/** 規約で自動取得が禁止されている就活ナビサイトなど（辿らない） */
+const NAVI_HOSTS =
+  /(^|\.)(mynavi\.jp|rikunabi\.com|onecareer\.jp|gaishishukatsu\.com|offerbox\.jp|wantedly\.com|career-tasu\.jp|unistyleinc\.com|goodfind\.jp|labbase\.jp|type\.jp|doda\.jp|en-japan\.com|indeed\.com|levtech\.jp|supporterz\.jp|bizreach\.jp|green-japan\.com|cgworld\.jp|gamebiz\.jp)$/i;
+/** 社員インタビュー・ニュースなど、募集の日付が書かれていないページ */
+const NOT_OPENING = /interview|voice|people|member|staff|news|blog|column|topics|coworker|story|message|environment|benefit|welfare|privacy|policy|faq|company\/|about\/|ir\/|works\/|products?\//i;
+/** 職種名・卒業年など、職種ごとの募集ページらしい言葉 */
+const ROLE_WORDS =
+  /プログラマ|エンジニア|デザイナ|アーティスト|プランナ|ゲームデザイナ|エフェクト|アニメーター|モデラ|ディレクタ|サウンド|企画|職種|募集要項|エントリー|応募|20\d\d|2[789]卒|新卒|インターン/i;
+
+/**
+ * 取ったページの中から、職種ごとの募集ページ・応募の受付ページ（締切の回が書かれていることが多い）を選ぶ。
+ * - 応募の受付サイト（ATS）は別のホストでも辿る
+ * - 同じホストは、職種名・募集の言葉が当たる物だけ
+ * - 就活ナビサイト・インタビュー・ニュースは辿らない
+ */
+export function pickDeepLinks(pages: FetchedPage[], done: Set<string>, max: number): string[] {
+  const scored = new Map<string, number>();
+  for (const page of pages) {
+    const host = new URL(page.url).host;
+    for (const l of page.links) {
+      if (SKIP.test(l.href) || done.has(l.href)) continue;
+      let u: URL;
+      try {
+        u = new URL(l.href);
+      } catch {
+        continue;
+      }
+      if (!/^https?:$/.test(u.protocol) || NAVI_HOSTS.test(u.host)) continue;
+      if (/中途|キャリア採用|career(?!.*(fresh|graduate|new))/i.test(l.text)) continue;
+      const ats = ATS_HOSTS.test(u.host);
+      if (!ats && (u.host !== host || NOT_OPENING.test(u.pathname))) continue;
+      let score = 0;
+      if (ats) score += 3;
+      if (ROLE_WORDS.test(l.text)) score += 2;
+      if (KEYWORDS.test(u.pathname + u.search)) score += 1;
+      if (!ats && score < 2) continue;
+      scored.set(u.toString(), Math.max(score, scored.get(u.toString()) ?? 0));
+    }
+  }
+  return [...scored.entries()]
+    .sort((a, b) => b[1] - a[1])
+    .slice(0, max)
+    .map(([u]) => u);
+}
+
+export const sleep =(ms: number) => new Promise((r) => setTimeout(r, ms));
