@@ -18,7 +18,7 @@
     "hash": "4f1eed7efbd97b9565c76f35a5e5e8084f8b4b59"
   },
   "a-tm": {
-    "hash": "190ad9796fe3009f7f067c5c7ee2b4d082901eef"
+    "hash": "ebeab16fe1abf83248ca59bdee0f57c7fc1bc1e3"
   },
   "accessgames": {
     "hash": "9ceb860d31962abe72b882416362d9f2757f1a32"
@@ -123,10 +123,10 @@
     "hash": "3e71168e37d0e9817e6d84f1cb3e439fc3eaf23e"
   },
   "creatures": {
-    "hash": "1ab3c077b3a925ea0a64b4660021fb43bd3a1264"
+    "hash": "d06c2584a3c0d19ed7695037dbd5f392ec5a4fb5"
   },
   "cri-mw": {
-    "hash": "ef83fd6eaa6196afe08cb78fd5239ba178b9dc63"
+    "hash": "916c30bef244d0c92ef1a4d2b587964c19ed1c74"
   },
   "cross-games": {
     "hash": "3a33ebfbfe1037cadf0bd3939be0f7fe9356c3e2"
@@ -141,7 +141,7 @@
     "hash": "94281ed7bbf1a57f7faa32705221615e85449ed3"
   },
   "cyberagent": {
-    "hash": "9805fe7a3c6bd467988f3ceb12a198c54970df3b"
+    "hash": "ff33fc61b6c25d37f661a584b5554d5323df8ce5"
   },
   "cybird": {
     "hash": "c2a888784b670a34d9d196c84ab65b28e235d0e7"
@@ -195,13 +195,13 @@
     "hash": "f6d056c7ae2e12eebc2a710164ef4a0e41166f83"
   },
   "fnl": {
-    "hash": "7728cf98bca14405f40fb4a11a511bbb73b17fa9"
+    "hash": "643eba0d236fc81ff88cb2c6aaed921b98b7b56c"
   },
   "freestyles": {
     "hash": "ebbf77023cb81da2bd77dd151b839b22ffebcc83"
   },
   "furyu": {
-    "hash": "69d831011834b7746e6c0d99fe552d0f3b3bda0e"
+    "hash": "55baaecbdcbbddbd241d413c6c5acb45647693db"
   },
   "g-angle": {
     "hash": "394b35c018b2c5d4f51290fa095e306610d04750"
@@ -216,13 +216,13 @@
     "hash": "10aeade0b3e8c5ab48ce4fb7034cb968ea661475"
   },
   "game-mba-international": {
-    "hash": "c6eabf423efb443345050883327b713181bebb76"
+    "hash": "24a88ca15c605fa3e085d2a2a999179f1577cdd3"
   },
   "games-aktsk": {
     "hash": "4d1e324b9b8c26aead6bb22b0b007c1fee115233"
   },
   "ganbarion": {
-    "hash": "960bdc46a6011a4c5d5a0ad94e1eef4af24bb7aa"
+    "hash": "ab72e24598f9e8d213eb28a1c9ca9cf756492351"
   },
   "gascoin": {
     "hash": "95b4cbf6c88c1dab5f9b2bc8e213651e9c463cdb"
@@ -240,7 +240,7 @@
     "hash": "8ff8a3f129394936177395a6611c1ab8d3f0299a"
   },
   "gemdrops": {
-    "hash": "0d06627dae3bb07c933a678cc26bc055e8deae8a"
+    "hash": "59ec66d5eb5648e0a37cd56f8cd7c2552a18a922"
   },
   "gendesign": {
     "hash": "e53e0c0bd1092966183edc02d6064edacd1f8255"
@@ -255,13 +255,13 @@
     "hash": "7d822ef432220a51241921e99d36d8669c6d372a"
   },
   "good-feel": {
-    "hash": "68b249ca319c567e116c4010b03daaa45fb97f4c"
+    "hash": "2846cc9f52404c4ac123e30d9b32f903ae10d0ae"
   },
   "grasshopper": {
     "hash": "b48a6eacf697e1394300f184587e7e6fe2ace2ef"
   },
   "gree": {
-    "hash": "300d280a33794a5a455be80c36eded3d5ee3e6da"
+    "hash": "d1ee4141e4a1f521d5cdee1117190feee54a438a"
   },
   "grenge": {
     "hash": "f6a5dfc28f17d119256237671a90f8474fee0b94"
@@ -288,16 +288,16 @@
     "hash": "a55767b58e877bff042912851aa11df643c9b55e"
   },
   "headlock": {
-    "hash": "14afda82244fa317e5a6b18e848cf9ac6622b773"
+    "hash": "9068b090ae88d1b7b88757b2220ba413f1786518"
   },
   "hexadrive": {
     "hash": "c78b10c63e7a4b3739c4a8a4cd25150d35f04de5"
   },
   "hike": {
-    "hash": "2de53086c8c9399d3af8815c270f27c99b92bf8e"
+    "hash": "2a2e3ae42ad1916f65c5c5e8f03778b0cd4ebd59"
   },
   "historia": {
-    "hash": "22925623604e7509a457a24ba78141eeaa12f49b"
+    "hash": "76b529697aa096d3cc59cf02616e325afa9e7cff"
   },
   "hit-point": {
     "hash": "f305e96a4b0d9ee68c940f50081cdc5f4100e904"
@@ -339,7 +339,7 @@
     "hash": "fa3aca7cae62cd86a3672dc9f108bd04b5bbcffc"
   },
   "kayac": {
-    "hash": "67daaabd59ca4217c4fcd41292bb1be9132e5d1c"
+    "hash": "426090ed566d1f7755e75a6f31f4746b3036998d"
   },
   "kayacpolaris": {
     "hash": "6f8e988ec1bc472269ca17dd802a3e371400b6fd"
@@ -348,7 +348,7 @@
     "hash": "f5ec88e76e1e059b5c2f1689a7d824076bc87070"
   },
   "keywordsstudios": {
-    "hash": "742159ba1a9d02a1ea6b5e4a19b775b3b8c9e68b"
+    "hash": "10df0af2e65510c51eb9e426e8edbb7f7fc54b7f"
   },
   "kingpawn": {
     "hash": "30d7c73a32da50e44a05f4f8e60e4ea6cbc6390c"
@@ -387,13 +387,13 @@
     "hash": "97e5930e79c2f3680cdf0708ba136ef676045546"
   },
   "logicalbeat": {
-    "hash": "e939efeb5371f8823bb4cda2d5b344fb87759256"
+    "hash": "7d7595472886ed45ba985817abbf68198609a49e"
   },
   "marioclub": {
     "hash": "2785dfe06d152c1faa62f6e02586a1042a825afb"
   },
   "marvelous": {
-    "hash": "7bc479fac0d9fbd4afbcc6267b2b385487d07a27"
+    "hash": "bbf8d404a06ed09cf0e9ac2bd14a77f4b7354f8c"
   },
   "masterpiece": {
     "hash": "0871ca630210925a5f9faa327817e47260d45d99"
@@ -402,7 +402,7 @@
     "hash": "bf015166b9dbb4051412c39312bf434bf5d812c0"
   },
   "mediamagic": {
-    "hash": "6e67b6327459e7d77f73e3667bc7cd4a3fa8c3b7"
+    "hash": "e554d9f7cba27965102ba4ca1afe1bf3b31a4649"
   },
   "metasight": {
     "hash": "e114c49f7486951ef99b48ab47c009bcae40913f"
@@ -420,7 +420,7 @@
     "hash": "8c87d70e4920cbd0b2b6d6f1f51ec0c99c889908"
   },
   "mixi": {
-    "hash": "5433a4a0985f581a010cad132a35fcb25844d14c"
+    "hash": "a8283f5ecc7f97bbdbb4d38c9fb41d331e7e32ec"
   },
   "mkitchen": {
     "hash": "6400cb6cccf6e3e4b30ad86627cbc4afa7494ed0"
@@ -429,7 +429,7 @@
     "hash": "2e089390434d64cdd18bb50876d0e7ca9cf1eb56"
   },
   "monolithsoft": {
-    "hash": "0c1d75be4534cf5525aabec8c5de843765889b79"
+    "hash": "f2f59589f207c9461e90661ea586e2c38f589c7f"
   },
   "mossjp": {
     "hash": "3562a14de6ff754ab645d98b8d58e3ced65413b9"
@@ -516,7 +516,7 @@
     "hash": "8085c04f1926332bceaec9bda66dd38de10e9ed3"
   },
   "rudel": {
-    "hash": "dd241efdd820eea8f4d50403dd583db4fa002c36"
+    "hash": "01b112e665936489614dcd93bfd8bbab996f67c0"
   },
   "safarigames": {
     "hash": "e92ee98c4ad2300e20b171e579467f0fa5b07a6a"
@@ -549,7 +549,7 @@
     "hash": "1fc7071cd63cd1490ec42e7b40d61bd314f0e2de"
   },
   "soft-gear": {
-    "hash": "e6f585d7aba3d89c0a0873ea190c5ef51b2d5cad"
+    "hash": "73c23d1ae11c83c41fc49251111c991cef047969"
   },
   "sonyinteractive": {
     "hash": "f98fd6a4aa4e526035df9b047e8e030a1f7d64e1"
@@ -597,7 +597,7 @@
     "hash": "841f6297bf6e821b1a02220eca3110885445c8b9"
   },
   "thinklogic": {
-    "hash": "fdd9dee0d4cc71852c02e3f07d354b2126ab1600"
+    "hash": "6b992fa97a4688aeaa8e6f9d6a660374fae240c2"
   },
   "three-rings": {
     "hash": "0c6d4e21f7ea4782fc893a4991ee6c14bacf3b5e"
@@ -633,7 +633,7 @@
     "hash": "2d3e81a4715dd1e11f0afe78adc27b959634ad1a"
   },
   "wfs": {
-    "hash": "b1b83671a61dee16fad60f81e4cedb100c1f09b5"
+    "hash": "ec2defc11f4e12e4dd8b1bd43ae32c1705a5a280"
   },
   "will-net": {
     "hash": "06af72dba54125de9c96819ab6ebb121d366982d"
@@ -645,13 +645,13 @@
     "hash": "b75310ee25f8ab14908d566053e5d009515aff54"
   },
   "wizardsoft": {
-    "hash": "9870c98da42c99ed125486cccc3061be6eaec534"
+    "hash": "2302162342eec938d4cdeff21c27f2aba9c6c014"
   },
   "wonderpla": {
     "hash": "a519877974a97824214ee810d21f65026e8324b2"
   },
   "xeen": {
-    "hash": "3c461b4f3facf233938318779df8405e52854310"
+    "hash": "99a278ed36e69d4ab73c74a2a04671be4374ca3f"
   },
   "yukes": {
     "hash": "c398073e43c45d740cf2006032c227b1c1597b60"
@@ -672,7 +672,7 @@
     "hash": "6fbbe50775db1a9f23fa5c0b0a2ba796a68008d2"
   },
   "cp-gree": {
-    "hash": "009bc5e9580abd7cc6e7ae6895f09cf2b3ac0b62"
+    "hash": "7c63a137150512ade78dcbd2d0c6451e23e9a31d"
   },
   "cygames": {
     "hash": "7e90b3834849660e671bdd120cc9e8b0b81ceb3a"
@@ -744,16 +744,16 @@
     "hash": "be72ffaa058e538343d8dcfcee86dc1de9063aea"
   },
   "katachi": {
-    "hash": "fff2acd8f2aaa617e7a1e0232f94a299e4a72266"
+    "hash": "ca3bf2e8203e3c2eaa212719c1d5fcc6268a68ef"
   },
   "live2d": {
     "hash": "5219562374e427f9befe25d46bd8a920cb465b0c"
   },
   "lunch-inc": {
-    "hash": "e1dec01ac906e148b3b5c6e8e3c4ce6a23c9c4a6"
+    "hash": "21669c81b179ea3bf47ee76683d2f1ce99c248d3"
   },
   "marza": {
-    "hash": "d55534712a341e4ddb43b4b5f8c061f9e5a8afdb"
+    "hash": "5bb07edd5b029dadfa8ef2fbc9a052b935bb104c"
   },
   "pla-neta": {
     "hash": "ed399b82b38672820fe14403d75e6d867388e7a4"
@@ -810,7 +810,7 @@
     "hash": "50b5fb1cd6964ec8604717900e9e1e495af23b7f"
   },
   "casting": {
-    "hash": "d1aa9a09f2df14e4f7471a26b6fab7a4c95070b7"
+    "hash": "983f4e6c68b669f82eace5da3af69549ef5381eb"
   },
   "charabans": {
     "hash": "ec3633b001651a675bd3b37f243eab4c569b7e1e"
