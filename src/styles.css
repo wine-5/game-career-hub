@@ -627,3 +627,6 @@ p { margin: 0; }
   background: var(--accent-soft); border: 1px solid color-mix(in srgb, var(--accent) 35%, var(--border)); font-size: 13.5px;
 }
 .new-banner .btn { margin-left: auto; }
+.rail__roles { display: flex; flex-wrap: wrap; gap: 2px 8px; margin-top: 2px; }
+.rail__role { display: inline-flex; align-items: center; gap: 4px; font-size: 10.5px; color: var(--text-3); }
+.rail__role::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: var(--role); }

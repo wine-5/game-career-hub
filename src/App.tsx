@@ -228,7 +228,7 @@ export function App() {
                   })}
                 </div>
               </div>
-              <DeadlineRail items={all} companies={companies} />
+              <DeadlineRail items={shown} companies={companies} role={role} />
             </div>
           </>
         )}
