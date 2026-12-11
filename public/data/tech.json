@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T03:30:25.760Z",
+  "updatedAt": "2026-12-11T14:58:55.802Z",
   "companies": {
     "8ing": [
       {
@@ -54,6 +54,11 @@
         "sourceUrl": "https://www.alvion.co.jp/recruit/"
       },
       {
+        "name": "自社エンジン",
+        "kind": "engine",
+        "sourceUrl": "https://recruit.jobcan.jp/alvion-group/show/b001/46550"
+      },
+      {
         "name": "C++",
         "kind": "lang",
         "sourceUrl": "https://www.alvion.co.jp/recruit/"
@@ -62,6 +67,21 @@
         "name": "C#",
         "kind": "lang",
         "sourceUrl": "https://www.alvion.co.jp/recruit/"
+      },
+      {
+        "name": "Python",
+        "kind": "lang",
+        "sourceUrl": "https://recruit.jobcan.jp/alvion-group/show/b001/46939"
+      },
+      {
+        "name": "JavaScript",
+        "kind": "lang",
+        "sourceUrl": "https://recruit.jobcan.jp/alvion-group/show/b001/46551"
+      },
+      {
+        "name": "Vulkan",
+        "kind": "gfx",
+        "sourceUrl": "https://recruit.jobcan.jp/alvion-group/show/b001/46550"
       }
     ],
     "amzy": [
@@ -428,6 +448,11 @@
     ],
     "cyberagent": [
       {
+        "name": "Kotlin",
+        "kind": "lang",
+        "sourceUrl": "https://www.cyberagent.co.jp/careers/students/event/"
+      },
+      {
         "name": "Go",
         "kind": "lang",
         "sourceUrl": "https://www.cyberagent.co.jp/careers/students/tech/internship/"
@@ -453,6 +478,11 @@
       }
     ],
     "donuts": [
+      {
+        "name": "Unity",
+        "kind": "engine",
+        "sourceUrl": "https://recruit.jobcan.jp/donuts/job_offers/2280404"
+      },
       {
         "name": "C#",
         "kind": "lang",
@@ -726,6 +756,16 @@
       }
     ],
     "headlock": [
+      {
+        "name": "Unreal Engine",
+        "kind": "engine",
+        "sourceUrl": "https://headlock.jp/recruit/talk03/"
+      },
+      {
+        "name": "Unity",
+        "kind": "engine",
+        "sourceUrl": "https://headlock.jp/recruit/player05/"
+      },
       {
         "name": "C++",
         "kind": "lang",
@@ -1108,6 +1148,11 @@
       }
     ],
     "matrixsoft": [
+      {
+        "name": "Unreal Engine",
+        "kind": "engine",
+        "sourceUrl": "https://www.matrixsoft.co.jp/recruit-list/2263/"
+      },
       {
         "name": "Unity",
         "kind": "engine",
@@ -1610,6 +1655,16 @@
         "name": "C#",
         "kind": "lang",
         "sourceUrl": "https://www.soft-gear.co.jp/recruit/"
+      },
+      {
+        "name": "Java",
+        "kind": "lang",
+        "sourceUrl": "https://recruit.jobcan.jp/soft-gear/job_offers/2052219"
+      },
+      {
+        "name": "Kotlin",
+        "kind": "lang",
+        "sourceUrl": "https://recruit.jobcan.jp/soft-gear/job_offers/2052219"
       }
     ],
     "sowhat-inc": [
@@ -1700,6 +1755,11 @@
       }
     ],
     "studio51": [
+      {
+        "name": "Unreal Engine",
+        "kind": "engine",
+        "sourceUrl": "https://studio51.co.jp/recruit/2204/"
+      },
       {
         "name": "Unity",
         "kind": "engine",
@@ -2012,6 +2072,488 @@
         "name": "C++",
         "kind": "lang",
         "sourceUrl": "https://recruit.cri-mw.co.jp/parttime/cid4024.html"
+      }
+    ],
+    "10antz": [
+      {
+        "name": "Unity",
+        "kind": "engine",
+        "sourceUrl": "https://herp.careers/v1/tenantz/H7oHadMbHhgI"
+      },
+      {
+        "name": "Python",
+        "kind": "lang",
+        "sourceUrl": "https://herp.careers/v1/tenantz/rbwHzbDAdmat"
+      },
+      {
+        "name": "Go",
+        "kind": "lang",
+        "sourceUrl": "https://herp.careers/v1/tenantz/rbwHzbDAdmat"
+      }
+    ],
+    "a-lim": [
+      {
+        "name": "Unity",
+        "kind": "engine",
+        "sourceUrl": "https://www.a-lim.co.jp/recruitspecial/creatorsfile-04"
+      }
+    ],
+    "a-tm": [
+      {
+        "name": "Unreal Engine",
+        "kind": "engine",
+        "sourceUrl": "https://www.a-tm.co.jp/recruit/requirements/career/entertainment-artdirector/"
+      },
+      {
+        "name": "Unity",
+        "kind": "engine",
+        "sourceUrl": "https://www.a-tm.co.jp/recruit/requirements/career/entertainment-clientside-engineer/"
+      },
+      {
+        "name": "Cocos2d-x",
+        "kind": "engine",
+        "sourceUrl": "https://www.a-tm.co.jp/recruit/requirements/career/entertainment-clientside-engineer/"
+      },
+      {
+        "name": "C++",
+        "kind": "lang",
+        "sourceUrl": "https://www.a-tm.co.jp/recruit/requirements/career/entertainment-serverside-engineer/"
+      },
+      {
+        "name": "C#",
+        "kind": "lang",
+        "sourceUrl": "https://www.a-tm.co.jp/recruit/requirements/career/entertainment-serverside-engineer/"
+      },
+      {
+        "name": "Python",
+        "kind": "lang",
+        "sourceUrl": "https://www.a-tm.co.jp/recruit/requirements/career/entertainment-3dcgdesignermodel/"
+      },
+      {
+        "name": "JavaScript",
+        "kind": "lang",
+        "sourceUrl": "https://www.a-tm.co.jp/recruit/requirements/career/entertainment-clientside-engineer/"
+      },
+      {
+        "name": "Java",
+        "kind": "lang",
+        "sourceUrl": "https://www.a-tm.co.jp/recruit/requirements/career/entertainment-serverside-engineer/"
+      },
+      {
+        "name": "Lua",
+        "kind": "lang",
+        "sourceUrl": "https://www.a-tm.co.jp/recruit/requirements/career/entertainment-clientside-engineer/"
+      }
+    ],
+    "artdink": [
+      {
+        "name": "Unreal Engine",
+        "kind": "engine",
+        "sourceUrl": "https://www.artdink.co.jp/recruit/outline/rookie-program/"
+      },
+      {
+        "name": "Unity",
+        "kind": "engine",
+        "sourceUrl": "https://www.artdink.co.jp/recruit/outline/rookie-program/"
+      },
+      {
+        "name": "C++",
+        "kind": "lang",
+        "sourceUrl": "https://www.artdink.co.jp/recruit/outline/rookie-program/"
+      },
+      {
+        "name": "C#",
+        "kind": "lang",
+        "sourceUrl": "https://www.artdink.co.jp/recruit/outline/rookie-program/"
+      },
+      {
+        "name": "Python",
+        "kind": "lang",
+        "sourceUrl": "https://www.artdink.co.jp/recruit/outline/career-program/"
+      }
+    ],
+    "atlus": [
+      {
+        "name": "Unreal Engine",
+        "kind": "engine",
+        "sourceUrl": "https://atlus-recruit.snar.jp/index.aspx?id=gSpTbKRJvww"
+      }
+    ],
+    "bandai-namco-studios": [
+      {
+        "name": "C++",
+        "kind": "lang",
+        "sourceUrl": "https://bandainamcostudios.snar.jp/jobboard/detail.aspx?id=OU-4of7dvDuy9BGLvRtDXQ"
+      },
+      {
+        "name": "C#",
+        "kind": "lang",
+        "sourceUrl": "https://bandainamcostudios.snar.jp/jobboard/detail.aspx?id=OU-4of7dvDuy9BGLvRtDXQ"
+      }
+    ],
+    "colorfulpalette": [
+      {
+        "name": "Unreal Engine",
+        "kind": "engine",
+        "sourceUrl": "https://hrmos.co/pages/colorfulpalette/jobs?category=1932712002867236865"
+      },
+      {
+        "name": "Unity",
+        "kind": "engine",
+        "sourceUrl": "https://hrmos.co/pages/colorfulpalette/jobs?category=1932712002867236865"
+      },
+      {
+        "name": "C++",
+        "kind": "lang",
+        "sourceUrl": "https://hrmos.co/pages/colorfulpalette/jobs?category=1932712002867236865"
+      },
+      {
+        "name": "C#",
+        "kind": "lang",
+        "sourceUrl": "https://hrmos.co/pages/colorfulpalette/jobs?category=1932712002867236865"
+      },
+      {
+        "name": "Python",
+        "kind": "lang",
+        "sourceUrl": "https://hrmos.co/pages/colorfulpalette/jobs?category=1932712002867236865"
+      },
+      {
+        "name": "Java",
+        "kind": "lang",
+        "sourceUrl": "https://hrmos.co/pages/colorfulpalette/jobs/BD-96-01a"
+      },
+      {
+        "name": "HLSL",
+        "kind": "gfx",
+        "sourceUrl": "https://hrmos.co/pages/colorfulpalette/jobs?category=1932712002867236865"
+      },
+      {
+        "name": "GLSL",
+        "kind": "gfx",
+        "sourceUrl": "https://hrmos.co/pages/colorfulpalette/jobs?category=1932712002867236865"
+      },
+      {
+        "name": "DirectX",
+        "kind": "gfx",
+        "sourceUrl": "https://hrmos.co/pages/colorfulpalette/jobs?category=1932712002867236865"
+      },
+      {
+        "name": "Vulkan",
+        "kind": "gfx",
+        "sourceUrl": "https://hrmos.co/pages/colorfulpalette/jobs?category=1932712002867236865"
+      }
+    ],
+    "dena": [
+      {
+        "name": "Unity",
+        "kind": "engine",
+        "sourceUrl": "https://herp.careers/v1/denacareer/requisition-groups/4b15cc79-1ddd-4b96-b253-ba6ae21acfc8"
+      },
+      {
+        "name": "C#",
+        "kind": "lang",
+        "sourceUrl": "https://herp.careers/v1/denacareer/requisition-groups/8dae8bb0-4433-4fc7-bdbe-907beddff680"
+      },
+      {
+        "name": "Python",
+        "kind": "lang",
+        "sourceUrl": "https://herp.careers/v1/denacareer/requisition-groups/4b15cc79-1ddd-4b96-b253-ba6ae21acfc8"
+      },
+      {
+        "name": "TypeScript",
+        "kind": "lang",
+        "sourceUrl": "https://herp.careers/v1/denacareer/requisition-groups/c1d7a96e-69fd-4a63-94dd-5665ae6e80af"
+      }
+    ],
+    "enish": [
+      {
+        "name": "JavaScript",
+        "kind": "lang",
+        "sourceUrl": "https://hrmos.co/privacypolicy/"
+      }
+    ],
+    "ensapia": [
+      {
+        "name": "Unreal Engine",
+        "kind": "engine",
+        "sourceUrl": "https://herp.careers/v1/ensapia/requisition-groups/69ccca5b-17e7-4f42-a467-551eb0ee5a2b"
+      },
+      {
+        "name": "Unity",
+        "kind": "engine",
+        "sourceUrl": "https://herp.careers/v1/ensapia/requisition-groups/69ccca5b-17e7-4f42-a467-551eb0ee5a2b"
+      },
+      {
+        "name": "Python",
+        "kind": "lang",
+        "sourceUrl": "https://herp.careers/v1/ensapia/requisition-groups/c2451cf8-481b-48c3-80d7-16a58f57608c"
+      },
+      {
+        "name": "TypeScript",
+        "kind": "lang",
+        "sourceUrl": "https://herp.careers/v1/ensapia/requisition-groups/c2451cf8-481b-48c3-80d7-16a58f57608c"
+      },
+      {
+        "name": "JavaScript",
+        "kind": "lang",
+        "sourceUrl": "https://herp.careers/v1/ensapia/requisition-groups/c2451cf8-481b-48c3-80d7-16a58f57608c"
+      },
+      {
+        "name": "Java",
+        "kind": "lang",
+        "sourceUrl": "https://herp.careers/v1/ensapia/requisition-groups/c2451cf8-481b-48c3-80d7-16a58f57608c"
+      },
+      {
+        "name": "Kotlin",
+        "kind": "lang",
+        "sourceUrl": "https://herp.careers/v1/ensapia/requisition-groups/c2451cf8-481b-48c3-80d7-16a58f57608c"
+      },
+      {
+        "name": "Go",
+        "kind": "lang",
+        "sourceUrl": "https://herp.careers/v1/ensapia/requisition-groups/c2451cf8-481b-48c3-80d7-16a58f57608c"
+      }
+    ],
+    "game-freak": [
+      {
+        "name": "自社エンジン",
+        "kind": "engine",
+        "sourceUrl": "https://www.gamefreak.co.jp/recruit/crosstalk-planner/"
+      },
+      {
+        "name": "C++",
+        "kind": "lang",
+        "sourceUrl": "https://www.gamefreak.co.jp/recruit/work/"
+      },
+      {
+        "name": "C#",
+        "kind": "lang",
+        "sourceUrl": "https://www.gamefreak.co.jp/recruit/work/"
+      }
+    ],
+    "gungho": [
+      {
+        "name": "Unreal Engine",
+        "kind": "engine",
+        "sourceUrl": "https://hrmos.co/pages/gungho/jobs"
+      },
+      {
+        "name": "Unity",
+        "kind": "engine",
+        "sourceUrl": "https://hrmos.co/pages/gungho/jobs"
+      }
+    ],
+    "hike": [
+      {
+        "name": "JavaScript",
+        "kind": "lang",
+        "sourceUrl": "https://recruit.hike.inc/recruit/web%e3%82%b7%e3%82%b9%e3%83%86%e3%83%a0%e3%83%87%e3%82%a3%e3%83%ac%e3%82%af%e3%82%bf%e3%83%bc/"
+      }
+    ],
+    "lasengle": [
+      {
+        "name": "Unreal Engine",
+        "kind": "engine",
+        "sourceUrl": "https://hrmos.co/pages/lasengle/jobs"
+      },
+      {
+        "name": "Unity",
+        "kind": "engine",
+        "sourceUrl": "https://hrmos.co/pages/lasengle/jobs"
+      },
+      {
+        "name": "C++",
+        "kind": "lang",
+        "sourceUrl": "https://hrmos.co/pages/lasengle/jobs"
+      },
+      {
+        "name": "C#",
+        "kind": "lang",
+        "sourceUrl": "https://hrmos.co/pages/lasengle/jobs"
+      },
+      {
+        "name": "Python",
+        "kind": "lang",
+        "sourceUrl": "https://hrmos.co/pages/lasengle/jobs"
+      },
+      {
+        "name": "TypeScript",
+        "kind": "lang",
+        "sourceUrl": "https://hrmos.co/pages/lasengle/jobs"
+      },
+      {
+        "name": "JavaScript",
+        "kind": "lang",
+        "sourceUrl": "https://hrmos.co/privacypolicy/"
+      },
+      {
+        "name": "Java",
+        "kind": "lang",
+        "sourceUrl": "https://hrmos.co/pages/lasengle/jobs"
+      }
+    ],
+    "live2d": [
+      {
+        "name": "Unreal Engine",
+        "kind": "engine",
+        "sourceUrl": "https://hrmos.co/pages/live2d/jobs/1100001"
+      },
+      {
+        "name": "Unity",
+        "kind": "engine",
+        "sourceUrl": "https://hrmos.co/pages/live2d/jobs/1100001"
+      },
+      {
+        "name": "C++",
+        "kind": "lang",
+        "sourceUrl": "https://hrmos.co/pages/live2d/jobs/1100001"
+      },
+      {
+        "name": "C#",
+        "kind": "lang",
+        "sourceUrl": "https://hrmos.co/pages/live2d/jobs/1100001"
+      },
+      {
+        "name": "TypeScript",
+        "kind": "lang",
+        "sourceUrl": "https://hrmos.co/pages/live2d/jobs/1100003"
+      },
+      {
+        "name": "JavaScript",
+        "kind": "lang",
+        "sourceUrl": "https://hrmos.co/pages/live2d/jobs/1100001"
+      },
+      {
+        "name": "Java",
+        "kind": "lang",
+        "sourceUrl": "https://hrmos.co/pages/live2d/jobs/1100001"
+      },
+      {
+        "name": "Kotlin",
+        "kind": "lang",
+        "sourceUrl": "https://hrmos.co/pages/live2d/jobs/1100001"
+      },
+      {
+        "name": "Rust",
+        "kind": "lang",
+        "sourceUrl": "https://hrmos.co/pages/live2d/jobs/1100025"
+      },
+      {
+        "name": "DirectX",
+        "kind": "gfx",
+        "sourceUrl": "https://hrmos.co/pages/live2d/jobs/1100001"
+      }
+    ],
+    "lunch-inc": [
+      {
+        "name": "Unreal Engine",
+        "kind": "engine",
+        "sourceUrl": "https://lunch-inc.jp/tag/%e3%82%a8%e3%83%95%e3%82%a7%e3%82%af%e3%83%88%e3%83%87%e3%82%b6%e3%82%a4%e3%83%8a%e3%83%bc%e3%81%ab%e3%81%aa%e3%82%8b%e3%81%ab%e3%81%af/"
+      },
+      {
+        "name": "Unity",
+        "kind": "engine",
+        "sourceUrl": "https://lunch-inc.jp/tag/%e3%82%a8%e3%83%95%e3%82%a7%e3%82%af%e3%83%88%e3%83%87%e3%82%b6%e3%82%a4%e3%83%8a%e3%83%bc/"
+      }
+    ],
+    "nintendo": [
+      {
+        "name": "Python",
+        "kind": "lang",
+        "sourceUrl": "https://www.portal.e2r.jp/fixurl/nintendo_career_job/id/4/2?ki=job00658"
+      },
+      {
+        "name": "Java",
+        "kind": "lang",
+        "sourceUrl": "https://www.portal.e2r.jp/fixurl/nintendo_career_job/id/4/2?ki=job00658"
+      }
+    ],
+    "platinumgames": [
+      {
+        "name": "Unreal Engine",
+        "kind": "engine",
+        "sourceUrl": "https://herp.careers/v1/pgrecruit"
+      },
+      {
+        "name": "C++",
+        "kind": "lang",
+        "sourceUrl": "https://herp.careers/careers"
+      },
+      {
+        "name": "Python",
+        "kind": "lang",
+        "sourceUrl": "https://herp.careers/careers"
+      },
+      {
+        "name": "TypeScript",
+        "kind": "lang",
+        "sourceUrl": "https://herp.careers/careers"
+      },
+      {
+        "name": "Go",
+        "kind": "lang",
+        "sourceUrl": "https://herp.careers/careers"
+      }
+    ],
+    "purmoe-design-lab": [
+      {
+        "name": "Unreal Engine",
+        "kind": "engine",
+        "sourceUrl": "https://recruit.jobcan.jp/purmoe/job_offers/2258060?hide_breadcrumb=false&hide_search=false"
+      },
+      {
+        "name": "Unity",
+        "kind": "engine",
+        "sourceUrl": "https://recruit.jobcan.jp/purmoe/job_offers/2274920?hide_breadcrumb=false&hide_search=false"
+      },
+      {
+        "name": "C++",
+        "kind": "lang",
+        "sourceUrl": "https://recruit.jobcan.jp/purmoe/job_offers/2258060?hide_breadcrumb=false&hide_search=false"
+      },
+      {
+        "name": "C#",
+        "kind": "lang",
+        "sourceUrl": "https://recruit.jobcan.jp/purmoe/job_offers/2258060?hide_breadcrumb=false&hide_search=false"
+      },
+      {
+        "name": "DirectX",
+        "kind": "gfx",
+        "sourceUrl": "https://recruit.jobcan.jp/purmoe/job_offers/2258060?hide_breadcrumb=false&hide_search=false"
+      }
+    ],
+    "wfs": [
+      {
+        "name": "Unreal Engine",
+        "kind": "engine",
+        "sourceUrl": "https://hrmos.co/pages/wfs/jobs/1707706125895168051?_gl=1*1pmz975*_ga*ODg2MTU2ODYwLjE3MDA4MDA0MzY.*_ga_BCE9JXNKGD*MTcwMTA2MDYyNS40LjEuMTcwMTA2MDYyNi41OS4wLjA."
+      },
+      {
+        "name": "Unity",
+        "kind": "engine",
+        "sourceUrl": "https://hrmos.co/pages/wfs/jobs/1707706125895168051?_gl=1*1pmz975*_ga*ODg2MTU2ODYwLjE3MDA4MDA0MzY.*_ga_BCE9JXNKGD*MTcwMTA2MDYyNS40LjEuMTcwMTA2MDYyNi41OS4wLjA."
+      },
+      {
+        "name": "Lua",
+        "kind": "lang",
+        "sourceUrl": "https://hrmos.co/pages/wfs/jobs/1707706125895168056?_gl=1*1pmz975*_ga*ODg2MTU2ODYwLjE3MDA4MDA0MzY.*_ga_BCE9JXNKGD*MTcwMTA2MDYyNS40LjEuMTcwMTA2MDYyNi41OS4wLjA."
+      }
+    ],
+    "xeen": [
+      {
+        "name": "C++",
+        "kind": "lang",
+        "sourceUrl": "https://www.xeen.co.jp/recruit/index/detail/sid=8"
+      },
+      {
+        "name": "C#",
+        "kind": "lang",
+        "sourceUrl": "https://www.xeen.co.jp/recruit/index/detail/sid=8"
+      },
+      {
+        "name": "JavaScript",
+        "kind": "lang",
+        "sourceUrl": "https://www.xeen.co.jp/recruit/index/detail/sid=9"
       }
     ]
   }
