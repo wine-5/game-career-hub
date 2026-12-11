@@ -13,8 +13,7 @@ export function DeadlineRail({ items, companies, role }: {
   const upcoming = items
     .map((o) => ({ o, d: daysUntil(o.deadline) }))
     .filter((x): x is { o: Opening; d: number } => x.d !== null && x.d >= 0 && x.d <= 30)
-    .sort((a, b) => a.d - b.d)
-    .slice(0, 12);
+    .sort((a, b) => a.d - b.d);
   const label = role === "all" ? "" : ROLE_LABEL[role];
 
   return (
