@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T14:58:55.802Z",
+  "updatedAt": "2026-12-19T12:57:40.948Z",
   "companies": {
     "8ing": [
       {
@@ -40,6 +40,11 @@
         "name": "Unity",
         "kind": "engine",
         "sourceUrl": "https://recruit.aiming-inc.com/graduate/internship/"
+      },
+      {
+        "name": "C#",
+        "kind": "lang",
+        "sourceUrl": "https://hrmos.co/pages/aiming/jobs/2310986028893249538"
       }
     ],
     "alvion": [
@@ -230,32 +235,7 @@
         "sourceUrl": "https://recruit.bitgroove.net/%e6%8e%a1%e7%94%a8%e6%83%85%e5%a0%b1/"
       },
       {
-        "name": "Godot",
-        "kind": "engine",
-        "sourceUrl": "https://recruit.bitgroove.net/%e6%8e%a1%e7%94%a8%e6%83%85%e5%a0%b1/"
-      },
-      {
         "name": "C++",
-        "kind": "lang",
-        "sourceUrl": "https://recruit.bitgroove.net/%e6%8e%a1%e7%94%a8%e6%83%85%e5%a0%b1/"
-      },
-      {
-        "name": "C#",
-        "kind": "lang",
-        "sourceUrl": "https://recruit.bitgroove.net/%e6%8e%a1%e7%94%a8%e6%83%85%e5%a0%b1/"
-      },
-      {
-        "name": "Python",
-        "kind": "lang",
-        "sourceUrl": "https://recruit.bitgroove.net/%e6%8e%a1%e7%94%a8%e6%83%85%e5%a0%b1/"
-      },
-      {
-        "name": "JavaScript",
-        "kind": "lang",
-        "sourceUrl": "https://recruit.bitgroove.net/%e6%8e%a1%e7%94%a8%e6%83%85%e5%a0%b1/"
-      },
-      {
-        "name": "Java",
         "kind": "lang",
         "sourceUrl": "https://recruit.bitgroove.net/%e6%8e%a1%e7%94%a8%e6%83%85%e5%a0%b1/"
       }
@@ -577,6 +557,11 @@
     ],
     "fnl": [
       {
+        "name": "C#",
+        "kind": "lang",
+        "sourceUrl": "https://www.fnl.co.jp/recruit/person/9057.html"
+      },
+      {
         "name": "Python",
         "kind": "lang",
         "sourceUrl": "https://www.fnl.co.jp/recruit/person/9033.html"
@@ -585,6 +570,11 @@
         "name": "TypeScript",
         "kind": "lang",
         "sourceUrl": "https://www.fnl.co.jp/recruit/person/9097.html"
+      },
+      {
+        "name": "JavaScript",
+        "kind": "lang",
+        "sourceUrl": "https://www.fnl.co.jp/recruit/person/9034.html"
       },
       {
         "name": "Java",
@@ -2071,7 +2061,52 @@
       {
         "name": "C++",
         "kind": "lang",
-        "sourceUrl": "https://recruit.cri-mw.co.jp/parttime/cid4024.html"
+        "sourceUrl": "https://recruit.cri-mw.co.jp/newcomer/cid3960.html"
+      },
+      {
+        "name": "C#",
+        "kind": "lang",
+        "sourceUrl": "https://recruit.cri-mw.co.jp/newcomer/cid3959.html"
+      },
+      {
+        "name": "Python",
+        "kind": "lang",
+        "sourceUrl": "https://recruit.cri-mw.co.jp/newcomer/cid3960.html"
+      },
+      {
+        "name": "TypeScript",
+        "kind": "lang",
+        "sourceUrl": "https://recruit.cri-mw.co.jp/newcomer/cid3959.html"
+      },
+      {
+        "name": "JavaScript",
+        "kind": "lang",
+        "sourceUrl": "https://recruit.cri-mw.co.jp/newcomer/cid3959.html"
+      },
+      {
+        "name": "Java",
+        "kind": "lang",
+        "sourceUrl": "https://recruit.cri-mw.co.jp/newcomer/cid3959.html"
+      },
+      {
+        "name": "Kotlin",
+        "kind": "lang",
+        "sourceUrl": "https://recruit.cri-mw.co.jp/newcomer/cid3959.html"
+      },
+      {
+        "name": "Swift",
+        "kind": "lang",
+        "sourceUrl": "https://recruit.cri-mw.co.jp/newcomer/cid3959.html"
+      },
+      {
+        "name": "Go",
+        "kind": "lang",
+        "sourceUrl": "https://recruit.cri-mw.co.jp/newcomer/cid3959.html"
+      },
+      {
+        "name": "Rust",
+        "kind": "lang",
+        "sourceUrl": "https://recruit.cri-mw.co.jp/newcomer/cid3959.html"
       }
     ],
     "10antz": [
@@ -2216,11 +2251,6 @@
         "name": "Python",
         "kind": "lang",
         "sourceUrl": "https://hrmos.co/pages/colorfulpalette/jobs?category=1932712002867236865"
-      },
-      {
-        "name": "Java",
-        "kind": "lang",
-        "sourceUrl": "https://hrmos.co/pages/colorfulpalette/jobs/BD-96-01a"
       },
       {
         "name": "HLSL",
@@ -2382,11 +2412,6 @@
         "sourceUrl": "https://hrmos.co/pages/lasengle/jobs"
       },
       {
-        "name": "JavaScript",
-        "kind": "lang",
-        "sourceUrl": "https://hrmos.co/privacypolicy/"
-      },
-      {
         "name": "Java",
         "kind": "lang",
         "sourceUrl": "https://hrmos.co/pages/lasengle/jobs"
@@ -2475,22 +2500,12 @@
         "sourceUrl": "https://herp.careers/v1/pgrecruit"
       },
       {
-        "name": "C++",
-        "kind": "lang",
-        "sourceUrl": "https://herp.careers/careers"
-      },
-      {
         "name": "Python",
         "kind": "lang",
         "sourceUrl": "https://herp.careers/careers"
       },
       {
         "name": "TypeScript",
-        "kind": "lang",
-        "sourceUrl": "https://herp.careers/careers"
-      },
-      {
-        "name": "Go",
         "kind": "lang",
         "sourceUrl": "https://herp.careers/careers"
       }
@@ -2554,6 +2569,65 @@
         "name": "JavaScript",
         "kind": "lang",
         "sourceUrl": "https://www.xeen.co.jp/recruit/index/detail/sid=9"
+      }
+    ],
+    "colyinc": [
+      {
+        "name": "Unreal Engine",
+        "kind": "engine",
+        "sourceUrl": "https://hrmos.co/pages/coly-recruit/jobs/0000071"
+      },
+      {
+        "name": "Unity",
+        "kind": "engine",
+        "sourceUrl": "https://hrmos.co/pages/coly-recruit/jobs/0000071"
+      },
+      {
+        "name": "C#",
+        "kind": "lang",
+        "sourceUrl": "https://hrmos.co/pages/coly-recruit/jobs/0000123"
+      }
+    ],
+    "creativeplus": [
+      {
+        "name": "Unity",
+        "kind": "engine",
+        "sourceUrl": "https://hrmos.co/pages/mup-group/jobs?category=2227604552025751554"
+      },
+      {
+        "name": "C++",
+        "kind": "lang",
+        "sourceUrl": "https://hrmos.co/pages/mup-group/jobs?category=2227604552025751552"
+      },
+      {
+        "name": "Python",
+        "kind": "lang",
+        "sourceUrl": "https://hrmos.co/pages/mup-group/jobs?category=2227604552025751552"
+      },
+      {
+        "name": "TypeScript",
+        "kind": "lang",
+        "sourceUrl": "https://hrmos.co/pages/mup-group/jobs?category=2227604552025751553"
+      },
+      {
+        "name": "JavaScript",
+        "kind": "lang",
+        "sourceUrl": "https://hrmos.co/pages/mup-group/jobs?category=2227604552025751553"
+      },
+      {
+        "name": "Java",
+        "kind": "lang",
+        "sourceUrl": "https://hrmos.co/pages/mup-group/jobs?category=2227604552025751552"
+      },
+      {
+        "name": "Kotlin",
+        "kind": "lang",
+        "sourceUrl": "https://hrmos.co/pages/mup-group/jobs?category=2227604552025751554"
+      },
+      {
+        "name": "Swift",
+        "kind": "lang",
+        "sourceUrl": "https://hrmos.co/pages/mup-group/jobs?category=2227604552025751552"
       }
     ]
   }
