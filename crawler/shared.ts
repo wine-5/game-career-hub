@@ -16,9 +16,9 @@ export const SETTINGS_FILE = path.join(ROOT, "data/settings.json");
 /** 収集の途中の物（git には入れない） */
 export const WORK_DIR = path.join(ROOT, ".work");
 
-export const MAX_SUBPAGES = 4; // 入口ページから辿る下のページの数
-export const MAX_DEEP_PAGES = 8; // 下のページからさらに辿る、職種ごとの募集・応募の受付ページの数
-export const MAX_CHARS_PER_PAGE = 30_000; // 1 ページから整理に回す文字数の上限
+export const MAX_SUBPAGES = 6; // 入口ページから辿る下のページの数
+export const MAX_DEEP_PAGES = 20; // 下のページからさらに辿る、職種ごとの募集・応募の受付ページの数
+export const MAX_CHARS_PER_PAGE = 60_000; // 1 ページから整理に回す文字数の上限
 export const WAIT_MS = 1_500; // 同じサイトへの連続アクセスの間隔
 
 /** 会社ごとの「最後に整理した時のページの中身」の hash */

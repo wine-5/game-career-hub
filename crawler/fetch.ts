@@ -124,6 +124,8 @@ const ATS_HOSTS =
 /** 規約で自動取得が禁止されている就活ナビサイトなど（辿らない） */
 const NAVI_HOSTS =
   /(^|\.)(mynavi\.jp|rikunabi\.com|onecareer\.jp|gaishishukatsu\.com|offerbox\.jp|wantedly\.com|career-tasu\.jp|unistyleinc\.com|goodfind\.jp|labbase\.jp|type\.jp|doda\.jp|en-japan\.com|indeed\.com|levtech\.jp|supporterz\.jp|bizreach\.jp|green-japan\.com|cgworld\.jp|gamebiz\.jp)$/i;
+/** 応募の受付サイトのうち、規約で機械的な取得が禁止されている求人検索の側（会社ごとの herp.careers/v1/ とは別） */
+const NAVI_PATHS = /^herp\.careers\/careers(\/|$)/i;
 /** 社員インタビュー・ニュースなど、募集の日付が書かれていないページ */
 const NOT_OPENING = /interview|voice|people|member|staff|news|blog|column|topics|coworker|story|message|environment|benefit|welfare|privacy|policy|faq|company\/|about\/|ir\/|works\/|products?\//i;
 /** 職種名・卒業年など、職種ごとの募集ページらしい言葉 */
@@ -148,13 +150,15 @@ export function pickDeepLinks(pages: FetchedPage[], done: Set<string>, max: numb
       } catch {
         continue;
       }
-      if (!/^https?:$/.test(u.protocol) || NAVI_HOSTS.test(u.host)) continue;
+      if (!/^https?:$/.test(u.protocol) || NAVI_HOSTS.test(u.host) || NAVI_PATHS.test(u.host + u.pathname)) continue;
+      if (/^(募集|受付|イベント|開催)終了/.test(l.text)) continue;
       if (/中途|キャリア採用|career(?!.*(fresh|graduate|new))/i.test(l.text)) continue;
       const ats = ATS_HOSTS.test(u.host);
       if (!ats && (u.host !== host || NOT_OPENING.test(u.pathname))) continue;
       let score = 0;
       if (ats) score += 3;
       if (ROLE_WORDS.test(l.text)) score += 2;
+      if (/^(募集中|受付中)/.test(l.text)) score += 3;
       if (KEYWORDS.test(u.pathname + u.search)) score += 1;
       if (!ats && score < 2) continue;
       scored.set(u.toString(), Math.max(score, scored.get(u.toString()) ?? 0));
