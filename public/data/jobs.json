@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-26T01:04:26.594Z",
+  "updatedAt": "2026-12-29T04:04:34.218Z",
   "model": "claude-code",
   "companies": [
     {
-      "lastChecked": "2026-12-26T00:09:50.104Z",
+      "lastChecked": "2026-12-29T03:53:19.778Z",
       "lastChanged": "2026-12-26T01:04:26.594Z",
       "error": null,
       "digest": "28卒の新卒採用エントリーを受付中。ゲームデザイナー・エンジニア・アーティスト・サウンド・ITエンジニア職は第1回が1月6日17:59、第2回が1月31日締切（12月24日に期間変更）。総合職・出版は別日程。",
@@ -324,10 +324,10 @@
       ]
     },
     {
-      "lastChecked": "2026-12-26T00:09:50.181Z",
-      "lastChanged": "2026-12-26T01:04:26.594Z",
+      "lastChecked": "2026-12-29T03:53:19.834Z",
+      "lastChanged": "2026-12-29T04:04:34.218Z",
       "error": null,
-      "digest": "28卒（2028年度）新卒採用を職種別に募集中。ゲームデザイナー・ビジュアルアーティストの提出期限は第2回12/27、第3回1/10、第4回1/24（充足すれば以降の回は無し）。",
+      "digest": "28卒（2028年度）新卒採用を職種別に募集中。ゲームデザイナー・ビジュアルアーティストの提出期限は次が第3回1/10、最後が第4回1/24（充足すれば以降の回は無し）。",
       "openings": [
         {
           "title": "2028年新卒採用 ゲームデザイナー（企画）",
@@ -339,7 +339,7 @@
             2028
           ],
           "applyStart": "2026-12-01",
-          "deadline": "2026-12-27",
+          "deadline": "2027-01-10",
           "rounds": [
             {
               "label": "第1回",
@@ -477,7 +477,7 @@
             2028
           ],
           "applyStart": "2026-12-01",
-          "deadline": "2026-12-27",
+          "deadline": "2027-01-10",
           "rounds": [
             {
               "label": "第1回",
@@ -513,6 +513,10 @@
             {
               "kind": "portfolio",
               "label": "ポートフォリオ提出"
+            },
+            {
+              "kind": "es",
+              "label": "書類・課題選考"
             },
             {
               "kind": "test",
@@ -572,6 +576,10 @@
               "label": "課題（デモリール・ポートフォリオ）提出"
             },
             {
+              "kind": "es",
+              "label": "書類選考"
+            },
+            {
               "kind": "test",
               "label": "オンライン適性検査・履歴書提出"
             },
@@ -623,6 +631,10 @@
               "label": "課題提出"
             },
             {
+              "kind": "es",
+              "label": "書類選考"
+            },
+            {
               "kind": "test",
               "label": "オンライン適性検査・履歴書提出"
             },
@@ -664,13 +676,13 @@
       ],
       "conditions": {
         "salary": 270000,
-        "salaryLabel": "大卒（4年制） 月給270,000円（2028年4月予定）",
+        "salaryLabel": "大卒（4年制）月給27万円（残業代は実時間分を別途支給）",
         "holidays": 125,
         "sourceUrl": "https://www.bandainamcostudios.com/recruit/graduate/entry"
       }
     },
     {
-      "lastChecked": "2026-12-26T00:09:50.185Z",
+      "lastChecked": "2026-12-29T03:53:19.836Z",
       "lastChanged": "2026-12-26T01:04:26.594Z",
       "error": null,
       "digest": "セガ・札幌スタジオ・フェイブ合同で28卒のマイページ登録を受付中（通年採用）。冬のカレッジ・セミナーの締切は1/5総合職、1/6プランナーセミナー、1/8プランナー1day、1/22スマホ事業部説明会、1/29デザイナー1day。",
@@ -1077,7 +1089,7 @@
       }
     },
     {
-      "lastChecked": "2026-12-26T00:09:50.189Z",
+      "lastChecked": "2026-12-29T03:53:19.838Z",
       "lastChanged": "2026-12-26T01:04:26.594Z",
       "error": null,
       "digest": "2028年度新卒採用の募集要項を公開中（締切の記載なし）。職種別セミナー等を受付中で、アートワーク制作の懇談会＆ポートフォリオ相談会とサウンド系ワークショップは2027/1/6 12時が申込締切。",
@@ -1331,7 +1343,7 @@
       }
     },
     {
-      "lastChecked": "2026-12-26T00:09:50.193Z",
+      "lastChecked": "2026-12-29T03:53:19.840Z",
       "lastChanged": "2026-12-26T01:04:26.594Z",
       "error": null,
       "digest": "新卒本選考の公開ページは27卒向けのまま。28卒向けは「2028新卒インターンシップ」のエントリー窓口があるが、日程・締切は公開ページに無い。",
@@ -1381,7 +1393,7 @@
       }
     },
     {
-      "lastChecked": "2026-12-26T00:09:50.198Z",
+      "lastChecked": "2026-12-29T03:53:19.842Z",
       "lastChanged": "2026-12-07T23:02:48.557Z",
       "error": null,
       "digest": "",
@@ -1405,7 +1417,7 @@
       ]
     },
     {
-      "lastChecked": "2026-12-26T00:09:50.200Z",
+      "lastChecked": "2026-12-29T03:53:19.843Z",
       "lastChanged": "2026-12-26T01:04:26.594Z",
       "error": null,
       "digest": "28卒本選考はプログラマー・開発環境プログラマーが受付中（次は2次締切1月22日）。プランナーは1月7日、デザイナーは1月14日、サウンド・総合職は2月8日から受付。適性検査は12月28日〜1月4日の間は受けられない。",
@@ -1806,7 +1818,7 @@
       ]
     },
     {
-      "lastChecked": "2026-12-26T00:09:50.204Z",
+      "lastChecked": "2026-12-29T03:53:19.845Z",
       "lastChanged": "2026-12-07T23:02:48.557Z",
       "error": null,
       "digest": "2027年度の新卒採用（二次募集含む）はエントリー受付を終了。28卒向けの新卒募集は現時点でページに出ていない。",
@@ -1834,7 +1846,7 @@
       }
     },
     {
-      "lastChecked": "2026-12-26T00:09:50.208Z",
+      "lastChecked": "2026-12-29T03:53:19.846Z",
       "lastChanged": "2026-12-26T01:04:26.594Z",
       "error": null,
       "digest": "28卒向けの採用情報を公開し、事前登録を受付中。1月27日にプログラマ合同説明会を開催予定。応募の締切はページに記載なし。",
@@ -1911,7 +1923,7 @@
       ]
     },
     {
-      "lastChecked": "2026-12-26T00:09:50.214Z",
+      "lastChecked": "2026-12-29T03:53:19.849Z",
       "lastChanged": "2026-12-26T01:04:26.594Z",
       "error": null,
       "digest": "取得したページに28卒向けの募集内容・締切は無い（新卒採用の詳細は別ページ）。",
@@ -1934,7 +1946,7 @@
       ]
     },
     {
-      "lastChecked": "2026-12-26T00:09:50.219Z",
+      "lastChecked": "2026-12-29T03:53:19.851Z",
       "lastChanged": "2026-12-26T01:04:26.594Z",
       "error": null,
       "digest": "28卒の新卒採用（4職種・15名程度）がエントリー受付中。締切の記載は無い。",
@@ -1996,7 +2008,7 @@
       }
     },
     {
-      "lastChecked": "2026-12-26T00:09:50.224Z",
+      "lastChecked": "2026-12-29T03:53:19.852Z",
       "lastChanged": "2026-12-07T23:02:48.557Z",
       "error": null,
       "digest": "各部門で新卒採用を開始。エントリーと詳細はマイナビ2028で受け付け（締切はページに記載なし）。",
@@ -2067,8 +2079,8 @@
       }
     },
     {
-      "lastChecked": "2026-12-26T00:09:52.485Z",
-      "lastChanged": "2026-12-26T01:04:26.594Z",
+      "lastChecked": "2026-12-29T03:53:22.386Z",
+      "lastChanged": "2026-12-29T04:04:34.218Z",
       "error": null,
       "digest": "28卒向けにプランナー・アーティスト・プログラマーの早期募集中（応募締切2027年2月14日、応募順に随時審査）。オンライン会社説明会は1月8日・19日に開催、冬季仕事体験の案内もあり。",
       "openings": [
@@ -2188,7 +2200,7 @@
           "flow": [
             {
               "kind": "es",
-              "label": "書類選考（履歴書・作品（任意）・アンケート）"
+              "label": "書類選考（履歴書・作品（ある方）・アンケート）"
             },
             {
               "kind": "test",
@@ -2223,7 +2235,7 @@
           ],
           "applyStart": "",
           "deadline": "2027-01-07",
-          "period": "2027年1月8日・19日 18:00〜18:45（申込は各前日15:00まで）",
+          "period": "2027年1月8日・19日 18:00〜18:45（申込は各前日15:00まで、マイナビ2028から）",
           "format": "online",
           "location": "オンライン（Microsoft Teams）",
           "summary": "会社概要、開発の流れ、新人研修、選考フロー、早期募集の説明と質疑応答。全日程同じ内容でカメラ・マイクはオフ。",
@@ -2285,13 +2297,13 @@
       ],
       "conditions": {
         "salary": 230000,
-        "salaryLabel": "大学・大学院卒 月給23万円（プログラマーは大卒24.5万円・エンジニア手当5千円含む）",
+        "salaryLabel": "大学卒 月給23万円（プログラマーは24万5,000円・エンジニア手当5,000円含む）",
         "holidays": 125,
         "sourceUrl": "https://www.ganbarion.co.jp/recruit/requirements/"
       }
     },
     {
-      "lastChecked": "2026-12-26T00:09:53.950Z",
+      "lastChecked": "2026-12-29T03:53:24.228Z",
       "lastChanged": "2026-12-26T01:04:26.594Z",
       "error": null,
       "digest": "",
@@ -2310,8 +2322,8 @@
       "logo": "logos/gungho.ico"
     },
     {
-      "lastChecked": "2026-12-26T00:09:57.019Z",
-      "lastChanged": "2026-12-26T01:04:26.594Z",
+      "lastChecked": "2026-12-29T03:53:27.058Z",
+      "lastChanged": "2026-12-29T04:04:34.218Z",
       "error": null,
       "digest": "28卒向けにビジネスプランナー職とコーポレート職（法務）を募集中。通年採用で締切は原則なし。採用トップには新卒のエンジニア・デザイナー枠も1件ずつ表示あり。",
       "openings": [
@@ -2409,13 +2421,13 @@
       "logo": "logos/mixi.png",
       "conditions": {
         "salary": 350000,
-        "salaryLabel": "月給35万円〜（固定残業代40時間分含む）",
+        "salaryLabel": "月給35万円〜（固定残業代40時間分83,360円含む）",
         "holidays": 123,
         "sourceUrl": "https://mixigroup-recruit.mixi.co.jp/recruitment-category/14679/"
       }
     },
     {
-      "lastChecked": "2026-12-26T00:09:58.552Z",
+      "lastChecked": "2026-12-29T03:53:29.129Z",
       "lastChanged": "2026-12-26T01:04:26.594Z",
       "error": null,
       "digest": "2028年度（4月・10月）入社向けの本選考を職種別に受付中。エントリーの締切日は無く、定員に達し次第終了の可能性あり。",
@@ -2483,8 +2495,8 @@
       ]
     },
     {
-      "lastChecked": "2026-12-26T00:10:06.430Z",
-      "lastChanged": "2026-12-26T01:04:26.594Z",
+      "lastChecked": "2026-12-29T03:53:36.797Z",
+      "lastChanged": "2026-12-29T04:04:34.218Z",
       "error": null,
       "digest": "2028年度（2028年4月または2027年10月入社）の本選考をコース・職種別に受付中（締切の記載なし）。エンジニア職の1day選考（2027年1月25日オンライン）はエントリー締切が2027年1月5日21時。",
       "openings": [
@@ -2621,7 +2633,7 @@
       ]
     },
     {
-      "lastChecked": "2026-12-26T00:10:06.865Z",
+      "lastChecked": "2026-12-29T03:53:37.577Z",
       "lastChanged": "2026-12-26T01:04:26.594Z",
       "error": null,
       "digest": "28卒向けの本選考を職種別に受付中。冬期インターン（エンジニア・デザイナー）は2026年12月31日18:00締切。",
@@ -2941,7 +2953,7 @@
       }
     },
     {
-      "lastChecked": "2026-12-26T00:10:07.974Z",
+      "lastChecked": "2026-12-29T03:53:38.702Z",
       "lastChanged": "2026-12-07T23:02:48.557Z",
       "error": null,
       "digest": "",
@@ -2963,25 +2975,12 @@
       ]
     },
     {
-      "lastChecked": "2026-12-26T00:10:11.806Z",
-      "lastChanged": "2026-12-26T01:04:26.594Z",
+      "lastChecked": "2026-12-29T03:53:43.444Z",
+      "lastChanged": "2026-12-29T04:04:34.218Z",
       "error": null,
-      "digest": "通年で新卒採用を行い、2027年卒業以降の募集を開始済み（学歴・卒業時期は不問、締切なし）。インターンも通年で受付し、時期・期間は個別に調整。",
+      "digest": "通年で新卒採用を行い、2027年卒業以降の募集を開始済み（学歴・卒業時期は不問、締切の記載なし）。インターンも募集中で、時期・期間は個別に調整。",
       "openings": [
         {
-          "graduationYears": [
-            2028
-          ],
-          "applyStart": "",
-          "deadline": "",
-          "designKinds": [
-            "ui",
-            "2d",
-            "motion"
-          ],
-          "period": "通年採用（期間の限定なし）",
-          "format": "onsite",
-          "location": "鎌倉 または 秋葉原",
           "title": "面白法人カヤック 新卒採用（通年）",
           "type": "newgrad",
           "roles": [
@@ -2990,6 +2989,19 @@
             "programmer",
             "other"
           ],
+          "designKinds": [
+            "ui",
+            "2d",
+            "motion"
+          ],
+          "graduationYears": [
+            2028
+          ],
+          "applyStart": "",
+          "deadline": "",
+          "period": "通年採用（期間の限定なし）",
+          "format": "onsite",
+          "location": "鎌倉 または 秋葉原",
           "summary": "ディレクター・デザイナー（UI等）・ゲームプログラマ・エンジニア等を通年募集。ESのほか作品やコードだけで応募できる「つくったもの選考」あり。",
           "sourceUrl": "https://www.kayac.com/recruit/fresh",
           "id": "d8d6f20f79b0",
@@ -2997,19 +3009,6 @@
           "firstSeen": "2026-12-11"
         },
         {
-          "graduationYears": [
-            2028
-          ],
-          "applyStart": "",
-          "deadline": "",
-          "designKinds": [
-            "ui",
-            "2d",
-            "motion"
-          ],
-          "period": "1週間〜1ヶ月程度（時期・期間は個別に相談）",
-          "format": "hybrid",
-          "location": "鎌倉 or オンライン",
           "title": "カヤックのインターン（通年）",
           "type": "internship",
           "roles": [
@@ -3017,6 +3016,19 @@
             "artist",
             "programmer"
           ],
+          "designKinds": [
+            "ui",
+            "2d",
+            "motion"
+          ],
+          "graduationYears": [
+            2028
+          ],
+          "applyStart": "",
+          "deadline": "",
+          "period": "1週間〜1ヶ月程度（時期・期間は個別に相談）",
+          "format": "hybrid",
+          "location": "鎌倉 or オンライン",
           "summary": "ディレクター・デザイナー・エンジニアの職種別インターン。ブレストやものづくりを体験。ESか「つくったもの選考」で応募。",
           "sourceUrl": "https://www.kayac.com/recruit/intern",
           "id": "d8350f765d52",
@@ -3045,12 +3057,12 @@
       ],
       "conditions": {
         "salary": 290000,
-        "salaryLabel": "月給290,000円〜",
+        "salaryLabel": "初任給 月給29万円〜",
         "sourceUrl": "https://www.kayac.com/recruit/fresh"
       }
     },
     {
-      "lastChecked": "2026-12-26T00:10:12.735Z",
+      "lastChecked": "2026-12-29T03:53:44.071Z",
       "lastChanged": "2026-12-26T01:04:26.594Z",
       "error": null,
       "digest": "サムザップ単体での新卒採用は行っておらず、サイバーエージェントグループの新卒採用で受け付けている。",
@@ -3072,7 +3084,7 @@
       ]
     },
     {
-      "lastChecked": "2026-12-26T00:10:13.608Z",
+      "lastChecked": "2026-12-29T03:53:44.799Z",
       "lastChanged": null,
       "error": "fetch failed",
       "digest": "",
@@ -3093,7 +3105,7 @@
       ]
     },
     {
-      "lastChecked": "2026-12-26T00:10:15.234Z",
+      "lastChecked": "2026-12-29T03:53:46.606Z",
       "lastChanged": "2026-12-26T01:04:26.594Z",
       "error": null,
       "digest": "28卒の本選考（東京・大阪／佐賀）とグループ会社（BlazeGames・CySphere）の新卒採用のエントリーを受付中。締切の記載は無い。ウィンターインターンは受付終了。",
@@ -3206,7 +3218,7 @@
       }
     },
     {
-      "lastChecked": "2026-12-26T00:10:17.480Z",
+      "lastChecked": "2026-12-29T03:53:48.883Z",
       "lastChanged": "2026-12-26T01:04:26.594Z",
       "error": null,
       "digest": "28卒の本選考を受付中。ESと自己紹介動画は2027年2月19日、SPIは2月23日まで。1〜2月に外部の合同説明会へ3回出展。",
@@ -3351,7 +3363,7 @@
       }
     },
     {
-      "lastChecked": "2026-12-26T00:10:18.048Z",
+      "lastChecked": "2026-12-29T03:53:49.203Z",
       "lastChanged": "2026-12-19T12:57:39.486Z",
       "error": null,
       "digest": "28卒の新卒採用を職種別に受付中（2026年10月エントリー開始）。グラフィック・サウンド・広告デザイナーは作品提出の第1期締切が2027年1月13日",
@@ -3702,8 +3714,8 @@
       }
     },
     {
-      "lastChecked": "2026-12-26T00:10:18.609Z",
-      "lastChanged": "2026-12-26T01:04:26.594Z",
+      "lastChecked": "2026-12-29T03:53:49.562Z",
+      "lastChanged": "2026-12-29T04:04:34.218Z",
       "error": null,
       "digest": "アーティスト・ゲームデザイナー・プログラマーの3職種で新卒を通年採用（締切なし）。説明会とインターンは現在実施していない。",
       "openings": [
@@ -3901,7 +3913,7 @@
       "site": "https://www.arzest.jp/"
     },
     {
-      "lastChecked": "2026-12-26T00:10:20.284Z",
+      "lastChecked": "2026-12-29T03:53:50.511Z",
       "lastChanged": "2026-12-26T01:04:26.594Z",
       "error": null,
       "digest": "掲載中の新卒募集は2027年3月卒業見込み向け（プログラマー・CGデザイナー・企画制作など）のみ。28卒向けの募集はまだ出ていない。",
@@ -3933,7 +3945,7 @@
       }
     },
     {
-      "lastChecked": "2026-12-26T00:10:25.605Z",
+      "lastChecked": "2026-12-29T03:53:59.503Z",
       "lastChanged": "2026-12-26T01:04:26.594Z",
       "error": null,
       "digest": "新卒採用は全部門（グラフィック・エンジニア・企画・管理）で募集停止中。",
@@ -3977,7 +3989,7 @@
       "site": "https://i-rori-ent.com/"
     },
     {
-      "lastChecked": "2026-12-26T00:10:27.342Z",
+      "lastChecked": "2026-12-29T03:53:59.982Z",
       "lastChanged": "2026-12-07T23:02:48.557Z",
       "error": null,
       "digest": "",
@@ -4000,7 +4012,7 @@
       "site": "https://games.aktsk.jp/"
     },
     {
-      "lastChecked": "2026-12-26T00:10:28.052Z",
+      "lastChecked": "2026-12-29T03:54:01.706Z",
       "lastChanged": "2026-12-07T23:02:48.557Z",
       "error": null,
       "digest": "新卒採用は毎年1月末が応募締切（以降はフォームで相談可）。書類・作品選考→面接。",
@@ -4085,7 +4097,7 @@
       "site": "https://www.agni-flare.com/"
     },
     {
-      "lastChecked": "2026-12-26T00:10:29.556Z",
+      "lastChecked": "2026-12-29T03:54:02.090Z",
       "lastChanged": "2026-12-07T23:02:48.557Z",
       "error": null,
       "digest": "新卒の募集職種を掲載しているが、2027年度新卒向けの内容で28卒の募集は未掲載。最新の職種はマイナビで確認する案内。",
@@ -4157,7 +4169,7 @@
       "site": "https://asobimo.com/"
     },
     {
-      "lastChecked": "2026-12-26T00:10:29.650Z",
+      "lastChecked": "2026-12-29T03:54:02.740Z",
       "lastChanged": "2026-12-07T23:02:48.557Z",
       "error": null,
       "digest": "",
@@ -4181,7 +4193,7 @@
       "site": "https://www.upper-ground.jp/"
     },
     {
-      "lastChecked": "2026-12-26T00:10:31.043Z",
+      "lastChecked": "2026-12-29T03:54:03.220Z",
       "lastChanged": "2026-12-19T12:57:39.486Z",
       "error": null,
       "digest": "新卒採用はサイバーエージェントグループの新卒採用ページで受付。取得したページに28卒向けの募集内容は無い。",
@@ -4204,7 +4216,7 @@
       "site": "https://www.applibot.co.jp/"
     },
     {
-      "lastChecked": "2026-12-26T00:10:31.462Z",
+      "lastChecked": "2026-12-29T03:54:03.440Z",
       "lastChanged": "2026-12-07T23:02:48.557Z",
       "error": null,
       "digest": "新卒・第二新卒は通年採用だが、現在は募集していないと記載。",
@@ -4235,7 +4247,7 @@
       }
     },
     {
-      "lastChecked": "2026-12-26T00:10:31.944Z",
+      "lastChecked": "2026-12-29T03:54:03.537Z",
       "lastChanged": "2026-12-07T23:02:48.557Z",
       "error": null,
       "digest": "新卒の応募期間は年3回の定例（5〜6月・9〜10月・1〜2月）だが、対象年の記載がなく28卒向けと断定できない。",
@@ -4257,8 +4269,8 @@
       "site": "https://www.arika.co.jp/"
     },
     {
-      "lastChecked": "2026-12-26T00:10:32.793Z",
-      "lastChanged": "2026-12-26T01:04:26.594Z",
+      "lastChecked": "2026-12-29T03:54:03.733Z",
+      "lastChanged": "2026-12-29T04:04:34.218Z",
       "error": null,
       "digest": "2027年度新卒採用は終了。28卒向けの募集はまだ出ていない。",
       "openings": [],
@@ -4320,7 +4332,7 @@
       "site": "http://www.alfasystem.net/"
     },
     {
-      "lastChecked": "2026-12-26T00:10:33.465Z",
+      "lastChecked": "2026-12-29T03:54:04.310Z",
       "lastChanged": "2026-12-07T23:02:48.557Z",
       "error": null,
       "digest": "エントリーフォームに新卒採用枠（3D・2D・UI・エフェクト・エンジニア・プランナー）あり。卒業年・締切の記載は無し。",
@@ -4439,7 +4451,7 @@
       "site": "https://www.ilinx.co.jp/"
     },
     {
-      "lastChecked": "2026-12-26T00:10:33.481Z",
+      "lastChecked": "2026-12-29T03:54:05.643Z",
       "lastChanged": "2026-12-07T23:02:48.557Z",
       "error": null,
       "digest": "2027年度（27卒）の新卒採用のみ掲載。28卒の募集はまだ無い",
@@ -4463,7 +4475,7 @@
       "site": "https://www.ilca.co.jp/"
     },
     {
-      "lastChecked": "2026-12-26T00:10:33.787Z",
+      "lastChecked": "2026-12-29T03:54:05.949Z",
       "lastChanged": "2026-12-07T23:02:48.557Z",
       "error": null,
       "digest": "新卒採用は26卒の募集が終了した旨の記載のみ。現在は中途採用のみ。",
@@ -4506,7 +4518,7 @@
       "site": "http://www.inti.co.jp/"
     },
     {
-      "lastChecked": "2026-12-26T00:10:33.914Z",
+      "lastChecked": "2026-12-29T03:54:06.282Z",
       "lastChanged": "2026-12-07T23:02:48.557Z",
       "error": null,
       "digest": "2028年度新卒採用を2026年11月19日に開始。募集期間は2027年秋頃まで。プランナー・2D/3Dデザイナー・プログラマーを募集。",
@@ -4581,7 +4593,7 @@
       }
     },
     {
-      "lastChecked": "2026-12-26T00:10:34.549Z",
+      "lastChecked": "2026-12-29T03:54:06.456Z",
       "lastChanged": "2026-12-26T01:04:26.594Z",
       "error": null,
       "digest": "28卒の新卒採用はマイナビ2028で実施。募集時期・締切は自社ページに無く、マイナビの同社ページからエントリーして案内を待つ形。インターンは現在対応していない。",
@@ -4649,8 +4661,8 @@
       "site": "https://www.infight.co.jp/"
     },
     {
-      "lastChecked": "2026-12-26T00:10:34.643Z",
-      "lastChanged": "2026-12-26T01:04:26.594Z",
+      "lastChecked": "2026-12-29T03:54:07.364Z",
+      "lastChanged": "2026-12-29T04:04:34.218Z",
       "error": null,
       "digest": "札幌・仙台の開発会社。現在の募集は中途と学生アルバイトのみで、28卒向けの募集・説明会はまだ出ていない。",
       "openings": [],
@@ -4721,7 +4733,7 @@
       "site": "https://www.vgd.co.jp/"
     },
     {
-      "lastChecked": "2026-12-26T00:10:35.336Z",
+      "lastChecked": "2026-12-29T03:54:07.394Z",
       "lastChanged": "2026-12-07T23:02:48.557Z",
       "error": null,
       "digest": "2027年度の新卒採用は実施未定とのこと。28卒向けの募集情報は無い。",
@@ -4744,7 +4756,7 @@
       "site": "https://www.winlight.co.jp/"
     },
     {
-      "lastChecked": "2026-12-26T00:10:35.422Z",
+      "lastChecked": "2026-12-29T03:54:07.960Z",
       "lastChanged": "2026-12-26T01:04:26.594Z",
       "error": null,
       "digest": "28卒向けの募集は未掲載。サイトにあるのは2027年卒新卒採用の案内のみ。",
@@ -4764,7 +4776,7 @@
       "site": "https://www.unico-inc.jp/"
     },
     {
-      "lastChecked": "2026-12-26T00:10:37.482Z",
+      "lastChecked": "2026-12-29T03:54:10.207Z",
       "lastChanged": "2026-12-26T01:04:26.594Z",
       "error": null,
       "digest": "エイチームグループは2027年卒以降の新卒一括採用を終了し、通年のポジション採用（中途中心）へ移行。28卒向けの新卒募集は無い。",
@@ -4788,8 +4800,8 @@
       "site": "https://www.a-tm.co.jp/"
     },
     {
-      "lastChecked": "2026-12-26T00:10:38.265Z",
-      "lastChanged": "2026-12-26T01:04:26.594Z",
+      "lastChecked": "2026-12-29T03:54:10.653Z",
+      "lastChanged": "2026-12-29T04:04:34.218Z",
       "error": null,
       "digest": "28卒の応募受付を2026年12月15日に開始。デザイナー・プログラマー・プランナー・プロジェクトマネージャーの4職種で、締切は2027年3月31日。",
       "openings": [
@@ -4819,6 +4831,10 @@
           "summary": "キャラや背景、モーション、エフェクト、UIなどゲームのグラフィック制作。ポートフォリオを提出する。",
           "sourceUrl": "https://recruit.8ing.co.jp/recruit/graduate/graphic-designer/",
           "flow": [
+            {
+              "kind": "briefing",
+              "label": "会社説明会（任意）"
+            },
             {
               "kind": "portfolio",
               "label": "書類応募（履歴書・ES・ポートフォリオ）"
@@ -4863,6 +4879,10 @@
           "sourceUrl": "https://recruit.8ing.co.jp/recruit/graduate/game-programmer/",
           "flow": [
             {
+              "kind": "briefing",
+              "label": "会社説明会（任意）"
+            },
+            {
               "kind": "portfolio",
               "label": "書類応募（履歴書・ES・C++の作品）"
             },
@@ -4906,6 +4926,10 @@
           "sourceUrl": "https://recruit.8ing.co.jp/recruit/graduate/director-planner/",
           "flow": [
             {
+              "kind": "briefing",
+              "label": "会社説明会（任意）"
+            },
+            {
               "kind": "test",
               "label": "事前筆記試験"
             },
@@ -4915,7 +4939,7 @@
             },
             {
               "kind": "es",
-              "label": "書類選考"
+              "label": "書類選考（1〜2週間）"
             },
             {
               "kind": "interview",
@@ -4950,6 +4974,10 @@
           "sourceUrl": "https://recruit.8ing.co.jp/recruit/graduate/generalist/",
           "flow": [
             {
+              "kind": "briefing",
+              "label": "会社説明会（任意）"
+            },
+            {
               "kind": "test",
               "label": "事前筆記試験"
             },
@@ -4959,7 +4987,7 @@
             },
             {
               "kind": "es",
-              "label": "書類選考"
+              "label": "書類選考（1〜2週間）"
             },
             {
               "kind": "interview",
@@ -4995,12 +5023,12 @@
       "site": "https://www.8ing.co.jp/",
       "conditions": {
         "salary": 263000,
-        "salaryLabel": "大学・専門・高専・短大卒 月給26.3万円（固定残業代35時間分含む）",
+        "salaryLabel": "大学・専門・高専・短大卒 月給26万3,000円（固定残業代35時間分含む）",
         "sourceUrl": "https://recruit.8ing.co.jp/recruit/graduate/graphic-designer/"
       }
     },
     {
-      "lastChecked": "2026-12-26T00:10:38.696Z",
+      "lastChecked": "2026-12-29T03:54:11.097Z",
       "lastChanged": "2026-12-26T01:04:26.594Z",
       "error": null,
       "digest": "28卒向けの採用（ゲームプログラマー・Webプログラマー・UIデザイナー）をSRD Mypageで受付中。締切の記載はなく、エントリー後に会社説明会へ参加する流れ。",
@@ -5240,7 +5268,7 @@
       }
     },
     {
-      "lastChecked": "2026-12-26T00:10:39.866Z",
+      "lastChecked": "2026-12-29T03:54:12.513Z",
       "lastChanged": "2026-12-07T23:02:48.557Z",
       "error": null,
       "digest": "新卒採用ページは27卒（2027年3月卒業予定）向けの内容。28卒の募集はまだ見当たらない。",
@@ -5263,7 +5291,7 @@
       "site": "https://www.sas-tokyo.co.jp/"
     },
     {
-      "lastChecked": "2026-12-26T00:10:41.791Z",
+      "lastChecked": "2026-12-29T03:54:14.942Z",
       "lastChanged": "2026-12-26T01:04:26.594Z",
       "error": null,
       "digest": "新卒採用ページにプランナー・プログラマー・アーティスト・サウンド・ライセンスビジネスの職種紹介はあるが、対象の卒業年や受付状況の記載は無い。",
@@ -5286,7 +5314,7 @@
       "site": "https://www.snk-corp.co.jp/"
     },
     {
-      "lastChecked": "2026-12-26T00:10:43.436Z",
+      "lastChecked": "2026-12-29T03:54:15.684Z",
       "lastChanged": "2026-12-07T23:02:48.557Z",
       "error": null,
       "digest": "",
@@ -5305,7 +5333,7 @@
       "site": "https://www.nhn-playart.com/"
     },
     {
-      "lastChecked": "2026-12-26T00:10:45.397Z",
+      "lastChecked": "2026-12-29T03:54:17.942Z",
       "lastChanged": "2026-12-19T12:57:39.486Z",
       "error": null,
       "digest": "28卒向けの新卒本エントリーを2026年12月1日に開始。2027年3月5日にシナリオライター志望向けの1DAYインターンを開催予定。締切はページに記載なし。",
@@ -5408,8 +5436,8 @@
       "site": "https://www.mtwo.co.jp/"
     },
     {
-      "lastChecked": "2026-12-26T00:10:46.399Z",
-      "lastChanged": "2026-12-26T01:04:26.594Z",
+      "lastChecked": "2026-12-29T03:54:18.986Z",
+      "lastChanged": "2026-12-29T04:04:34.218Z",
       "error": null,
       "digest": "",
       "openings": [],
@@ -5449,7 +5477,7 @@
       "site": "https://www.elementree.co.jp/"
     },
     {
-      "lastChecked": "2026-12-26T00:10:49.940Z",
+      "lastChecked": "2026-12-29T03:54:22.730Z",
       "lastChanged": "2026-12-26T01:04:26.594Z",
       "error": null,
       "digest": "28卒の新卒採用を4職種（プランナー・デザイナー・プログラマー・サーバーサイド）で募集中。募集期限は2027年12月20日。会社説明会の予約はマイナビ2028で受付。",
@@ -5702,7 +5730,7 @@
       "site": "http://www.ofcr.co.jp/"
     },
     {
-      "lastChecked": "2026-12-26T00:10:50.757Z",
+      "lastChecked": "2026-12-29T03:54:23.912Z",
       "lastChanged": "2026-12-07T23:02:48.557Z",
       "error": null,
       "digest": "27卒の新卒採用は受付終了。28卒向けの募集はまだ掲載なし。",
@@ -5725,7 +5753,7 @@
       "site": "https://www.orca-inc.co.jp/"
     },
     {
-      "lastChecked": "2026-12-26T00:10:51.001Z",
+      "lastChecked": "2026-12-29T03:54:25.026Z",
       "lastChanged": "2026-12-07T23:02:48.557Z",
       "error": null,
       "digest": "新卒採用はマイナビのみで実施。ページに募集内容は無い。",
@@ -5769,7 +5797,7 @@
       "site": "https://www.altplus.co.jp/"
     },
     {
-      "lastChecked": "2026-12-26T00:10:51.912Z",
+      "lastChecked": "2026-12-29T03:54:26.564Z",
       "lastChanged": "2026-12-07T23:02:48.557Z",
       "error": null,
       "digest": "",
@@ -5792,7 +5820,7 @@
       "site": "https://kairosoft.net/"
     },
     {
-      "lastChecked": "2026-12-26T00:10:53.292Z",
+      "lastChecked": "2026-12-29T03:54:27.109Z",
       "lastChanged": "2026-12-26T01:04:26.594Z",
       "error": null,
       "digest": "プロセカ開発元。新卒はプランナー・シナリオ・背景・イラストを募集中。職種別のインターンとオンライン説明会も掲載（締切日の記載なし）。",
@@ -6258,7 +6286,7 @@
       "site": "https://colorfulpalette.co.jp/"
     },
     {
-      "lastChecked": "2026-12-26T00:10:53.607Z",
+      "lastChecked": "2026-12-29T03:54:27.493Z",
       "lastChanged": "2026-12-26T01:04:26.594Z",
       "error": null,
       "digest": "新卒採用ページに掲載中の募集はすべて27卒限定。28卒向けの募集はまだ出ていない。",
@@ -6322,7 +6350,7 @@
       "site": "https://www.camelot.co.jp/"
     },
     {
-      "lastChecked": "2026-12-26T00:10:54.012Z",
+      "lastChecked": "2026-12-29T03:54:27.760Z",
       "lastChanged": "2026-12-26T01:04:26.594Z",
       "error": null,
       "digest": "新卒向けと明記された募集は掲載なし。プログラマー職は「インターン応募を除き実務経験3年以上」が条件で、インターンの募集内容は今のページに載っていない。",
@@ -6368,7 +6396,7 @@
       "site": "http://qdsoft.co.jp/"
     },
     {
-      "lastChecked": "2026-12-26T00:10:54.437Z",
+      "lastChecked": "2026-12-29T03:54:28.593Z",
       "lastChanged": "2026-12-26T01:04:26.594Z",
       "error": null,
       "digest": "新卒採用は親会社サイバーエージェントで実施。自社ページの求人は中途のみで、28卒向けの募集は無い。",
@@ -6391,7 +6419,7 @@
       "site": "https://qualiarts.jp/"
     },
     {
-      "lastChecked": "2026-12-26T00:11:00.259Z",
+      "lastChecked": "2026-12-29T03:54:32.830Z",
       "lastChanged": "2026-12-26T01:04:26.594Z",
       "error": null,
       "digest": "28卒向けの新卒採用エントリーは2027年1月5日に受付開始。それに先立つオンライン企業研究セミナー（1月13日・2月10日）は申込受付中で、申込締切は各回の2日前。",
@@ -6552,7 +6580,7 @@
       "site": "http://cloud-creative-studios.com/"
     },
     {
-      "lastChecked": "2026-12-26T00:11:00.603Z",
+      "lastChecked": "2026-12-29T03:54:35.075Z",
       "lastChanged": "2026-12-07T23:02:48.557Z",
       "error": null,
       "digest": "",
@@ -6575,7 +6603,7 @@
       "site": "https://www.grasshopper.co.jp/"
     },
     {
-      "lastChecked": "2026-12-26T00:11:02.731Z",
+      "lastChecked": "2026-12-29T03:54:35.802Z",
       "lastChanged": "2026-12-26T01:04:26.594Z",
       "error": null,
       "digest": "新卒（実務経験2年未満も可）はアシスタント職として通年で応募を受け付け中。締切は無く、書類選考のあと面接。",
@@ -6669,7 +6697,7 @@
       "site": "https://www.klab.com/"
     },
     {
-      "lastChecked": "2026-12-26T00:11:03.348Z",
+      "lastChecked": "2026-12-29T03:54:36.518Z",
       "lastChanged": "2026-12-26T01:04:26.594Z",
       "error": null,
       "digest": "掲載はキャリア採用が中心。新卒採用情報への案内はあるが、28卒向けの内容は確認できていない。",
@@ -6711,7 +6739,7 @@
       "site": "https://www.granzella.co.jp/"
     },
     {
-      "lastChecked": "2026-12-26T00:11:04.072Z",
+      "lastChecked": "2026-12-29T03:54:38.919Z",
       "lastChanged": "2026-12-26T01:04:26.594Z",
       "error": null,
       "digest": "新卒採用ページは26卒向けのままで、全職種・全スタジオが募集終了。27卒・28卒向けの案内はまだ無い。",
@@ -6784,7 +6812,7 @@
       "site": "https://www.cri.co.jp/"
     },
     {
-      "lastChecked": "2026-12-26T00:11:04.076Z",
+      "lastChecked": "2026-12-29T03:54:40.674Z",
       "lastChanged": "2026-12-26T01:04:26.594Z",
       "error": null,
       "digest": "28卒向け本選考（4職種）は2026年12月14日18:00で応募受付を終了。職種別会社説明会も全日程終了。再募集する場合は採用サイトで案内。",
@@ -7023,7 +7051,7 @@
       }
     },
     {
-      "lastChecked": "2026-12-26T00:11:08.122Z",
+      "lastChecked": "2026-12-29T03:54:44.647Z",
       "lastChanged": "2026-12-26T01:04:26.594Z",
       "error": null,
       "digest": "新卒一括採用は行っておらず、個別応募のみ受付（掲載の求人は実務経験者向けが中心）。",
@@ -7065,7 +7093,7 @@
       "site": "https://www.grezzo.co.jp/"
     },
     {
-      "lastChecked": "2026-12-26T00:11:11.444Z",
+      "lastChecked": "2026-12-29T03:54:45.028Z",
       "lastChanged": "2026-12-26T01:04:26.594Z",
       "error": null,
       "digest": "グレンジ単体での新卒採用は行っておらず、エンジニア新卒は親会社サイバーエージェントの採用ページで受け付けている。",
@@ -7087,7 +7115,7 @@
       "site": "https://www.grenge.co.jp/"
     },
     {
-      "lastChecked": "2026-12-26T00:11:14.502Z",
+      "lastChecked": "2026-12-29T03:54:49.207Z",
       "lastChanged": "2026-12-07T23:02:48.557Z",
       "error": null,
       "digest": "",
@@ -7111,7 +7139,7 @@
       "site": "https://www.gbj.co.jp/"
     },
     {
-      "lastChecked": "2026-12-26T00:11:16.995Z",
+      "lastChecked": "2026-12-29T03:54:52.073Z",
       "lastChanged": "2026-12-07T23:02:48.557Z",
       "error": null,
       "digest": "新卒向けにプログラマー・プランナー・3Dデザイナー・UI/UXデザイナーを募集中（卒業年・締切の記載なし）。書類・作品選考、面接の2段階。",
@@ -7195,7 +7223,7 @@
       "site": "https://cloverlab.jp/"
     },
     {
-      "lastChecked": "2026-12-26T00:11:17.859Z",
+      "lastChecked": "2026-12-29T03:54:52.440Z",
       "lastChanged": "2026-12-26T01:04:26.594Z",
       "error": null,
       "digest": "新卒採用ページにプログラマ・デザイナ・プランナの募集要項はあるが、対象の卒業年や受付時期の記載は無い。",
@@ -7224,7 +7252,7 @@
       }
     },
     {
-      "lastChecked": "2026-12-26T00:11:18.403Z",
+      "lastChecked": "2026-12-29T03:54:53.891Z",
       "lastChanged": "2026-12-07T23:02:48.557Z",
       "error": null,
       "digest": "2027年度新卒採用のみで、28卒向けの記載は無い。",
@@ -7261,7 +7289,7 @@
       "site": "https://www.geishatokyo.com/"
     },
     {
-      "lastChecked": "2026-12-26T00:11:18.728Z",
+      "lastChecked": "2026-12-29T03:54:54.114Z",
       "lastChanged": "2026-12-11T14:58:53.980Z",
       "error": null,
       "digest": "28卒向け新卒採用のエントリーを受付中（締切2027年4月30日）。企画・プログラマー・3Dアーティスト各職種を募集。",
@@ -7390,7 +7418,7 @@
       "site": "https://www.kojimaproductions.jp/"
     },
     {
-      "lastChecked": "2026-12-26T00:11:21.781Z",
+      "lastChecked": "2026-12-29T03:54:57.735Z",
       "lastChanged": "2026-12-26T01:04:26.594Z",
       "error": null,
       "digest": "28卒の本選考は2027年1月に募集開始の予定。1月は企業説明会とエンジニア・グッズ企画の職種別説明会をオンラインで開催。長期インターンも募集中。",
@@ -7668,7 +7696,7 @@
       "site": "https://www.compileheart.com/"
     },
     {
-      "lastChecked": "2026-12-26T00:11:22.029Z",
+      "lastChecked": "2026-12-29T03:54:58.393Z",
       "lastChanged": "2026-12-26T01:04:26.594Z",
       "error": null,
       "digest": "28卒向けの新卒を募集中で、一次募集の締切は2027年3月14日（随時応募可）。冬季インターン（作品チェックバック会）は2027年1月15日が申込締切。職種別のオンライン説明会は12月22日で全日程が終了。",
@@ -7793,8 +7821,8 @@
       }
     },
     {
-      "lastChecked": "2026-12-26T00:11:22.192Z",
-      "lastChanged": "2026-12-26T01:04:26.594Z",
+      "lastChecked": "2026-12-29T03:54:59.442Z",
+      "lastChanged": "2026-12-29T04:04:34.218Z",
       "error": null,
       "digest": "新卒採用ページに職種一覧（ゲーム開発プログラマー・3DCGデザイナー等）があるが、対象卒業年や募集時期の記載は無い。",
       "openings": [],
@@ -7816,7 +7844,7 @@
       "site": "https://cshd.cyberstep.com/"
     },
     {
-      "lastChecked": "2026-12-26T00:11:24.321Z",
+      "lastChecked": "2026-12-29T03:54:59.792Z",
       "lastChanged": "2026-12-26T01:04:26.594Z",
       "error": null,
       "digest": "27卒の採用は終了。28卒向けは実務体験型の学生インターン（エンジニア・総合職2種）を2027年1月31日まで募集中。",
@@ -7969,7 +7997,7 @@
       "site": "https://www.success-corp.co.jp/"
     },
     {
-      "lastChecked": "2026-12-26T00:11:25.045Z",
+      "lastChecked": "2026-12-29T03:55:00.162Z",
       "lastChanged": "2026-12-07T23:02:48.557Z",
       "error": null,
       "digest": "",
@@ -7992,7 +8020,7 @@
       "site": "https://www.safarigames.com/"
     },
     {
-      "lastChecked": "2026-12-26T00:11:27.018Z",
+      "lastChecked": "2026-12-29T03:55:00.209Z",
       "lastChanged": "2026-12-07T23:02:48.557Z",
       "error": null,
       "digest": "新卒ページは27卒向けのみ。インターンは内容確定後にサイトで告知予定。",
@@ -8043,7 +8071,7 @@
       "site": "https://www.sandlot.jp/"
     },
     {
-      "lastChecked": "2026-12-26T00:11:27.882Z",
+      "lastChecked": "2026-12-29T03:55:02.349Z",
       "lastChanged": "2026-12-07T23:02:48.557Z",
       "error": null,
       "digest": "2026年度の新卒採用の掲載のみで、28卒向けの募集は見当たらない。",
@@ -8065,9 +8093,9 @@
       "site": "https://www.caproduction.co.jp/"
     },
     {
-      "lastChecked": "2026-12-26T00:11:28.991Z",
+      "lastChecked": "2026-12-29T03:55:03.867Z",
       "lastChanged": "2026-12-07T23:02:48.557Z",
-      "error": null,
+      "error": "fetch failed",
       "digest": "新卒採用（プランナー・プログラマー・デザイナー）を通年で受付。締切の記載は無い。インターンは27卒相当（来年度4月入社可の方）のため対象外。",
       "openings": [
         {
@@ -8128,8 +8156,8 @@
       "site": "https://gzeal.co.jp/"
     },
     {
-      "lastChecked": "2026-12-26T00:11:29.037Z",
-      "lastChanged": "2026-12-07T23:02:48.557Z",
+      "lastChecked": "2026-12-29T03:55:04.137Z",
+      "lastChanged": "2026-12-29T04:04:34.218Z",
       "error": null,
       "digest": "",
       "openings": [],
@@ -8151,7 +8179,7 @@
       "site": "https://g2-studios.net/"
     },
     {
-      "lastChecked": "2026-12-26T00:11:29.606Z",
+      "lastChecked": "2026-12-29T03:55:04.698Z",
       "lastChanged": "2026-12-07T23:02:48.557Z",
       "error": null,
       "digest": "27新卒採用の告知のみで、28卒向けの掲載なし。2026年3月にポリゴンマジックと合併。",
@@ -8194,8 +8222,8 @@
       "site": "https://www.g-blossom.com/"
     },
     {
-      "lastChecked": "2026-12-26T00:11:29.820Z",
-      "lastChanged": "2026-12-26T01:04:26.594Z",
+      "lastChecked": "2026-12-29T03:55:04.733Z",
+      "lastChanged": "2026-12-29T04:04:34.218Z",
       "error": null,
       "digest": "掲載中の新卒8職種はすべて2027年3月卒向け（12月31日まで）。28卒向けの募集はまだ無い。",
       "openings": [],
@@ -8223,7 +8251,7 @@
       }
     },
     {
-      "lastChecked": "2026-12-26T00:11:30.039Z",
+      "lastChecked": "2026-12-29T03:55:05.410Z",
       "lastChanged": "2026-12-07T23:02:48.557Z",
       "error": null,
       "digest": "28卒向けの新卒採用は「零次募集」が2027年1月7日（消印有効）まで。作品提出で応募する。",
@@ -8308,7 +8336,7 @@
       }
     },
     {
-      "lastChecked": "2026-12-26T00:11:30.703Z",
+      "lastChecked": "2026-12-29T03:55:05.670Z",
       "lastChanged": "2026-12-07T23:02:48.557Z",
       "error": null,
       "digest": "",
@@ -8374,7 +8402,7 @@
       "site": "https://www.geniussonority.co.jp/"
     },
     {
-      "lastChecked": "2026-12-26T00:11:32.523Z",
+      "lastChecked": "2026-12-29T03:55:06.210Z",
       "lastChanged": "2026-12-26T01:04:26.594Z",
       "error": null,
       "digest": "28卒向けの募集はまだ公開されていない。新卒の応募詳細は公式ページとマイナビで案内される。",
@@ -8408,7 +8436,7 @@
       }
     },
     {
-      "lastChecked": "2026-12-26T00:11:33.191Z",
+      "lastChecked": "2026-12-29T03:55:07.956Z",
       "lastChanged": "2026-12-07T23:02:48.557Z",
       "error": null,
       "digest": "",
@@ -8430,7 +8458,7 @@
       "site": "https://www.shift.gr.jp/"
     },
     {
-      "lastChecked": "2026-12-26T00:11:35.349Z",
+      "lastChecked": "2026-12-29T03:55:08.774Z",
       "lastChanged": "2026-12-07T23:02:48.557Z",
       "error": null,
       "digest": "",
@@ -8454,7 +8482,7 @@
       "site": "https://www.sugarcut.co.jp/"
     },
     {
-      "lastChecked": "2026-12-26T00:11:37.055Z",
+      "lastChecked": "2026-12-29T03:55:10.083Z",
       "lastChanged": "2026-12-07T23:02:48.557Z",
       "error": null,
       "digest": "2027年度新卒のエントリー受付は締切済み。28卒向けの募集はまだ掲載されていない。",
@@ -8546,7 +8574,7 @@
       "site": "https://www.thinkandfeel.co.jp/"
     },
     {
-      "lastChecked": "2026-12-26T00:11:37.090Z",
+      "lastChecked": "2026-12-29T03:55:10.758Z",
       "lastChanged": "2026-12-07T23:02:48.557Z",
       "error": null,
       "digest": "",
@@ -8589,8 +8617,8 @@
       "site": "https://www.starfactory-inc.co.jp/"
     },
     {
-      "lastChecked": "2026-12-26T00:11:37.623Z",
-      "lastChanged": "2026-12-26T01:04:26.594Z",
+      "lastChecked": "2026-12-29T03:55:12.849Z",
+      "lastChanged": "2026-12-29T04:04:34.218Z",
       "error": null,
       "digest": "28卒向けの新卒採用を募集中。プランナー・クライアントエンジニア・2D/UIデザイナーは受付中で、3DCG系4職種は2月頃にエントリー開始予定。締切の記載なし。",
       "openings": [
@@ -8836,7 +8864,7 @@
       "site": "https://www.sting.co.jp/"
     },
     {
-      "lastChecked": "2026-12-26T00:11:39.556Z",
+      "lastChecked": "2026-12-29T03:55:12.954Z",
       "lastChanged": "2026-12-07T23:02:48.557Z",
       "error": null,
       "digest": "新卒の職種一覧はあるが、本年度の応募枠は調整中と書かれている。",
@@ -8858,7 +8886,7 @@
       "site": "https://www.smileaxe.com/"
     },
     {
-      "lastChecked": "2026-12-26T00:11:40.031Z",
+      "lastChecked": "2026-12-29T03:55:13.166Z",
       "lastChanged": "2026-12-26T01:04:26.594Z",
       "error": null,
       "digest": "",
@@ -8881,7 +8909,7 @@
       "site": "https://smileboom.com/"
     },
     {
-      "lastChecked": "2026-12-26T00:11:40.828Z",
+      "lastChecked": "2026-12-29T03:55:14.542Z",
       "lastChanged": "2026-12-26T01:04:26.594Z",
       "error": null,
       "digest": "28卒向けの新卒採用（プログラマー・プランナー・デザイナー）を募集中。締切の記載は無く、応募はメールまたはマイナビ My Career Box。",
@@ -9034,7 +9062,7 @@
       }
     },
     {
-      "lastChecked": "2026-12-26T00:11:41.907Z",
+      "lastChecked": "2026-12-29T03:55:15.349Z",
       "lastChanged": "2026-12-26T01:04:26.594Z",
       "error": null,
       "digest": "職場密着インターン（2027年2月以降実施）のエントリーは2026年11月2日に締切済み。本選考の28卒向け情報はまだ掲載なし。",
@@ -9117,8 +9145,8 @@
       "site": "http://www.sonicpowered.co.jp/"
     },
     {
-      "lastChecked": "2026-12-26T00:11:42.549Z",
-      "lastChanged": "2026-12-26T01:04:26.594Z",
+      "lastChecked": "2026-12-29T03:55:16.548Z",
+      "lastChanged": "2026-12-29T04:04:34.218Z",
       "error": null,
       "digest": "28卒向けの募集はまだ掲載なし。現在は27卒向けの新卒採用（エンジニア職・総合職）のみ掲載。",
       "openings": [],
@@ -9169,7 +9197,7 @@
       "site": "https://soleilgamestudios.com/"
     },
     {
-      "lastChecked": "2026-12-26T00:11:42.970Z",
+      "lastChecked": "2026-12-29T03:55:19.974Z",
       "lastChanged": "2026-12-26T01:04:26.594Z",
       "error": null,
       "digest": "採用ページに「2028年度 新卒採用」の入口がある。募集内容と締切は就活ナビサイト側に掲載。",
@@ -9213,7 +9241,7 @@
       "site": "https://www.taito.co.jp/"
     },
     {
-      "lastChecked": "2026-12-26T00:11:43.398Z",
+      "lastChecked": "2026-12-29T03:55:20.143Z",
       "lastChanged": "2026-12-19T12:57:39.486Z",
       "error": null,
       "digest": "",
@@ -9236,7 +9264,7 @@
       "site": "https://www.tamsoft.co.jp/"
     },
     {
-      "lastChecked": "2026-12-26T00:11:44.773Z",
+      "lastChecked": "2026-12-29T03:55:22.392Z",
       "lastChanged": "2026-12-26T01:04:26.594Z",
       "error": null,
       "digest": "新卒採用はグリーグループ全体で実施。グループの募集要項ページで2028年3月卒業見込み向けにエンジニア・エンタメ総合職・ゲームプランナー・デザイナー職を募集中（締切の記載なし）。",
@@ -9296,7 +9324,7 @@
       }
     },
     {
-      "lastChecked": "2026-12-26T00:11:46.446Z",
+      "lastChecked": "2026-12-29T03:55:24.140Z",
       "lastChanged": "2026-12-07T23:02:48.557Z",
       "error": null,
       "digest": "2028年度新卒採用は準備中（2027年度分は受付終了）。",
@@ -9318,7 +9346,7 @@
       "site": "https://www.dank-hearts.co.jp/"
     },
     {
-      "lastChecked": "2026-12-26T00:11:48.230Z",
+      "lastChecked": "2026-12-29T03:55:26.092Z",
       "lastChanged": "2026-12-07T23:02:48.557Z",
       "error": null,
       "digest": "",
@@ -9403,10 +9431,10 @@
       "site": "https://www.dworks-ent.com/"
     },
     {
-      "lastChecked": "2026-12-26T00:11:51.565Z",
-      "lastChanged": "2026-12-26T01:04:26.594Z",
+      "lastChecked": "2026-12-29T03:55:26.880Z",
+      "lastChanged": "2026-12-29T04:04:34.218Z",
       "error": null,
-      "digest": "テンダゲームスの求人は中途採用のみで、28卒向けの募集は未掲載。親会社テンダでは2028年度新卒のエンジニア職（業務システム開発など）の求人が出ている。",
+      "digest": "テンダゲームスの求人は経験者向けの中途採用のみで、新卒・インターンの募集は掲載されていない。",
       "openings": [],
       "id": "tendagames",
       "name": "テンダゲームス",
@@ -9426,7 +9454,7 @@
       "site": "https://tendagames.co.jp/"
     },
     {
-      "lastChecked": "2026-12-26T00:11:52.723Z",
+      "lastChecked": "2026-12-29T03:55:27.547Z",
       "lastChanged": "2026-12-07T23:02:48.557Z",
       "error": null,
       "digest": "",
@@ -9451,7 +9479,7 @@
       "site": "https://www.toydea.com/"
     },
     {
-      "lastChecked": "2026-12-26T00:11:54.180Z",
+      "lastChecked": "2026-12-29T03:55:29.632Z",
       "lastChanged": "2026-12-07T23:02:48.557Z",
       "error": null,
       "digest": "",
@@ -9474,7 +9502,7 @@
       "site": "https://www.toylogic.co.jp/"
     },
     {
-      "lastChecked": "2026-12-26T00:11:55.979Z",
+      "lastChecked": "2026-12-29T03:55:31.672Z",
       "lastChanged": "2026-12-26T01:04:26.594Z",
       "error": null,
       "digest": "28卒向けの新卒採用を職種別にプレエントリー受付中。サウンド以外の応募書類の提出期間は1月8日〜21日（ページの年は「2026年」表記のため要確認）、サウンドは4月受付開始予定。会社説明会も申込受付中。",
@@ -9751,10 +9779,10 @@
       }
     },
     {
-      "lastChecked": "2026-12-26T00:11:56.906Z",
-      "lastChanged": "2026-12-26T01:04:26.594Z",
+      "lastChecked": "2026-12-29T03:55:31.679Z",
+      "lastChanged": "2026-12-29T04:04:34.218Z",
       "error": null,
-      "digest": "28卒の本選考を職種別に受付中（ゲームはエンジニア・プランナー・プロデューサー候補・職種マッチング、ほかWebエンジニアとビジネス職）。締切の記載は無く、ゲーム職は定員に達し次第終了。1月に職種別のオンライン説明会あり。",
+      "digest": "28卒の本選考を職種別に受付中（ゲームはエンジニア・プランナー・プロデューサー候補・職種マッチング、ほかWebエンジニアとビジネス職）。締切の記載は無く、ゲーム職は定員に達し次第終了。1月〜2月初めに職種別のオンライン説明会あり。",
       "openings": [
         {
           "title": "【ゲーム】『28卒』エンジニア（東京）",
@@ -9874,7 +9902,6 @@
           "location": "東京都（新宿・代々木のサテライトオフィス）",
           "summary": "ゲームのプロデューサー直下で、数字の分析や進行管理、施策の判断を実務で学ぶ新卒枠。定員に達し次第終了。",
           "sourceUrl": "https://recruit.jobcan.jp/donuts/job_offers/2300076/",
-          "flowSourceUrl": "https://recruit.jobcan.jp/donuts/job_offers/2300076/",
           "flow": [
             {
               "kind": "entry",
@@ -9901,6 +9928,7 @@
               "label": "内定"
             }
           ],
+          "flowSourceUrl": "https://recruit.jobcan.jp/donuts/job_offers/2300076/",
           "id": "17733d457eff",
           "companyId": "donuts",
           "firstSeen": "2026-12-08"
@@ -9921,6 +9949,7 @@
           "location": "東京都",
           "summary": "職種未定でDONUTS GAMESに応募できるコース。書類通過後に人事と面談し合う職種を一緒に考える。",
           "sourceUrl": "https://recruit.jobcan.jp/donuts/list?category_id=91084",
+          "flow": [],
           "id": "13eda22cfd36",
           "companyId": "donuts",
           "firstSeen": "2026-12-08"
@@ -9938,11 +9967,12 @@
           ],
           "applyStart": "",
           "deadline": "",
-          "period": "業界研究会: 2026/12/28 13:30・2027/1/13 17:00・1/29 12:30／職種研究会: 2027/1/6 16:00・1/22 12:30・2/3 15:30",
+          "period": "業界研究会: 2027/1/13 17:00・1/29 12:30／職種研究会: 2027/1/6 16:00・1/22 12:30・2/3 15:30",
           "format": "online",
           "location": "オンライン",
           "summary": "ゲーム事業部の会社説明会と、ゲーム業界研究会・ゲーム職種研究会。オンライン開催で、予約フォームから申し込む。",
           "sourceUrl": "https://recruit.jobcan.jp/donuts/job_offers/2279358",
+          "flow": [],
           "id": "0bb161984c43",
           "companyId": "donuts",
           "firstSeen": "2026-12-11"
@@ -9965,6 +9995,7 @@
           "location": "オンライン",
           "summary": "Webエンジニア・サービス企画・ビジネス職の職種別オンライン説明会。各1時間、職種ごとの予約フォームから申し込む。",
           "sourceUrl": "https://recruit.jobcan.jp/donuts/job_offers/2279358",
+          "flow": [],
           "id": "a9aa1f6b811c",
           "companyId": "donuts",
           "firstSeen": "2026-12-11"
@@ -10189,7 +10220,6 @@
           "location": "東京都渋谷区代々木（本社）",
           "summary": "営業・サービス企画・マーケティングなど、適性を見て配属を決めるビジネス職。1年目から事業成長を担う。",
           "sourceUrl": "https://recruit.jobcan.jp/donuts/job_offers/2275173",
-          "flowSourceUrl": "https://recruit.jobcan.jp/donuts/job_offers/2275173",
           "flow": [
             {
               "kind": "entry",
@@ -10220,6 +10250,7 @@
               "label": "内定"
             }
           ],
+          "flowSourceUrl": "https://recruit.jobcan.jp/donuts/job_offers/2275173",
           "id": "1bec5240b1a8",
           "companyId": "donuts",
           "firstSeen": "2026-12-08"
@@ -10289,7 +10320,7 @@
       "site": "https://www.donuts.ne.jp/",
       "conditions": {
         "salary": 300000,
-        "salaryLabel": "学部卒 年俸360万円〜（月額30万円、固定残業45時間分含む）※ゲームエンジニアは年俸400万円〜",
+        "salaryLabel": "四年制大卒 年俸360万円〜（月額30万円、固定残業代45時間分含む）。エンジニア（東京）は年俸400万円〜",
         "sourceUrl": "https://recruit.jobcan.jp/donuts/job_offers/2278498"
       }
     },
@@ -10312,7 +10343,7 @@
       "site": "https://dokidoki.co.jp/"
     },
     {
-      "lastChecked": "2026-12-26T00:11:57.534Z",
+      "lastChecked": "2026-12-29T03:55:33.693Z",
       "lastChanged": "2026-12-19T12:57:39.486Z",
       "error": null,
       "digest": "プランナー・グラフィックデザイナー（3D・2D）・プログラマーを新卒（既卒・第二新卒も可）で募集。通年の受付とみられ、卒業年・締切の記載は無い。",
@@ -10401,7 +10432,7 @@
       "site": "https://www.tri-crescendo.co.jp/"
     },
     {
-      "lastChecked": "2026-12-26T00:11:57.906Z",
+      "lastChecked": "2026-12-29T03:55:34.156Z",
       "lastChanged": "2026-12-26T01:04:26.594Z",
       "error": null,
       "digest": "2026年12月15日に28卒本選考の応募受付を開始。エンジニア職・デザイナー職（UI/UX）・IPプロデュース／ビジネス総合職を募集中。締切の記載は無し。",
@@ -10492,7 +10523,7 @@
       }
     },
     {
-      "lastChecked": "2026-12-26T00:11:58.232Z",
+      "lastChecked": "2026-12-29T03:55:35.661Z",
       "lastChanged": "2026-12-26T01:04:26.594Z",
       "error": null,
       "digest": "28卒の新卒採用（プランナー・プログラマー・デザイナー）を公開中。締切や応募方法は就職情報サイトで案内。",
@@ -10539,7 +10570,7 @@
       "site": "https://www.nowpro.co.jp/"
     },
     {
-      "lastChecked": "2026-12-26T00:11:59.335Z",
+      "lastChecked": "2026-12-29T03:55:38.509Z",
       "lastChanged": "2026-12-26T01:04:26.594Z",
       "error": null,
       "digest": "新卒は通年採用だが、掲載中の新卒募集（プログラマー・デザイナー・セカンドプロデューサー）の対象は2027年3月卒。28卒向けの記載はまだ無い。",
@@ -10569,10 +10600,10 @@
       }
     },
     {
-      "lastChecked": "2026-12-26T00:12:04.435Z",
-      "lastChanged": "2026-12-07T23:02:48.557Z",
+      "lastChecked": "2026-12-29T03:55:42.034Z",
+      "lastChanged": "2026-12-29T04:04:34.218Z",
       "error": null,
-      "digest": "新卒採用は2027年度卒向けのみ掲載で、28卒向けは未掲載。",
+      "digest": "新卒採用は2027年度卒向けのみ掲載で、28卒向けは未掲載。27卒の一次募集は締切が2026年1月31日だった。",
       "openings": [],
       "id": "nippon1",
       "name": "日本一ソフトウェア",
@@ -10591,7 +10622,13 @@
         "岐阜",
         "大阪"
       ],
-      "site": "https://nippon1.co.jp/"
+      "site": "https://nippon1.co.jp/",
+      "conditions": {
+        "salary": 200000,
+        "salaryLabel": "四大・大学院卒 月給20万円（27卒の募集要項）",
+        "holidays": 122,
+        "sourceUrl": "https://nippon1.co.jp/recruit/newgrads2027.html"
+      }
     },
     {
       "lastChecked": null,
@@ -10634,7 +10671,7 @@
       "site": "https://www.falcom.co.jp/"
     },
     {
-      "lastChecked": "2026-12-26T00:12:04.855Z",
+      "lastChecked": "2026-12-29T03:55:42.110Z",
       "lastChanged": "2026-12-19T12:57:39.486Z",
       "error": null,
       "digest": "2028年卒向けのプレエントリーを受付中（大阪・東京）。説明会・月末の応募締切などはプレエントリー者に随時案内される。",
@@ -10701,7 +10738,7 @@
       "site": "https://neilo.co.jp/"
     },
     {
-      "lastChecked": "2026-12-26T00:12:05.788Z",
+      "lastChecked": "2026-12-29T03:55:42.258Z",
       "lastChanged": "2026-12-26T01:04:26.594Z",
       "error": null,
       "digest": "札幌で新卒エンジニア（3名）を募集中。対象は各年度の3月末卒業見込みで、締切の記載はない。",
@@ -10808,7 +10845,7 @@
       "site": "https://company.nexon.co.jp/"
     },
     {
-      "lastChecked": "2026-12-26T00:12:07.687Z",
+      "lastChecked": "2026-12-29T03:55:43.645Z",
       "lastChanged": "2026-12-07T23:02:48.557Z",
       "error": null,
       "digest": "",
@@ -10830,7 +10867,7 @@
       "site": "https://www.nestopi.co.jp/"
     },
     {
-      "lastChecked": "2026-12-26T00:12:09.465Z",
+      "lastChecked": "2026-12-29T03:55:45.640Z",
       "lastChanged": "2026-12-07T23:02:48.557Z",
       "error": null,
       "digest": "",
@@ -10848,7 +10885,7 @@
       "note": "採用ページは中途のみ（新卒の募集ページが無い）"
     },
     {
-      "lastChecked": "2026-12-26T00:12:10.503Z",
+      "lastChecked": "2026-12-29T03:55:46.055Z",
       "lastChanged": "2026-12-07T23:02:48.557Z",
       "error": null,
       "digest": "現在ページに載っているのは27卒向けの募集（2027年1月31日まで）。28卒向けの募集はまだ公開されていない。",
@@ -10900,7 +10937,7 @@
       "site": "https://bael.jp/"
     },
     {
-      "lastChecked": "2026-12-26T00:12:10.884Z",
+      "lastChecked": "2026-12-29T03:55:48.007Z",
       "lastChanged": "2026-12-07T23:02:48.557Z",
       "error": null,
       "digest": "",
@@ -10964,7 +11001,7 @@
       "site": "http://www.hamster.co.jp/"
     },
     {
-      "lastChecked": "2026-12-26T00:12:11.619Z",
+      "lastChecked": "2026-12-29T03:55:50.942Z",
       "lastChanged": "2026-12-26T01:04:26.594Z",
       "error": null,
       "digest": "28卒・第二新卒向けの募集要項を公開し、採用マイページで登録受付中。2月15日のプログラマー向け仕事紹介イベントは応募受付中で、2〜3月に職種別のオンライン会社説明会を予定。",
@@ -11146,7 +11183,7 @@
       }
     },
     {
-      "lastChecked": "2026-12-26T00:12:14.367Z",
+      "lastChecked": "2026-12-29T03:55:51.851Z",
       "lastChanged": "2026-12-07T23:02:48.557Z",
       "error": null,
       "digest": "",
@@ -11171,7 +11208,7 @@
       "site": "https://www.bullets.co.jp/"
     },
     {
-      "lastChecked": "2026-12-26T00:12:15.054Z",
+      "lastChecked": "2026-12-29T03:55:52.470Z",
       "lastChanged": "2026-12-07T23:02:48.557Z",
       "error": null,
       "digest": "2028年度入社の新卒採用を職種別（プランナー・エンジニア・デザイナー・サウンド）に募集中。締切の記載は無し。",
@@ -11484,7 +11521,7 @@
       }
     },
     {
-      "lastChecked": "2026-12-26T00:12:15.933Z",
+      "lastChecked": "2026-12-29T03:55:52.471Z",
       "lastChanged": "2026-12-07T23:02:48.557Z",
       "error": null,
       "digest": "28卒向けの募集要項が2026年11月に更新済み。締切や選考の流れはトップページには載っておらず、募集要項ページで確認が必要。",
@@ -11528,7 +11565,7 @@
       "site": "https://lab.bandainamco-am.co.jp/"
     },
     {
-      "lastChecked": "2026-12-26T00:12:16.931Z",
+      "lastChecked": "2026-12-29T03:55:52.970Z",
       "lastChanged": null,
       "error": "fetch failed",
       "digest": "",
@@ -11631,7 +11668,7 @@
       "site": "https://bexide.co.jp/"
     },
     {
-      "lastChecked": "2026-12-26T00:12:17.529Z",
+      "lastChecked": "2026-12-29T03:55:53.635Z",
       "lastChanged": "2026-12-07T23:02:48.557Z",
       "error": null,
       "digest": "",
@@ -11653,12 +11690,17 @@
       "site": "https://visual-arts.jp/"
     },
     {
-      "lastChecked": "2026-12-26T00:12:17.552Z",
-      "lastChanged": "2026-12-26T01:04:26.594Z",
+      "lastChecked": "2026-12-29T03:55:54.424Z",
+      "lastChanged": "2026-12-29T04:04:34.218Z",
       "error": null,
-      "digest": "新卒の募集ページ（エンジニア・プランナー・3Dアーティスト・UIデザイナー）は卒業年の記載がなく、会社説明会（次回2027年1月13日）は中途・27卒向け。UEエンジニアの長期インターンを受付中。",
+      "digest": "新卒の募集ページ（エンジニア・プランナー・3Dアーティスト・UIデザイナー等）は卒業年の記載がなく、会社説明会（次回2027年1月13日）は中途・27卒向け。UEエンジニアの長期インターンを受付中。",
       "openings": [
         {
+          "title": "UEエンジニア募集！ゲーム/自動車/放送のコンテンツ制作（長期インターン）",
+          "type": "internship",
+          "roles": [
+            "programmer"
+          ],
           "graduationYears": [
             2028
           ],
@@ -11667,13 +11709,9 @@
           "period": "週3日〜、1日7.30h〜（10:30〜19:30の間）",
           "format": "onsite",
           "location": "東京都品川区（大崎・五反田）",
-          "title": "UEエンジニア募集！ゲーム/自動車/放送のコンテンツ制作（長期インターン）",
-          "type": "internship",
-          "roles": [
-            "programmer"
-          ],
           "summary": "Unreal Engineのエンジニアとして働く長期インターン。時給1,280円〜、交通費支給。他の職種は募集停止中。",
           "sourceUrl": "https://01intern.com/corporation/824",
+          "flow": [],
           "id": "28fc9c6bfb3c",
           "companyId": "historia",
           "firstSeen": "2026-12-26"
@@ -11698,7 +11736,7 @@
       "site": "https://historia.co.jp/",
       "conditions": {
         "salary": 230000,
-        "salaryLabel": "新卒 月給23万円",
+        "salaryLabel": "月給23万円（新卒・ゲーム エンジニア）",
         "sourceUrl": "https://historia.co.jp/recruit/recruit-19642/"
       }
     },
@@ -11724,7 +11762,7 @@
       "site": "https://www.pittcompany.com/"
     },
     {
-      "lastChecked": "2026-12-26T00:12:17.584Z",
+      "lastChecked": "2026-12-29T03:55:54.484Z",
       "lastChanged": "2026-12-07T23:02:48.557Z",
       "error": null,
       "digest": "",
@@ -11772,7 +11810,7 @@
       "site": "https://www.hunex.co.jp/"
     },
     {
-      "lastChecked": "2026-12-26T00:12:18.110Z",
+      "lastChecked": "2026-12-29T03:55:54.609Z",
       "lastChanged": "2026-12-07T23:02:48.557Z",
       "error": null,
       "digest": "",
@@ -11852,7 +11890,7 @@
       "site": "https://www.vridge.co.jp/"
     },
     {
-      "lastChecked": "2026-12-26T00:12:18.246Z",
+      "lastChecked": "2026-12-29T03:55:54.810Z",
       "lastChanged": "2026-12-07T23:02:48.557Z",
       "error": null,
       "digest": "",
@@ -11875,7 +11913,7 @@
       "site": "https://www.flamehearts.co.jp/"
     },
     {
-      "lastChecked": "2026-12-26T00:12:18.782Z",
+      "lastChecked": "2026-12-29T03:55:55.486Z",
       "lastChanged": "2026-12-26T01:04:26.594Z",
       "error": null,
       "digest": "2028年度新卒採用を2026年12月1日に開始。プログラマー・ゲームデザイナー（プランナー）・アーティスト（CGデザイナー）の3職種を募集中で、会社説明会は準備中。",
@@ -11963,7 +12001,7 @@
       }
     },
     {
-      "lastChecked": "2026-12-26T00:12:19.738Z",
+      "lastChecked": "2026-12-29T03:55:56.396Z",
       "lastChanged": "2026-12-26T01:04:26.594Z",
       "error": null,
       "digest": "27卒の新卒採用は2026年10月に終了。28卒向けの募集はまだ掲載なし（現在は中途採用のみ）。",
@@ -11991,7 +12029,7 @@
       }
     },
     {
-      "lastChecked": "2026-12-26T00:12:20.053Z",
+      "lastChecked": "2026-12-29T03:55:57.121Z",
       "lastChanged": "2026-12-26T01:04:26.594Z",
       "error": null,
       "digest": "求人一覧に新卒採用の枠があり、本年度または来年度に卒業予定の人（28卒を含む）が対象。職種・締切の記載はない。",
@@ -12083,7 +12121,7 @@
       "site": "https://poppin-games.com/"
     },
     {
-      "lastChecked": "2026-12-26T00:12:22.896Z",
+      "lastChecked": "2026-12-29T03:56:00.007Z",
       "lastChanged": "2026-12-07T23:02:48.557Z",
       "error": null,
       "digest": "27卒の新卒採用エントリーは2026年11月に終了。28卒向けの募集はまだ出ていない。",
@@ -12105,7 +12143,7 @@
       "site": "https://www.ponos.jp/"
     },
     {
-      "lastChecked": "2026-12-26T00:12:23.493Z",
+      "lastChecked": "2026-12-29T03:56:00.442Z",
       "lastChanged": "2026-12-26T01:04:26.594Z",
       "error": null,
       "digest": "CGアーティストの春期インターン（2〜3月）の応募は12月31日まで。新卒プログラマーは通年で受付中。",
@@ -12428,7 +12466,7 @@
       "site": "https://www.m-craft.com/"
     },
     {
-      "lastChecked": "2026-12-26T00:12:23.749Z",
+      "lastChecked": "2026-12-29T03:56:02.149Z",
       "lastChanged": "2026-12-26T01:04:26.594Z",
       "error": null,
       "digest": "27卒の募集は終了し、28卒の案内は後日サイトとSNSで告知予定。未経験向けドットデザイナーの有償インターンを募集中。",
@@ -12530,7 +12568,7 @@
       "site": "https://mankindgames.jp/"
     },
     {
-      "lastChecked": "2026-12-26T00:12:24.738Z",
+      "lastChecked": "2026-12-29T03:56:03.641Z",
       "lastChanged": "2026-12-07T23:02:48.557Z",
       "error": null,
       "digest": "新卒採用ページに職種別の募集要項はあるが、卒業年や締切の記載がなく、28卒向けと確認できない。",
@@ -12554,7 +12592,7 @@
       "site": "https://mutan.co.jp/"
     },
     {
-      "lastChecked": "2026-12-26T00:12:25.509Z",
+      "lastChecked": "2026-12-29T03:56:03.731Z",
       "lastChanged": "2026-12-07T23:02:48.557Z",
       "error": null,
       "digest": "",
@@ -12599,7 +12637,7 @@
       "site": "https://mages.co.jp/"
     },
     {
-      "lastChecked": "2026-12-26T00:12:26.276Z",
+      "lastChecked": "2026-12-29T03:56:03.852Z",
       "lastChanged": "2026-12-07T23:02:48.557Z",
       "error": null,
       "digest": "新卒採用ページは「本年度の募集は終了しました」の表示。28卒向けの募集は未公開。",
@@ -12622,7 +12660,7 @@
       "site": "https://ssl.media-vision.co.jp/"
     },
     {
-      "lastChecked": "2026-12-26T00:12:27.456Z",
+      "lastChecked": "2026-12-29T03:56:04.519Z",
       "lastChanged": "2026-12-26T01:04:26.594Z",
       "error": null,
       "digest": "東京本部で新卒のプランナー・3Dモデルデザイナー（キャラクター）・3Dモーションデザイナーを募集中。締切の記載なし、年の明記もなし。",
@@ -12795,7 +12833,7 @@
       }
     },
     {
-      "lastChecked": "2026-12-26T00:12:27.818Z",
+      "lastChecked": "2026-12-29T03:56:06.621Z",
       "lastChanged": "2026-12-07T23:02:48.557Z",
       "error": null,
       "digest": "新卒採用（未経験）の募集職種ページはあるが、卒業年・締切の記載が無い。",
@@ -12823,7 +12861,7 @@
       }
     },
     {
-      "lastChecked": "2026-12-26T00:12:28.499Z",
+      "lastChecked": "2026-12-29T03:56:08.586Z",
       "lastChanged": "2026-12-07T23:02:48.557Z",
       "error": null,
       "digest": "新卒採用を職種別に受付中（東京4職種・京都デザイナー）。受付終了予定は2027年1月3日。応募期限は人数に達し次第終了の場合あり。",
@@ -13062,7 +13100,7 @@
       "site": "https://www.monkeycraft.co.jp/"
     },
     {
-      "lastChecked": "2026-12-26T00:12:30.117Z",
+      "lastChecked": "2026-12-29T03:56:08.920Z",
       "lastChanged": "2026-12-07T23:02:48.557Z",
       "error": null,
       "digest": "",
@@ -13109,7 +13147,7 @@
       "site": "https://www.uniteplus.jp/"
     },
     {
-      "lastChecked": "2026-12-26T00:12:32.076Z",
+      "lastChecked": "2026-12-29T03:56:09.899Z",
       "lastChanged": "2026-12-26T01:04:26.594Z",
       "error": null,
       "digest": "28卒の前期募集は2027年3月1日〜5月31日（マイナビ2028からエントリー）。オンライン会社説明会は3月から開催予定で、詳細は1月末頃に案内。インターンは現在なし。",
@@ -13230,7 +13268,7 @@
       "site": "https://razest.co.jp/"
     },
     {
-      "lastChecked": "2026-12-26T00:12:32.993Z",
+      "lastChecked": "2026-12-29T03:56:10.919Z",
       "lastChanged": "2026-12-26T01:04:26.594Z",
       "error": null,
       "digest": "28卒本選考は3次エントリーを受付中（2026年12月14日〜2027年2月28日）。4次以降は一部職種の受付を終える場合あり。12月に職種別オンライン説明会も開催。",
@@ -13450,7 +13488,7 @@
       "site": "http://www.lancarse.co.jp/"
     },
     {
-      "lastChecked": "2026-12-26T00:12:36.318Z",
+      "lastChecked": "2026-12-29T03:56:14.286Z",
       "lastChanged": "2026-12-07T23:02:48.557Z",
       "error": null,
       "digest": "新卒は現在募集しておらず、再開時に告知予定。",
@@ -13519,8 +13557,8 @@
       "site": "https://linkedbrain.jp/"
     },
     {
-      "lastChecked": "2026-12-26T00:12:38.212Z",
-      "lastChanged": "2026-12-26T01:04:26.594Z",
+      "lastChecked": "2026-12-29T03:56:16.619Z",
+      "lastChanged": "2026-12-29T04:04:34.218Z",
       "error": null,
       "digest": "",
       "openings": [],
@@ -13544,7 +13582,7 @@
       "site": "https://rudel.jp/"
     },
     {
-      "lastChecked": "2026-12-26T00:12:39.048Z",
+      "lastChecked": "2026-12-29T03:56:18.697Z",
       "lastChanged": "2026-12-07T23:02:48.557Z",
       "error": null,
       "digest": "",
@@ -13567,7 +13605,7 @@
       "site": "https://logicalbeat.jp/"
     },
     {
-      "lastChecked": "2026-12-26T00:12:41.034Z",
+      "lastChecked": "2026-12-29T03:56:20.724Z",
       "lastChanged": "2026-12-26T01:04:26.594Z",
       "error": null,
       "digest": "27卒の新卒採用は定員に達して受付終了。28卒向けの募集はまだ掲載されていない。",
@@ -13588,7 +13626,7 @@
       "site": "https://www.rocketstd.co.jp/"
     },
     {
-      "lastChecked": "2026-12-26T00:12:43.298Z",
+      "lastChecked": "2026-12-29T03:56:21.308Z",
       "lastChanged": "2026-12-19T12:57:39.486Z",
       "error": null,
       "digest": "28卒の新卒採用を受付中。デザイナー・プログラマーは第1回が2027年1月31日まで、プランナーは2027年2月16日から受付",
@@ -13745,7 +13783,7 @@
       }
     },
     {
-      "lastChecked": "2026-12-26T00:12:44.192Z",
+      "lastChecked": "2026-12-29T03:56:22.503Z",
       "lastChanged": "2026-12-07T23:02:48.557Z",
       "error": null,
       "digest": "27卒の募集は全職種で受付終了。28卒の採用情報は決まり次第、公式サイト・Xで告知予定。",
@@ -13768,7 +13806,7 @@
       "site": "https://one-or-eight.co.jp/"
     },
     {
-      "lastChecked": "2026-12-26T00:12:44.270Z",
+      "lastChecked": "2026-12-29T03:56:22.738Z",
       "lastChanged": "2026-12-07T23:02:48.557Z",
       "error": null,
       "digest": "新卒・インターンシップは職種別の募集要項で随時エントリーを受付中。締切は書かれていない。",
@@ -13852,7 +13890,7 @@
       "site": "https://pokkeworks.hatenablog.com/"
     },
     {
-      "lastChecked": "2026-12-26T00:12:44.704Z",
+      "lastChecked": "2026-12-29T03:56:23.249Z",
       "lastChanged": "2026-12-26T01:04:26.594Z",
       "error": null,
       "digest": "新卒は27卒向けのテストエンジニアのみ掲載。28卒向けの募集はまだ無い。",
@@ -13875,7 +13913,7 @@
       "site": "https://www.aiqveone.co.jp/"
     },
     {
-      "lastChecked": "2026-12-26T00:12:44.708Z",
+      "lastChecked": "2026-12-29T03:56:25.204Z",
       "lastChanged": "2026-12-07T23:02:48.557Z",
       "error": null,
       "digest": "",
@@ -13980,7 +14018,7 @@
       "site": "https://dxed.co.jp/"
     },
     {
-      "lastChecked": "2026-12-26T00:12:46.495Z",
+      "lastChecked": "2026-12-29T03:56:26.049Z",
       "lastChanged": "2026-12-07T23:02:48.557Z",
       "error": null,
       "digest": "",
@@ -14024,7 +14062,7 @@
       "site": "https://www.ybf.co.jp/"
     },
     {
-      "lastChecked": "2026-12-26T00:12:47.593Z",
+      "lastChecked": "2026-12-29T03:56:27.379Z",
       "lastChanged": "2026-12-07T23:02:48.557Z",
       "error": null,
       "digest": "28卒向けの新卒採用プレエントリーを受付中（3DCGモデラー（キャラクター））。本募集の詳細・締切はまだ出ていない。",
@@ -14079,7 +14117,7 @@
       }
     },
     {
-      "lastChecked": "2026-12-26T00:12:48.264Z",
+      "lastChecked": "2026-12-29T03:56:27.595Z",
       "lastChanged": "2026-12-19T12:57:39.486Z",
       "error": null,
       "digest": "28卒向けの新卒募集はまだ掲載なし。27卒はエムアップHDの一括採用（配属はFanplus・チケットプラス・VOLZの3社）で、すでに募集終了。",
@@ -14251,7 +14289,7 @@
       "site": "https://www.iosysos.com/"
     },
     {
-      "lastChecked": "2026-12-26T00:12:49.500Z",
+      "lastChecked": "2026-12-29T03:56:28.012Z",
       "lastChanged": "2026-12-07T23:02:48.557Z",
       "error": null,
       "digest": "新卒採用を随時受付中（マイナビ経由またはHP応募）。3DCG・2Dデザイナー、エンジニア等を募集。締切の記載はなし。",
@@ -14351,8 +14389,8 @@
       "site": "http://www.uqigmo.com/"
     },
     {
-      "lastChecked": "2026-12-26T00:12:49.856Z",
-      "lastChanged": "2026-12-26T01:04:26.594Z",
+      "lastChecked": "2026-12-29T03:56:28.043Z",
+      "lastChanged": "2026-12-29T04:04:34.218Z",
       "error": null,
       "digest": "イラストレーターの新卒募集は26・27卒が対象で、28卒向けの記載は無い。グッズ制作ディレクターの新卒・未経験募集は対象の卒業年の記載なし。",
       "openings": [],
@@ -14465,7 +14503,7 @@
       "site": "https://q-ace.co.jp/"
     },
     {
-      "lastChecked": "2026-12-26T00:12:50.224Z",
+      "lastChecked": "2026-12-29T03:56:28.923Z",
       "lastChanged": "2026-12-07T23:02:48.557Z",
       "error": null,
       "digest": "",
@@ -14531,7 +14569,7 @@
       "site": "https://classmethod.jp/"
     },
     {
-      "lastChecked": "2026-12-26T00:12:50.778Z",
+      "lastChecked": "2026-12-29T03:56:29.653Z",
       "lastChanged": "2026-12-07T23:02:48.557Z",
       "error": null,
       "digest": "",
@@ -14640,7 +14678,7 @@
       "note": "公式サイトに新卒の採用ページが無い（求人は HERP の中途のみ）"
     },
     {
-      "lastChecked": "2026-12-26T00:12:51.395Z",
+      "lastChecked": "2026-12-29T03:56:29.964Z",
       "lastChanged": "2026-12-07T23:02:48.557Z",
       "error": null,
       "digest": "札幌本社でデザイナー・プランナー・プログラマーの新卒を随時受付中（締切なし、卒業年の明記なし）。",
@@ -14704,7 +14742,7 @@
       "site": "http://www.gstyle.co.jp/"
     },
     {
-      "lastChecked": "2026-12-26T00:12:52.623Z",
+      "lastChecked": "2026-12-29T03:56:31.414Z",
       "lastChanged": "2026-12-07T23:02:48.557Z",
       "error": null,
       "digest": "",
@@ -14726,7 +14764,7 @@
       "site": "https://syn-game.com/"
     },
     {
-      "lastChecked": "2026-12-26T00:12:52.792Z",
+      "lastChecked": "2026-12-29T03:56:31.833Z",
       "lastChanged": "2026-12-26T01:04:26.594Z",
       "error": null,
       "digest": "28卒の本選考エントリー・説明選考会は2026年10月に開始済みで、締切の記載は無し。マイページは12月25日17時頃〜1月4日10時頃までログイン不可。",
@@ -14901,7 +14939,7 @@
       "site": "https://www.s-riccio.co.jp/"
     },
     {
-      "lastChecked": "2026-12-26T00:12:53.921Z",
+      "lastChecked": "2026-12-29T03:56:33.268Z",
       "lastChanged": "2026-12-26T01:04:26.594Z",
       "error": null,
       "digest": "セガと合同で採用。28卒向けマイページのエントリー受付があり、プログラマ・デザイナー・プランナーを募集。札幌スタジオのカレッジ（1day・2days）は開催終了。",
@@ -15123,7 +15161,7 @@
       "site": "https://www.facebook.com/"
     },
     {
-      "lastChecked": "2026-12-26T00:12:54.120Z",
+      "lastChecked": "2026-12-29T03:56:33.986Z",
       "lastChanged": "2026-12-26T01:04:26.594Z",
       "error": null,
       "digest": "28卒向け（2028年度）新卒採用の応募を2026年12月1日に開始。プログラマー・プランナーは2027年4月末、3Dエフェクトデザイナーは5月末まで。会社説明会・座談会も1〜2月分の予約受付中。",
@@ -15332,7 +15370,7 @@
       "site": "http://www.ptw.co.jp/"
     },
     {
-      "lastChecked": "2026-12-26T00:12:55.709Z",
+      "lastChecked": "2026-12-29T03:56:34.785Z",
       "lastChanged": "2026-12-11T14:58:53.980Z",
       "error": null,
       "digest": "札幌のIT・Web系企業。WEBディレクターが新卒対象で随時エントリー受付中（デザイナーの新卒受付は終了）。12月の会社説明会は受付終了、1月以降も開催予定。",
@@ -15690,7 +15728,7 @@
       "site": "https://dom-grp.com/"
     },
     {
-      "lastChecked": "2026-12-26T00:12:56.062Z",
+      "lastChecked": "2026-12-29T03:56:35.054Z",
       "lastChanged": "2026-12-07T23:02:48.557Z",
       "error": null,
       "digest": "",
@@ -15756,7 +15794,7 @@
       "site": "https://fuzz.co.jp/"
     },
     {
-      "lastChecked": "2026-12-26T00:12:57.733Z",
+      "lastChecked": "2026-12-29T03:56:35.099Z",
       "lastChanged": "2026-12-07T23:02:48.557Z",
       "error": null,
       "digest": "",
@@ -15885,7 +15923,7 @@
       "site": "https://illumination.co.jp/"
     },
     {
-      "lastChecked": "2026-12-26T00:12:58.277Z",
+      "lastChecked": "2026-12-29T03:56:37.174Z",
       "lastChanged": "2026-12-07T23:02:48.557Z",
       "error": null,
       "digest": "",
@@ -15967,7 +16005,7 @@
       "site": "https://kiteretsu.jp/"
     },
     {
-      "lastChecked": "2026-12-26T00:12:59.975Z",
+      "lastChecked": "2026-12-29T03:56:37.936Z",
       "lastChanged": "2026-12-26T01:04:26.594Z",
       "error": null,
       "digest": "掲載中の新卒募集は2027年4月入社（27卒・リクナビ2027経由）向け。28卒向けの募集はまだ出ていない。",
@@ -16029,8 +16067,8 @@
       "site": "https://www.seedsnest.jp/"
     },
     {
-      "lastChecked": "2026-12-26T00:13:00.654Z",
-      "lastChanged": "2026-12-26T01:04:26.594Z",
+      "lastChecked": "2026-12-29T03:56:39.271Z",
+      "lastChanged": "2026-12-29T04:04:34.218Z",
       "error": null,
       "digest": "28卒向けの募集はまだ無い。27卒向けにAIクリエイター・アニメーター・プログラマーの新卒募集が出ている（2Dデザイナーは終了）。",
       "openings": [],
@@ -16049,12 +16087,12 @@
       "site": "http://purmoe-design-lab.co.jp/",
       "conditions": {
         "salary": 224468,
-        "salaryLabel": "月給224,468円（仙台）／254,526円（大阪）／265,123円（東京）。固定残業代35時間分含む（27卒募集）",
-        "sourceUrl": "https://recruit.jobcan.jp/purmoe/job_offers/2258060?hide_breadcrumb=false&hide_search=false"
+        "salaryLabel": "月額224,468円（仙台）／254,526円（大阪）／265,123円（東京）、固定残業代35時間分含む（27卒の募集）",
+        "sourceUrl": "https://recruit.jobcan.jp/purmoe/job_offers/2258086?hide_breadcrumb=false&hide_search=false"
       }
     },
     {
-      "lastChecked": "2026-12-26T00:13:00.802Z",
+      "lastChecked": "2026-12-29T03:56:40.108Z",
       "lastChanged": "2026-12-07T23:02:48.557Z",
       "error": null,
       "digest": "",
@@ -16209,7 +16247,7 @@
       "site": "https://www.aidis.co.jp/"
     },
     {
-      "lastChecked": "2026-12-26T00:13:01.687Z",
+      "lastChecked": "2026-12-29T03:56:40.601Z",
       "lastChanged": "2026-12-26T01:04:26.594Z",
       "error": null,
       "digest": "プログラマー・デザイナー向けの冬のインターンシップを案内中（2026年11月1日から予約受付開始予定と記載）。新卒採用の欄は「2026年2月12日より受付開始」のままで、28卒向けの本選考はまだ出ていない。",
@@ -16257,25 +16295,25 @@
       }
     },
     {
-      "lastChecked": "2026-12-26T00:13:03.183Z",
-      "lastChanged": "2026-12-26T01:04:26.594Z",
+      "lastChecked": "2026-12-29T03:56:41.482Z",
+      "lastChanged": "2026-12-29T04:04:34.218Z",
       "error": null,
       "digest": "28卒向けは企画営業（定員8名）のみ掲載。応募は学内説明会・就活サイト経由の会社説明会から。締切の記載は無い。",
       "openings": [
         {
+          "title": "【28卒採用】企画営業",
+          "type": "newgrad",
+          "roles": [
+            "other"
+          ],
           "graduationYears": [
             2028
           ],
           "applyStart": "",
           "deadline": "",
           "period": "締切の記載なし。採用サイトからの直接応募は受け付けておらず、会社説明会への参加から",
-          "format": "unknown",
+          "format": "hybrid",
           "location": "東京都・大阪府",
-          "title": "【28卒採用】企画営業",
-          "type": "newgrad",
-          "roles": [
-            "other"
-          ],
           "summary": "広告・Web・映像・イベントなどの企画提案から進行管理までを担う企画営業。定員8名、2028年4月入社。",
           "sourceUrl": "https://recruit.jobcan.jp/aqua-web/job_offers/2270026?hide_breadcrumb=false&hide_search=false",
           "flow": [
@@ -16330,7 +16368,7 @@
       "site": "https://aqua-star.co.jp/",
       "conditions": {
         "salary": 270000,
-        "salaryLabel": "月給27万円（固定残業代35時間分58,551円含む）",
+        "salaryLabel": "月給27万円（固定残業代35時間分58,551円を含む）",
         "sourceUrl": "https://recruit.jobcan.jp/aqua-web/job_offers/2270026?hide_breadcrumb=false&hide_search=false"
       }
     },
@@ -16427,7 +16465,7 @@
       "site": "https://izanagigames.co.jp/"
     },
     {
-      "lastChecked": "2026-12-26T00:13:03.785Z",
+      "lastChecked": "2026-12-29T03:56:42.293Z",
       "lastChanged": "2026-12-26T01:04:26.594Z",
       "error": null,
       "digest": "28卒向けに3DCGデザイナー（未経験可・契約社員）とリクルーティングアドバイザー（正社員）を募集中。ページに締切の記載は無い。",
@@ -16540,7 +16578,7 @@
       }
     },
     {
-      "lastChecked": "2026-12-26T00:13:05.570Z",
+      "lastChecked": "2026-12-29T03:56:43.975Z",
       "lastChanged": "2026-12-26T01:04:26.594Z",
       "error": null,
       "digest": "本年度の採用は終了と掲載。28卒向けの募集はまだ出ていない。",
@@ -16596,7 +16634,7 @@
       "site": "https://aplusjapan.co.jp/"
     },
     {
-      "lastChecked": "2026-12-26T00:13:05.572Z",
+      "lastChecked": "2026-12-29T03:56:47.341Z",
       "lastChanged": "2026-12-07T23:02:48.557Z",
       "error": null,
       "digest": "",
@@ -16692,7 +16730,7 @@
       "site": "https://www.kakehashigames.com/"
     },
     {
-      "lastChecked": "2026-12-26T00:13:07.155Z",
+      "lastChecked": "2026-12-29T03:56:47.555Z",
       "lastChanged": "2026-12-07T23:02:48.557Z",
       "error": null,
       "digest": "",
@@ -16713,7 +16751,7 @@
       "site": "https://kw-games.co.jp/"
     },
     {
-      "lastChecked": "2026-12-26T00:13:07.579Z",
+      "lastChecked": "2026-12-29T03:56:47.609Z",
       "lastChanged": "2026-12-26T01:04:26.594Z",
       "error": null,
       "digest": "",
@@ -16752,7 +16790,7 @@
       "site": "https://www.cloudedleopardent.com/"
     },
     {
-      "lastChecked": "2026-12-26T00:13:08.281Z",
+      "lastChecked": "2026-12-29T03:56:47.738Z",
       "lastChanged": "2026-12-26T01:04:26.594Z",
       "error": null,
       "digest": "28卒向けのグループ新卒採用（エンジニア・ゲームプランナー・デザイナー・エンタメ総合職）を受付中。ES提出締切は2027年1月3日23:59。",
@@ -16812,7 +16850,7 @@
       }
     },
     {
-      "lastChecked": "2026-12-26T00:13:08.852Z",
+      "lastChecked": "2026-12-29T03:56:49.753Z",
       "lastChanged": "2026-12-07T23:02:48.557Z",
       "error": null,
       "digest": "",
@@ -16833,7 +16871,7 @@
       "site": "https://gs2.io/"
     },
     {
-      "lastChecked": "2026-12-26T00:13:08.938Z",
+      "lastChecked": "2026-12-29T03:56:50.042Z",
       "lastChanged": "2026-12-07T23:02:48.557Z",
       "error": null,
       "digest": "新卒採用は現在行っておらず、募集開始時にサイトで告知予定。",
@@ -16873,7 +16911,7 @@
       "site": "https://www.hoyoverse.com/"
     },
     {
-      "lastChecked": "2026-12-26T00:13:08.978Z",
+      "lastChecked": "2026-12-29T03:56:50.354Z",
       "lastChanged": "2026-12-07T23:02:48.557Z",
       "error": null,
       "digest": "",
@@ -16893,8 +16931,8 @@
       "site": "https://komodo.jp/"
     },
     {
-      "lastChecked": "2026-12-26T00:13:10.401Z",
-      "lastChanged": "2026-12-26T01:04:26.594Z",
+      "lastChecked": "2026-12-29T03:56:50.706Z",
+      "lastChanged": "2026-12-29T04:04:34.218Z",
       "error": null,
       "digest": "28卒向けにビジネス・エンジニアの本選考と、ゲーム企画職のGame Planner Camp・長期インターン（次の締切は2027年1月6日10時）、エンジニア・クリエイター向けインターン、説明会を募集中。",
       "openings": [
@@ -16910,11 +16948,11 @@
           ],
           "applyStart": "",
           "deadline": "",
-          "period": "通年採用（入社年度ごとに締切あり。日付の記載なし）",
+          "period": "前期・後期あり。定員に達し次第締切（日付の記載なし）",
           "format": "unknown",
           "location": "",
-          "summary": "2028年4月以降の入社を希望する18歳以上が対象のビジネスコース本選考。既卒可。マイページから応募",
-          "sourceUrl": "https://cyberagent.snar.jp/",
+          "summary": "2028年4月以降の入社を希望する18歳以上が対象のビジネスコース本選考。既卒可。マイページから1次選考を予約。",
+          "sourceUrl": "https://www.cyberagent.co.jp/careers/students/biz/",
           "id": "a74d9697a7ab",
           "companyId": "cyberagent",
           "firstSeen": "2026-12-11"
@@ -16948,8 +16986,13 @@
           "graduationYears": [
             2028
           ],
-          "applyStart": "2026-12-03",
+          "applyStart": "",
           "deadline": "2027-01-06",
+          "period": "2027年2月〜3月の平日に随時、1〜2日程度。締切までに書類提出も必要",
+          "format": "hybrid",
+          "location": "東京オフィス（Abema Towers）またはオンライン",
+          "summary": "社員の助言を受けてゲーム施策の立案に挑む。制作経験不問、活躍者は本選考の一部免除の可能性。交通費支給",
+          "sourceUrl": "https://www.cyberagent.co.jp/careers/students/event/detail/id=34042",
           "rounds": [
             {
               "label": "1次締切（10:00）",
@@ -16968,11 +17011,6 @@
               "deadline": "2027-02-17"
             }
           ],
-          "period": "2027年2月〜3月の平日に随時、1〜2日程度。締切までに書類提出も必要",
-          "format": "hybrid",
-          "location": "東京オフィス（Abema Towers）またはオンライン",
-          "summary": "社員の助言を受けてゲーム施策の立案に挑む。制作経験不問、活躍者は本選考の一部免除の可能性。交通費支給",
-          "sourceUrl": "https://www.cyberagent.co.jp/careers/students/event/detail/id=34042",
           "flow": [
             {
               "kind": "entry",
@@ -17007,8 +17045,13 @@
             2029,
             2030
           ],
-          "applyStart": "2026-12-03",
+          "applyStart": "",
           "deadline": "2027-01-06",
+          "period": "2027年2月〜3月（1〜3ヶ月程度、日程は個別相談）。締切はGame Planner Campに準じる",
+          "format": "onsite",
+          "location": "渋谷オフィス（Abema Towers）。遠方のみリモート要相談",
+          "summary": "Game Planner Campに応募し、参加後に案内された人だけが進める実務型。企画立案や施策を担当。給与1250円〜",
+          "sourceUrl": "https://www.cyberagent.co.jp/careers/students/event/detail/id=34043",
           "rounds": [
             {
               "label": "1次締切（10:00）",
@@ -17027,11 +17070,6 @@
               "deadline": "2027-02-17"
             }
           ],
-          "period": "2027年2月〜3月（1〜3ヶ月程度、日程は個別相談）。締切はGame Planner Campに準じる",
-          "format": "onsite",
-          "location": "渋谷オフィス（Abema Towers）。遠方のみリモート要相談",
-          "summary": "Game Planner Campに応募し、参加後に案内された人だけが進める実務型。企画立案や施策を担当。給与1250円〜",
-          "sourceUrl": "https://www.cyberagent.co.jp/careers/students/event/detail/id=34043",
           "flow": [
             {
               "kind": "entry",
@@ -17086,31 +17124,17 @@
             "programmer"
           ],
           "graduationYears": [
-            2028
+            2028,
+            2029,
+            2030
           ],
           "applyStart": "",
           "deadline": "2027-01-03",
-          "period": "2027/2/20〜3/12（2次締切は1/3 23:59。1次で定員に達した場合は2次なし）",
+          "period": "講義2027/2/20・2/27・3/6、対面3/8〜3/12（2次締切は1/3 23:59。定員に達した場合は2次なし）",
           "format": "hybrid",
-          "location": "",
-          "summary": "ゲームクライアントの設計技術を講義と対面の発展課題で学ぶ短期体験型インターン",
+          "location": "東京・渋谷の本社（Abema Towers）とオンライン",
+          "summary": "ゲームクライアントの設計技術を講義と対面の発展課題で学ぶ。Unity経験不問、受講無料、全日程参加が必須",
           "sourceUrl": "https://www.cyberagent.co.jp/careers/students/event/detail/id=33949",
-          "flow": [
-            {
-              "kind": "es",
-              "label": "書類選考"
-            },
-            {
-              "kind": "interview",
-              "label": "面接（1〜2回）"
-            },
-            {
-              "kind": "offer",
-              "label": "参加確定"
-            }
-          ],
-          "flowSourceUrl": "https://www.cyberagent.co.jp/careers/students/tech/internship/",
-          "flowNote": "インターン共通の通常の流れ（企画により異なる）",
           "rounds": [
             {
               "label": "1次締切",
@@ -17121,6 +17145,25 @@
               "deadline": "2027-01-03"
             }
           ],
+          "flow": [
+            {
+              "kind": "entry",
+              "label": "エントリー"
+            },
+            {
+              "kind": "es",
+              "label": "書類選考"
+            },
+            {
+              "kind": "interview",
+              "label": "面接（1回）"
+            },
+            {
+              "kind": "offer",
+              "label": "最終合否連絡（1/15）"
+            }
+          ],
+          "flowSourceUrl": "https://www.cyberagent.co.jp/careers/students/event/detail/id=33949",
           "id": "0f2124f84851",
           "companyId": "cyberagent",
           "firstSeen": "2026-11-23"
@@ -17147,20 +17190,23 @@
           "sourceUrl": "https://www.cyberagent.co.jp/careers/students/event/detail/id=33906",
           "flow": [
             {
+              "kind": "entry",
+              "label": "エントリー"
+            },
+            {
               "kind": "es",
               "label": "書類選考"
             },
             {
               "kind": "interview",
-              "label": "面接（1〜2回）"
+              "label": "面接（1回）"
             },
             {
               "kind": "offer",
-              "label": "参加確定"
+              "label": "合否連絡"
             }
           ],
-          "flowSourceUrl": "https://www.cyberagent.co.jp/careers/students/tech/internship/",
-          "flowNote": "インターン共通の通常の流れ（企画により異なる）",
+          "flowSourceUrl": "https://www.cyberagent.co.jp/careers/students/event/detail/id=33906",
           "id": "93aade11b7d0",
           "companyId": "cyberagent",
           "firstSeen": "2026-12-11"
@@ -17176,27 +17222,38 @@
           ],
           "applyStart": "",
           "deadline": "",
-          "period": "2026年4月1日〜2027年3月31日（ページ記載の期間）",
+          "period": "2026年4月1日〜2027年3月31日（日程は応相談、定員に達し次第締切）",
           "format": "unknown",
-          "location": "",
-          "summary": "サムザップでゲームのバックエンド・クライアント開発の課題に取り組むミッション型インターン",
-          "sourceUrl": "https://www.cyberagent.co.jp/careers/students/tech/internship/",
+          "location": "東京オフィス（Abema Towers）",
+          "summary": "サムザップでCI/CD高速化やツール開発、ゲームの機能実装などに取り組む。CA Tech JOBからエントリーする",
+          "sourceUrl": "https://www.cyberagent.co.jp/careers/students/event/detail/id=33176",
           "flow": [
+            {
+              "kind": "entry",
+              "label": "エントリー"
+            },
             {
               "kind": "es",
               "label": "書類選考"
             },
             {
               "kind": "interview",
-              "label": "面接（1〜2回）"
+              "label": "1次面接（エンジニア）"
+            },
+            {
+              "kind": "interview",
+              "label": "2次面接（人事）"
+            },
+            {
+              "kind": "other",
+              "label": "配属部署のエンジニアと面談"
             },
             {
               "kind": "offer",
-              "label": "参加確定"
+              "label": "最終合否連絡"
             }
           ],
-          "flowSourceUrl": "https://www.cyberagent.co.jp/careers/students/tech/internship/",
-          "flowNote": "インターン共通の通常の流れ（企画により異なる）",
+          "flowSourceUrl": "https://www.cyberagent.co.jp/careers/students/event/detail/id=33176",
           "id": "d67ada01884d",
           "companyId": "cyberagent",
           "firstSeen": "2026-12-08"
@@ -17212,27 +17269,30 @@
           ],
           "applyStart": "",
           "deadline": "",
-          "period": "2025年4月2日〜2027年12月26日（ページ記載の期間）",
+          "period": "2025年4月2日〜2027年12月26日（定員に達し次第締切）",
           "format": "unknown",
-          "location": "",
+          "location": "東京オフィス（Abema Towers）",
           "summary": "プロジェクトセカイや新規タイトル、セカライの開発に実際に入って経験を積むミッション型インターン",
-          "sourceUrl": "https://www.cyberagent.co.jp/careers/students/tech/internship/",
+          "sourceUrl": "https://www.cyberagent.co.jp/careers/students/event/detail/id=32024",
           "flow": [
+            {
+              "kind": "entry",
+              "label": "エントリー"
+            },
             {
               "kind": "es",
               "label": "書類選考"
             },
             {
               "kind": "interview",
-              "label": "面接（1〜2回）"
+              "label": "面接（複数回）"
             },
             {
               "kind": "offer",
-              "label": "参加確定"
+              "label": "合否連絡"
             }
           ],
-          "flowSourceUrl": "https://www.cyberagent.co.jp/careers/students/tech/internship/",
-          "flowNote": "インターン共通の通常の流れ（企画により異なる）",
+          "flowSourceUrl": "https://www.cyberagent.co.jp/careers/students/event/detail/id=32024",
           "id": "f5e86104dbb3",
           "companyId": "cyberagent",
           "firstSeen": "2026-12-11"
@@ -17255,20 +17315,19 @@
           "sourceUrl": "https://www.cyberagent.co.jp/careers/students/event/detail/id=33720",
           "flow": [
             {
+              "kind": "entry",
+              "label": "エントリー"
+            },
+            {
               "kind": "es",
               "label": "書類選考"
             },
             {
               "kind": "interview",
-              "label": "面接（1〜2回）"
-            },
-            {
-              "kind": "offer",
-              "label": "参加確定"
+              "label": "面接（複数回）"
             }
           ],
-          "flowSourceUrl": "https://www.cyberagent.co.jp/careers/students/tech/internship/",
-          "flowNote": "インターン共通の通常の流れ（企画により異なる）",
+          "flowSourceUrl": "https://www.cyberagent.co.jp/careers/students/event/detail/id=33720",
           "id": "c9fe18834cf3",
           "companyId": "cyberagent",
           "firstSeen": "2026-12-11"
@@ -17284,27 +17343,38 @@
           ],
           "applyStart": "",
           "deadline": "",
-          "period": "2025年6月1日〜2027年4月30日（ページ記載の期間）。参加期間は2週間〜1か月",
+          "period": "原則毎月第1水曜開始で約1か月（2027年4月30日まで）。締切は開始月の3か月前の月末（例: 8月開始は5月末）",
           "format": "hybrid",
-          "location": "",
-          "summary": "メディア・ゲーム・AI等の部署で、社員と同じように約1か月実務に取り組む就業型インターン。オンライン参加可",
-          "sourceUrl": "https://www.cyberagent.co.jp/careers/students/tech/internship/",
+          "location": "東京（Abema Towers・渋谷スクランブルスクエア）またはオンライン",
+          "summary": "メディア・ゲーム・AI等の部署で、社員と同じように約1か月実務に取り組む就業型。時給1500〜2500円",
+          "sourceUrl": "https://www.cyberagent.co.jp/careers/students/event/detail/id=32004",
           "flow": [
+            {
+              "kind": "entry",
+              "label": "エントリー"
+            },
             {
               "kind": "es",
               "label": "書類選考"
             },
             {
               "kind": "interview",
-              "label": "面接（1〜2回）"
+              "label": "1次面接（エンジニア）"
+            },
+            {
+              "kind": "interview",
+              "label": "2次面接（人事）"
+            },
+            {
+              "kind": "other",
+              "label": "配属部署のエンジニアと面談"
             },
             {
               "kind": "offer",
-              "label": "参加確定"
+              "label": "最終合否連絡"
             }
           ],
-          "flowSourceUrl": "https://www.cyberagent.co.jp/careers/students/tech/internship/",
-          "flowNote": "インターン共通の通常の流れ（企画により異なる）",
+          "flowSourceUrl": "https://www.cyberagent.co.jp/careers/students/event/detail/id=32004",
           "id": "8c47b26fe1d8",
           "companyId": "cyberagent",
           "firstSeen": "2026-12-11"
@@ -17327,20 +17397,19 @@
           "sourceUrl": "https://www.cyberagent.co.jp/careers/students/event/detail/id=34008",
           "flow": [
             {
-              "kind": "es",
-              "label": "書類選考"
+              "kind": "entry",
+              "label": "エントリー"
             },
             {
-              "kind": "interview",
-              "label": "面接（1〜2回）"
+              "kind": "es",
+              "label": "書類選考のみ"
             },
             {
               "kind": "offer",
-              "label": "参加確定"
+              "label": "合否連絡（2/1）"
             }
           ],
-          "flowSourceUrl": "https://www.cyberagent.co.jp/careers/students/tech/internship/",
-          "flowNote": "インターン共通の通常の流れ（企画により異なる）",
+          "flowSourceUrl": "https://www.cyberagent.co.jp/careers/students/event/detail/id=34008",
           "id": "89cb505ca597",
           "companyId": "cyberagent",
           "firstSeen": "2026-12-26"
@@ -17363,20 +17432,19 @@
           "sourceUrl": "https://www.cyberagent.co.jp/careers/students/event/detail/id=34010",
           "flow": [
             {
-              "kind": "es",
-              "label": "書類選考"
+              "kind": "entry",
+              "label": "エントリー"
             },
             {
-              "kind": "interview",
-              "label": "面接（1〜2回）"
+              "kind": "es",
+              "label": "書類選考のみ"
             },
             {
               "kind": "offer",
-              "label": "参加確定"
+              "label": "合否連絡（2/1）"
             }
           ],
-          "flowSourceUrl": "https://www.cyberagent.co.jp/careers/students/tech/internship/",
-          "flowNote": "インターン共通の通常の流れ（企画により異なる）",
+          "flowSourceUrl": "https://www.cyberagent.co.jp/careers/students/event/detail/id=34010",
           "id": "dd4b171815c4",
           "companyId": "cyberagent",
           "firstSeen": "2026-12-26"
@@ -17392,27 +17460,30 @@
           ],
           "applyStart": "",
           "deadline": "",
-          "period": "2026/9/20〜（定員に達し次第締切）",
-          "format": "unknown",
-          "location": "",
+          "period": "2026/9/20〜2027/9/20（定員に達し次第締切）",
+          "format": "hybrid",
+          "location": "東京オフィス（Abema Towers）（リモート可）",
           "summary": "スポーツの試合を題材に計測・解析へ挑む機械学習エンジニアのミッション型インターン",
           "sourceUrl": "https://www.cyberagent.co.jp/careers/students/event/detail/id=33847",
           "flow": [
+            {
+              "kind": "entry",
+              "label": "エントリー"
+            },
             {
               "kind": "es",
               "label": "書類選考"
             },
             {
               "kind": "interview",
-              "label": "面接（1〜2回）"
+              "label": "面接（2回）"
             },
             {
               "kind": "offer",
-              "label": "参加確定"
+              "label": "合否連絡"
             }
           ],
-          "flowSourceUrl": "https://www.cyberagent.co.jp/careers/students/tech/internship/",
-          "flowNote": "インターン共通の通常の流れ（企画により異なる）",
+          "flowSourceUrl": "https://www.cyberagent.co.jp/careers/students/event/detail/id=33847",
           "id": "629daad63225",
           "companyId": "cyberagent",
           "firstSeen": "2026-12-26"
@@ -17428,27 +17499,30 @@
           ],
           "applyStart": "",
           "deadline": "",
-          "period": "2025年8月20日〜2027年8月1日（ページ記載の期間）",
-          "format": "unknown",
-          "location": "",
-          "summary": "競輪・オートレース投票サービスWINTICKETで、自動テストやUI/UXの改善に取り組むFlutter開発",
-          "sourceUrl": "https://www.cyberagent.co.jp/careers/students/tech/internship/",
+          "period": "2025年8月20日〜2027年8月1日のうち2〜3か月（日程は応相談、定員に達し次第締切）",
+          "format": "onsite",
+          "location": "東京オフィス（Abema Towers）（原則出社、相談可）",
+          "summary": "競輪・オートレース投票サービスの自動テストやUI/UXを改善する。Flutter開発経験1年以上、時給2500円",
+          "sourceUrl": "https://www.cyberagent.co.jp/careers/students/event/detail/id=32443",
           "flow": [
+            {
+              "kind": "entry",
+              "label": "エントリー"
+            },
             {
               "kind": "es",
               "label": "書類選考"
             },
             {
               "kind": "interview",
-              "label": "面接（1〜2回）"
+              "label": "面接（2回）"
             },
             {
               "kind": "offer",
-              "label": "参加確定"
+              "label": "合否連絡"
             }
           ],
-          "flowSourceUrl": "https://www.cyberagent.co.jp/careers/students/tech/internship/",
-          "flowNote": "インターン共通の通常の流れ（企画により異なる）",
+          "flowSourceUrl": "https://www.cyberagent.co.jp/careers/students/event/detail/id=32443",
           "id": "056abed46087",
           "companyId": "cyberagent",
           "firstSeen": "2026-12-26"
@@ -17512,11 +17586,30 @@
           ],
           "applyStart": "",
           "deadline": "2027-02-15",
-          "period": "2027/3/13〜3/14（締切は2/15 9:00）",
+          "period": "2027/3/13〜3/14（締切は2/15 9:00、2日間とも参加必須）",
           "format": "unknown",
           "location": "",
-          "summary": "就活を始める28〜30卒のクリエイター志望者が、実務に近いUI/UXデザインを2日間で体験する",
+          "summary": "28〜30卒のUI/UX未経験者向け。2日間で1人1作品を作る。応募には作品か課題の提出が必要、定員30名",
           "sourceUrl": "https://www.cyberagent.co.jp/careers/students/event/detail/id=34095",
+          "flow": [
+            {
+              "kind": "entry",
+              "label": "マイページエントリー"
+            },
+            {
+              "kind": "portfolio",
+              "label": "ポートフォリオ・作品またはエントリー課題で書類選考"
+            },
+            {
+              "kind": "interview",
+              "label": "人事面接（オンライン）"
+            },
+            {
+              "kind": "offer",
+              "label": "参加決定"
+            }
+          ],
+          "flowSourceUrl": "https://www.cyberagent.co.jp/careers/students/event/detail/id=34095",
           "id": "7a4eb6110144",
           "companyId": "cyberagent",
           "firstSeen": "2026-12-26"
@@ -17532,6 +17625,11 @@
           ],
           "applyStart": "2026-12-18",
           "deadline": "2027-01-25",
+          "period": "2027年1月28日 18:00〜18:55（会場参加は座談会があり20:00終了予定）",
+          "format": "hybrid",
+          "location": "渋谷オフィス（Abema Towers）またはZoom",
+          "summary": "若手P/Dがゲーム企画と開発の実例を語る。会場参加は申込フォーム必須、一部にCampの特別選考を案内",
+          "sourceUrl": "https://www.cyberagent.co.jp/careers/students/career_event/detail/id=34078",
           "rounds": [
             {
               "label": "会場参加（12:00）",
@@ -17542,11 +17640,6 @@
               "deadline": "2027-01-28"
             }
           ],
-          "period": "2027年1月28日 18:00〜18:55（会場参加は座談会があり20:00終了予定）",
-          "format": "hybrid",
-          "location": "渋谷オフィス（Abema Towers）またはZoom",
-          "summary": "若手P/Dがゲーム企画と開発の実例を語る。会場参加は申込フォーム必須、一部にCampの特別選考を案内",
-          "sourceUrl": "https://www.cyberagent.co.jp/careers/students/career_event/detail/id=34078",
           "id": "7f3547886fd5",
           "companyId": "cyberagent",
           "firstSeen": "2026-12-19"
@@ -17563,7 +17656,7 @@
           "applyStart": "2026-12-08",
           "deadline": "2027-01-12",
           "period": "2027/1/12 18:00〜19:00（締切は開始1時間前。追加日程はマイページで案内）",
-          "format": "unknown",
+          "format": "online",
           "location": "",
           "summary": "新規ゲーム企画をテーマに企画書の作り方を解説。Game Planner Campの選考課題のヒントも",
           "sourceUrl": "https://www.cyberagent.co.jp/careers/students/career_event/detail/id=34048",
@@ -17583,7 +17676,7 @@
           "applyStart": "",
           "deadline": "2027-01-06",
           "period": "2027/1/7 17:00〜、1/13 17:30〜（締切は各前日の12:00）",
-          "format": "unknown",
+          "format": "online",
           "location": "",
           "summary": "今後開催のデザイナー・クリエイター向けインターンを紹介するガイダンス",
           "sourceUrl": "https://www.cyberagent.co.jp/careers/students/career_event/detail/id=34087",
@@ -17616,6 +17709,11 @@
           ],
           "applyStart": "2026-12-23",
           "deadline": "2027-01-08",
+          "period": "2027年1月8日・1月20日・2月8日の各17:00〜18:00。定員に達し次第締切",
+          "format": "online",
+          "location": "オンライン（Zoom）",
+          "summary": "ビジネスコース向け。内定者のGD動画と解説で評価の要点をつかみ、少人数で実践する",
+          "sourceUrl": "https://www.cyberagent.co.jp/careers/students/career_event/detail/id=34092",
           "rounds": [
             {
               "label": "第1回（16:00）",
@@ -17630,11 +17728,6 @@
               "deadline": "2027-02-08"
             }
           ],
-          "period": "2027年1月8日・1月20日・2月8日の各17:00〜18:00。定員に達し次第締切",
-          "format": "online",
-          "location": "オンライン（Zoom）",
-          "summary": "ビジネスコース向け。内定者のGD動画と解説で評価の要点をつかみ、少人数で実践する",
-          "sourceUrl": "https://www.cyberagent.co.jp/careers/students/career_event/detail/id=34092",
           "id": "d5f71d483c03",
           "companyId": "cyberagent",
           "firstSeen": "2026-12-26"
@@ -17693,9 +17786,9 @@
       "site": "https://shake-e.jp/"
     },
     {
-      "lastChecked": "2026-12-26T00:13:10.671Z",
+      "lastChecked": "2026-12-29T03:56:51.086Z",
       "lastChanged": "2026-12-07T23:02:48.557Z",
-      "error": "fetch failed",
+      "error": null,
       "digest": "",
       "openings": [],
       "id": "jpgamesinc",
@@ -17734,7 +17827,7 @@
       "site": "https://www.jpuniverse.com/"
     },
     {
-      "lastChecked": "2026-12-26T00:13:10.824Z",
+      "lastChecked": "2026-12-29T03:56:51.677Z",
       "lastChanged": "2026-12-26T01:04:26.594Z",
       "error": null,
       "digest": "新卒者採用として3DCGデザイナー・制作進行・ゲーム開発エンジニアの各職種を受付中（締切の記載なし）。卒業年の明記はない。",
@@ -18224,7 +18317,7 @@
       "site": "https://diarkis.io/"
     },
     {
-      "lastChecked": "2026-12-26T00:13:11.002Z",
+      "lastChecked": "2026-12-29T03:56:51.817Z",
       "lastChanged": "2026-12-26T01:04:26.594Z",
       "error": null,
       "digest": "27卒の応募は終了。28卒向けの新卒採用は2027年3月1日に応募受付を開始する予定。",
@@ -18306,7 +18399,7 @@
       "site": "https://www.d3p.co.jp/"
     },
     {
-      "lastChecked": "2026-12-26T00:13:12.350Z",
+      "lastChecked": "2026-12-29T03:56:52.290Z",
       "lastChanged": "2026-12-07T23:02:48.557Z",
       "error": null,
       "digest": "",
@@ -18367,7 +18460,7 @@
       "site": "https://www.dxg.jp/"
     },
     {
-      "lastChecked": "2026-12-26T00:13:12.409Z",
+      "lastChecked": "2026-12-29T03:56:52.547Z",
       "lastChanged": "2026-12-07T23:02:48.557Z",
       "error": null,
       "digest": "",
@@ -18408,7 +18501,7 @@
       "site": "https://www.noisycroak.co.jp/"
     },
     {
-      "lastChecked": "2026-12-26T00:13:13.877Z",
+      "lastChecked": "2026-12-29T03:56:53.246Z",
       "lastChanged": "2026-12-07T23:02:48.557Z",
       "error": null,
       "digest": "",
@@ -18447,7 +18540,7 @@
       "site": "https://bhaze.com/"
     },
     {
-      "lastChecked": "2026-12-26T00:13:14.249Z",
+      "lastChecked": "2026-12-29T03:56:54.532Z",
       "lastChanged": "2026-12-11T14:58:53.980Z",
       "error": null,
       "digest": "28卒向けは2027年3月1日から選考案内を開始予定で、現在はプレエントリー受付中。1day仕事体験の受付は終了。",
@@ -18618,7 +18711,7 @@
       "site": "https://www.pikii.jp/"
     },
     {
-      "lastChecked": "2026-12-26T00:13:14.462Z",
+      "lastChecked": "2026-12-29T03:56:54.621Z",
       "lastChanged": "2026-12-19T12:57:39.486Z",
       "error": null,
       "digest": "2028年度新卒採用（2027年4月〜2028年3月卒業予定）の募集要項を公開中。エントリーはマイナビ経由で、締切・選考日程は就活イベントで案内とのこと。",
@@ -18695,7 +18788,7 @@
       }
     },
     {
-      "lastChecked": "2026-12-26T00:13:14.550Z",
+      "lastChecked": "2026-12-29T03:56:55.591Z",
       "lastChanged": "2026-12-26T01:04:26.594Z",
       "error": null,
       "digest": "28卒向けのエンターテイメント総合職を募集中（マイページから ES 提出）。締切の日付は書かれていない",
@@ -18796,7 +18889,7 @@
       "site": "https://www.flypenguin.jp/"
     },
     {
-      "lastChecked": "2026-12-26T00:13:15.765Z",
+      "lastChecked": "2026-12-29T03:56:55.637Z",
       "lastChanged": "2026-12-26T01:04:26.594Z",
       "error": null,
       "digest": "28卒向けにエンジニア職コース・ビジネス職コース・障害者手帳をお持ちの方のコースの募集要項を公開中。ES締切は未定。",
@@ -18961,7 +19054,7 @@
       "site": "https://www.prot.co.jp/"
     },
     {
-      "lastChecked": "2026-12-26T00:13:16.996Z",
+      "lastChecked": "2026-12-29T03:56:57.579Z",
       "lastChanged": "2026-12-07T23:02:48.557Z",
       "error": null,
       "digest": "",
@@ -18982,7 +19075,7 @@
       "site": "https://corporate.pokemon.co.jp/"
     },
     {
-      "lastChecked": "2026-12-26T00:13:20.217Z",
+      "lastChecked": "2026-12-29T03:57:01.037Z",
       "lastChanged": "2026-12-07T23:02:48.557Z",
       "error": null,
       "digest": "27卒の新卒採用は2025年10月に開始済み。28卒向けの募集はページに出ていない。",
@@ -19067,7 +19160,7 @@
       "site": "https://www.metasla.net/"
     },
     {
-      "lastChecked": "2026-12-26T00:13:26.003Z",
+      "lastChecked": "2026-12-29T03:57:06.002Z",
       "lastChanged": "2026-12-26T01:04:26.594Z",
       "error": null,
       "digest": "2026年新卒の新規エントリーは2026年3月に締切済み。28卒向けの募集はまだ案内されていない。",
@@ -19088,7 +19181,7 @@
       "site": "https://www.meteorise.co.jp/"
     },
     {
-      "lastChecked": "2026-12-26T00:13:26.278Z",
+      "lastChecked": "2026-12-29T03:57:08.104Z",
       "lastChanged": "2026-12-07T23:02:48.557Z",
       "error": null,
       "digest": "",
@@ -19204,7 +19297,7 @@
       "site": "https://www.liberent.co.jp/"
     },
     {
-      "lastChecked": "2026-12-26T00:13:28.143Z",
+      "lastChecked": "2026-12-29T03:57:09.498Z",
       "lastChanged": "2026-12-07T23:02:48.557Z",
       "error": null,
       "digest": "",
@@ -19224,7 +19317,7 @@
       "site": "https://www.room6.net/"
     },
     {
-      "lastChecked": "2026-12-26T00:13:28.645Z",
+      "lastChecked": "2026-12-29T03:57:09.945Z",
       "lastChanged": "2026-12-07T23:02:48.557Z",
       "error": null,
       "digest": "28卒向けの募集は掲載なし。27卒の応募受付は終了している。",
@@ -19261,10 +19354,10 @@
       "site": "https://www.vicgamestudios.com/"
     },
     {
-      "lastChecked": "2026-12-26T00:13:28.936Z",
-      "lastChanged": "2026-12-26T01:04:26.594Z",
+      "lastChecked": "2026-12-29T03:57:10.392Z",
+      "lastChanged": "2026-12-29T04:04:34.218Z",
       "error": null,
-      "digest": "28卒向けにソフトウェアエンジニアと組込みシステム開発エンジニアの新卒採用を募集中（締切の記載なし）。冬期インターンに向けた1on1カジュアル面談も受付中。",
+      "digest": "28卒の本選考を開始しており、ソフトウェアエンジニアと組込みシステム開発エンジニアを募集中（締切の記載なし）。本選考に向けた1on1オンラインカジュアル面談も受付中。",
       "openings": [
         {
           "title": "【28卒】ソフトウェアエンジニア",
@@ -19307,8 +19400,8 @@
           "firstSeen": "2026-12-19"
         },
         {
-          "title": "【28卒】1on1インターンカジュアル面談",
-          "type": "internship",
+          "title": "【28卒】1on1オンラインカジュアル面談",
+          "type": "event",
           "roles": [
             "programmer"
           ],
@@ -19320,11 +19413,11 @@
           "period": "30〜45分程度（申込後に日程を調整）",
           "format": "online",
           "location": "オンライン",
-          "summary": "28卒向け冬期インターンに先立ち、研究内容や興味をもとに合う内容・時期を一緒に設計する面談。選考要素なし。",
+          "summary": "28卒の本選考に向け、研究内容や経験をもとに挑戦できる領域やアピールできる強みを一緒に整理する面談。選考要素なし。",
           "sourceUrl": "https://recruit.cri-mw.co.jp/casual-meeting/cid3585",
-          "id": "8f51429075f1",
+          "id": "7643a75fc145",
           "companyId": "cri-mw",
-          "firstSeen": "2026-12-19"
+          "firstSeen": "2026-12-29"
         }
       ],
       "id": "cri-mw",
@@ -19343,7 +19436,7 @@
       "site": "https://www.cri-mw.co.jp/",
       "conditions": {
         "salary": 260000,
-        "salaryLabel": "大学卒 初任給26.0万円（時間外手当は別途）",
+        "salaryLabel": "大学卒 初任給26.0万円（時間外は別途支給）",
         "holidays": 124,
         "sourceUrl": "https://recruit.cri-mw.co.jp/newcomer/cid3959.html"
       }
@@ -19368,7 +19461,7 @@
       "site": "https://lighthouse-studio.voyage/"
     },
     {
-      "lastChecked": "2026-12-26T00:13:30.323Z",
+      "lastChecked": "2026-12-29T03:57:11.340Z",
       "lastChanged": "2026-12-26T01:04:26.594Z",
       "error": null,
       "digest": "",
@@ -19389,7 +19482,7 @@
       "site": "https://gnmd.com/"
     },
     {
-      "lastChecked": "2026-12-26T00:13:30.540Z",
+      "lastChecked": "2026-12-29T03:57:11.676Z",
       "lastChanged": "2026-12-11T14:58:53.980Z",
       "error": null,
       "digest": "",
@@ -19428,8 +19521,8 @@
       "site": "https://www.broccoli.co.jp/"
     },
     {
-      "lastChecked": "2026-12-26T00:13:31.732Z",
-      "lastChanged": "2026-12-26T01:04:26.594Z",
+      "lastChecked": "2026-12-29T03:57:11.986Z",
+      "lastChanged": "2026-12-29T04:04:34.218Z",
       "error": null,
       "digest": "掲載は27卒の案内のみ（サミー株式会社と合同で採用）。28卒向けの募集はまだ出ていない。",
       "openings": [],
@@ -19466,7 +19559,7 @@
       "site": "https://www.magisystem.co.jp/"
     },
     {
-      "lastChecked": "2026-12-26T00:13:32.194Z",
+      "lastChecked": "2026-12-29T03:57:13.107Z",
       "lastChanged": "2026-12-07T23:02:48.557Z",
       "error": null,
       "digest": "",
@@ -19488,7 +19581,7 @@
       "site": "https://aktsk.jp/"
     },
     {
-      "lastChecked": "2026-12-26T00:13:32.467Z",
+      "lastChecked": "2026-12-29T03:57:13.539Z",
       "lastChanged": "2026-12-07T23:02:48.557Z",
       "error": null,
       "digest": "",
@@ -19508,7 +19601,7 @@
       "site": "https://qmax.co.jp/"
     },
     {
-      "lastChecked": "2026-12-26T00:13:34.061Z",
+      "lastChecked": "2026-12-29T03:57:15.345Z",
       "lastChanged": "2026-12-07T23:02:48.557Z",
       "error": null,
       "digest": "",
@@ -19528,7 +19621,7 @@
       "site": "https://www.auryn.co.jp/"
     },
     {
-      "lastChecked": "2026-12-26T00:13:34.467Z",
+      "lastChecked": "2026-12-29T03:57:15.578Z",
       "lastChanged": "2026-12-07T23:02:48.557Z",
       "error": null,
       "digest": "",
@@ -19549,7 +19642,7 @@
       "site": "https://www.kemco.jp/"
     },
     {
-      "lastChecked": "2026-12-26T00:13:35.030Z",
+      "lastChecked": "2026-12-29T03:57:15.579Z",
       "lastChanged": "2026-12-07T23:02:48.557Z",
       "error": null,
       "digest": "",
@@ -19681,7 +19774,7 @@
       "site": "http://www.d4e.co.jp/"
     },
     {
-      "lastChecked": "2026-12-26T00:13:35.867Z",
+      "lastChecked": "2026-12-29T03:57:16.778Z",
       "lastChanged": "2026-12-07T23:02:48.557Z",
       "error": null,
       "digest": "",
@@ -19720,7 +19813,7 @@
       "site": "http://www.hkm.co.jp/"
     },
     {
-      "lastChecked": "2026-12-26T00:13:36.207Z",
+      "lastChecked": "2026-12-29T03:57:16.869Z",
       "lastChanged": "2026-12-26T01:04:26.594Z",
       "error": null,
       "digest": "学生向けの新卒・インターン募集は掲載なし（中途・アルバイトのみ）。",
@@ -19871,7 +19964,7 @@
       "site": "http://www.art95.com/"
     },
     {
-      "lastChecked": "2026-12-26T00:13:36.497Z",
+      "lastChecked": "2026-12-29T03:57:17.566Z",
       "lastChanged": "2026-12-26T01:04:26.594Z",
       "error": null,
       "digest": "新卒・中途を問わず通年で募集中（募集期間の定めなし）。シナリオ・イラスト・背景・ディレクターなどをメールで応募。インターンシップ制度は無い。",
@@ -19992,7 +20085,7 @@
       "site": "https://www.althi.co.jp/"
     },
     {
-      "lastChecked": "2026-12-26T00:13:37.536Z",
+      "lastChecked": "2026-12-29T03:57:18.762Z",
       "lastChanged": "2026-12-26T01:04:26.594Z",
       "error": null,
       "digest": "28卒向けの新卒採用を受付中（締切の記載なし）。応募後に座談会、書類提出・SPIへ進む。",
@@ -20148,7 +20241,7 @@
       "site": "http://www.vitei.com/"
     },
     {
-      "lastChecked": "2026-12-26T00:13:38.127Z",
+      "lastChecked": "2026-12-29T03:57:19.544Z",
       "lastChanged": "2026-12-07T23:02:48.557Z",
       "error": null,
       "digest": "",
@@ -20360,7 +20453,7 @@
       "site": "https://www.gamearts.co.jp/"
     },
     {
-      "lastChecked": "2026-12-26T00:13:38.611Z",
+      "lastChecked": "2026-12-29T03:57:19.636Z",
       "lastChanged": "2026-12-07T23:02:48.557Z",
       "error": null,
       "digest": "新卒は通年採用だが、応募フォームは2027年新卒向けの表記で、28卒向けの記載は無い。",
@@ -20399,7 +20492,7 @@
       "site": "http://www.goshow.co.jp/"
     },
     {
-      "lastChecked": "2026-12-26T00:13:39.313Z",
+      "lastChecked": "2026-12-29T03:57:19.986Z",
       "lastChanged": "2026-12-26T01:04:26.594Z",
       "error": null,
       "digest": "新卒採用の選考は行っていない（実務経験者のみ書類応募可）。",
@@ -20420,7 +20513,7 @@
       "site": "https://www.cosmomachia.co.jp/"
     },
     {
-      "lastChecked": "2026-12-26T00:13:41.275Z",
+      "lastChecked": "2026-12-29T03:57:22.062Z",
       "lastChanged": "2026-12-07T23:02:48.557Z",
       "error": null,
       "digest": "新卒採用は27年3月卒業予定者向けのみで、28卒向けは未掲載。",
@@ -20480,7 +20573,7 @@
       "site": "http://www.snami.co.jp/"
     },
     {
-      "lastChecked": "2026-12-26T00:13:42.839Z",
+      "lastChecked": "2026-12-29T03:57:23.304Z",
       "lastChanged": "2026-12-07T23:02:48.557Z",
       "error": null,
       "digest": "",
@@ -20519,7 +20612,7 @@
       "site": "http://www.sims.co.jp/"
     },
     {
-      "lastChecked": "2026-12-26T00:13:42.998Z",
+      "lastChecked": "2026-12-29T03:57:23.508Z",
       "lastChanged": "2026-12-07T23:02:48.557Z",
       "error": null,
       "digest": "2028年3月卒業予定者向けのソフトウェア業界説明会（Web・現地）を開催中。申込はマイナビ2028から。2027年4月入社の募集は27卒向け。",
@@ -20822,7 +20915,7 @@
       "site": "http://www.noise-games.com/"
     },
     {
-      "lastChecked": "2026-12-26T00:13:43.091Z",
+      "lastChecked": "2026-12-29T03:57:24.459Z",
       "lastChanged": "2026-12-07T23:02:48.557Z",
       "error": null,
       "digest": "現在募集中の求人なし。インターンは時々実施し、募集時にこのページへ掲載するとのこと。",
@@ -21013,8 +21106,8 @@
       "site": "https://www.rainyfrog.com/"
     },
     {
-      "lastChecked": "2026-12-26T00:13:43.333Z",
-      "lastChanged": "2026-12-26T01:04:26.594Z",
+      "lastChecked": "2026-12-29T03:57:24.655Z",
+      "lastChanged": "2026-12-29T04:04:34.218Z",
       "error": null,
       "digest": "新卒の区別なくプログラマー・スクリプター・ディレクターを募集。28卒と明記した募集は無い。",
       "openings": [],
@@ -21131,7 +21224,7 @@
       "site": "http://www.aeria.jp/"
     },
     {
-      "lastChecked": "2026-12-26T00:13:45.523Z",
+      "lastChecked": "2026-12-29T03:57:27.153Z",
       "lastChanged": "2026-12-07T23:02:48.557Z",
       "error": null,
       "digest": "2027年度新卒採用のみの掲載で、28卒向けの募集は見当たらない。",
@@ -21395,7 +21488,7 @@
       "site": "https://www.e-xtreme.co.jp/"
     },
     {
-      "lastChecked": "2026-12-26T00:13:45.624Z",
+      "lastChecked": "2026-12-29T03:57:27.538Z",
       "lastChanged": "2026-12-19T12:57:39.486Z",
       "error": null,
       "digest": "採用サイト（HRMOS）に公開中の新卒求人は無い（フリーランスのシナリオライター登録のみ）。",
@@ -21560,7 +21653,7 @@
       "site": "https://www.gaia-games.jp/"
     },
     {
-      "lastChecked": "2026-12-26T00:13:46.400Z",
+      "lastChecked": "2026-12-29T03:57:27.887Z",
       "lastChanged": "2026-12-07T23:02:48.557Z",
       "error": null,
       "digest": "",
@@ -21672,7 +21765,7 @@
       "site": "https://kuusoukagaku.com/"
     },
     {
-      "lastChecked": "2026-12-26T00:13:46.552Z",
+      "lastChecked": "2026-12-29T03:57:28.441Z",
       "lastChanged": "2026-12-07T23:02:48.557Z",
       "error": null,
       "digest": "",
@@ -21693,7 +21786,7 @@
       "site": "https://www.gl-inc.jp/"
     },
     {
-      "lastChecked": "2026-12-26T00:13:46.959Z",
+      "lastChecked": "2026-12-29T03:57:29.145Z",
       "lastChanged": "2026-12-26T01:04:26.594Z",
       "error": null,
       "digest": "28年度新卒採用（エンジニア・ゲームプランナー・エンタメ総合・デザイナー）のES提出締切は2027年1月3日23:59。",
@@ -21883,7 +21976,7 @@
       "site": "http://www.cc-media.co.jp/"
     },
     {
-      "lastChecked": "2026-12-26T00:13:47.456Z",
+      "lastChecked": "2026-12-29T03:57:29.732Z",
       "lastChanged": "2026-12-07T23:02:48.557Z",
       "error": null,
       "digest": "",
@@ -22332,8 +22425,8 @@
       "site": "http://app.hap.ne.jp/"
     },
     {
-      "lastChecked": "2026-12-26T00:13:48.065Z",
-      "lastChanged": "2026-12-19T12:57:39.486Z",
+      "lastChecked": "2026-12-29T03:57:29.869Z",
+      "lastChanged": "2026-12-29T04:04:34.218Z",
       "error": null,
       "digest": "2027年度新卒（ゲームプログラマー）の募集は2026年12月8日に終了。28卒向けの募集はまだ出ておらず、現在は中途採用のみ。",
       "openings": [],
@@ -22460,7 +22553,7 @@
       "site": "https://favary.co.jp/"
     },
     {
-      "lastChecked": "2026-12-26T00:13:48.294Z",
+      "lastChecked": "2026-12-29T03:57:30.455Z",
       "lastChanged": "2026-12-07T23:02:48.557Z",
       "error": null,
       "digest": "",
@@ -22519,7 +22612,7 @@
       "site": "http://bouken.jp/"
     },
     {
-      "lastChecked": "2026-12-26T00:13:48.720Z",
+      "lastChecked": "2026-12-29T03:57:30.916Z",
       "lastChanged": "2026-12-07T23:02:48.557Z",
       "error": null,
       "digest": "",
@@ -22557,8 +22650,8 @@
       "site": "http://www.magicseed.co.jp/"
     },
     {
-      "lastChecked": "2026-12-26T00:13:50.293Z",
-      "lastChanged": "2026-12-07T23:02:48.557Z",
+      "lastChecked": "2026-12-29T03:57:31.383Z",
+      "lastChanged": "2026-12-29T04:04:34.218Z",
       "error": null,
       "digest": "",
       "openings": [],
@@ -22769,7 +22862,7 @@
       "site": "https://wize-inc.jp/"
     },
     {
-      "lastChecked": "2026-12-26T00:13:50.309Z",
+      "lastChecked": "2026-12-29T03:57:31.460Z",
       "lastChanged": "2026-12-07T23:02:48.557Z",
       "error": null,
       "digest": "新卒ページは2027年卒業予定者向けの内容で、28卒向けの記載は無い。",
@@ -22790,7 +22883,7 @@
       "site": "https://www.dml.co.jp/"
     },
     {
-      "lastChecked": "2026-12-26T00:13:50.408Z",
+      "lastChecked": "2026-12-29T03:57:31.785Z",
       "lastChanged": "2026-12-07T23:02:48.557Z",
       "error": null,
       "digest": "",
@@ -22829,7 +22922,7 @@
       "site": "https://17-bit.com/"
     },
     {
-      "lastChecked": "2026-12-26T00:13:50.750Z",
+      "lastChecked": "2026-12-29T03:57:32.565Z",
       "lastChanged": "2026-12-26T01:04:26.594Z",
       "error": null,
       "digest": "日本文化系の活動で、オンライン中心のインターンを募集中（締切の記載なし）。新卒採用の情報はなし。",
@@ -23016,7 +23109,7 @@
       "site": "https://goodia.co.jp/"
     },
     {
-      "lastChecked": "2026-12-26T00:13:51.174Z",
+      "lastChecked": "2026-12-29T03:57:32.878Z",
       "lastChanged": "2026-12-07T23:02:48.557Z",
       "error": null,
       "digest": "",
@@ -23075,7 +23168,7 @@
       "site": "https://www.trifstudio.com/"
     },
     {
-      "lastChecked": "2026-12-26T00:13:52.093Z",
+      "lastChecked": "2026-12-29T03:57:33.215Z",
       "lastChanged": "2026-12-07T23:02:48.557Z",
       "error": null,
       "digest": "",
@@ -23132,7 +23225,7 @@
       "site": "https://www.techciao.com/"
     },
     {
-      "lastChecked": "2026-12-26T00:13:52.827Z",
+      "lastChecked": "2026-12-29T03:57:33.447Z",
       "lastChanged": "2026-12-07T23:02:48.557Z",
       "error": null,
       "digest": "",
@@ -23191,7 +23284,7 @@
       "site": "https://www.nttsolmare.com/"
     },
     {
-      "lastChecked": "2026-12-26T00:13:53.061Z",
+      "lastChecked": "2026-12-29T03:57:34.892Z",
       "lastChanged": "2026-12-26T01:04:26.594Z",
       "error": null,
       "digest": "新卒採用はプログラマー・3DCG背景モデラー・3DCGアニメーターを大阪本社・東京支社で受付中（卒業年・締切の記載なし）。履歴書とポートフォリオを提出する。",
@@ -23388,7 +23481,7 @@
       "site": "http://rocket-engine.co.jp/"
     },
     {
-      "lastChecked": "2026-12-26T00:13:53.796Z",
+      "lastChecked": "2026-12-29T03:57:35.125Z",
       "lastChanged": "2026-12-07T23:02:48.557Z",
       "error": null,
       "digest": "",
@@ -23542,7 +23635,7 @@
       "site": "https://bocste.com/"
     },
     {
-      "lastChecked": "2026-12-26T00:13:55.361Z",
+      "lastChecked": "2026-12-29T03:57:35.178Z",
       "lastChanged": "2026-12-07T23:02:48.557Z",
       "error": null,
       "digest": "",
@@ -23624,7 +23717,7 @@
       "site": "https://www.nintendo-sales.co.jp/"
     },
     {
-      "lastChecked": "2026-12-26T00:13:55.554Z",
+      "lastChecked": "2026-12-29T03:57:37.130Z",
       "lastChanged": "2026-12-11T14:58:53.980Z",
       "error": null,
       "digest": "ソニーミュージックグループ一括の新卒採用。2026年12月10日に「新卒採用2028」特設サイトが公開され応募受付が始まった（詳細ページは未取得）。秋のITエンジニアインターンは締切済み。",
@@ -23714,8 +23807,8 @@
       }
     },
     {
-      "lastChecked": "2026-12-26T00:13:56.221Z",
-      "lastChanged": "2026-12-26T01:04:26.594Z",
+      "lastChecked": "2026-12-29T03:57:37.197Z",
+      "lastChanged": "2026-12-29T04:04:34.218Z",
       "error": null,
       "digest": "28年度新卒をビジネス職・エンジニア・デザイナーの3職種で募集中。最終となる第3次のES締切は2027年1月12日18時。",
       "openings": [
@@ -23817,7 +23910,7 @@
       "site": "https://cover-corp.com/"
     },
     {
-      "lastChecked": "2026-12-26T00:13:56.787Z",
+      "lastChecked": "2026-12-29T03:57:38.866Z",
       "lastChanged": "2026-12-07T23:02:48.557Z",
       "error": null,
       "digest": "28卒の総合職の募集は2027年3月から開始予定。選考は書類・面接・SPIの流れ。",
@@ -23889,8 +23982,8 @@
       "site": "https://www.anycolor.co.jp/"
     },
     {
-      "lastChecked": "2026-12-26T00:13:58.342Z",
-      "lastChanged": "2026-12-26T01:04:26.594Z",
+      "lastChecked": "2026-12-29T03:57:39.216Z",
+      "lastChanged": "2026-12-29T04:04:34.218Z",
       "error": null,
       "digest": "28卒向けに企画職・開発職のプレエントリーを受付中。本エントリーは2027年1月オープン予定で、職種別の会社説明会も開催予定。",
       "openings": [
@@ -23911,6 +24004,7 @@
           "location": "東京都新宿区西新宿",
           "summary": "企画職（ゲーミフィケーション）と開発職（電子コミック等）の事前登録。説明会や本選考の案内が届く。本選考への応募とは別。",
           "sourceUrl": "https://herp.careers/v1/segaxd/nzNiMTZMQjD0",
+          "flow": [],
           "id": "90e6ac04573c",
           "companyId": "segaxd",
           "firstSeen": "2026-12-26"
@@ -23934,13 +24028,13 @@
       "site": "https://segaxd.co.jp/",
       "conditions": {
         "salary": 256300,
-        "salaryLabel": "大学卒 月給25万6,300円（残業手当は別途全額支給）※27卒採用時の条件",
+        "salaryLabel": "大学卒 月給256,300円（残業手当は別途。27卒採用時の条件）",
         "holidays": 130,
         "sourceUrl": "https://herp.careers/v1/segaxd/nzNiMTZMQjD0"
       }
     },
     {
-      "lastChecked": "2026-12-26T00:13:58.697Z",
+      "lastChecked": "2026-12-29T03:57:40.073Z",
       "lastChanged": "2026-12-26T01:04:26.594Z",
       "error": null,
       "digest": "28卒向けの募集要項を12月1日に更新し、セガと合同の2028新卒マイページで登録を受付中。応募締切の記載は無い。",
@@ -23997,7 +24091,7 @@
       }
     },
     {
-      "lastChecked": "2026-12-26T00:13:59.488Z",
+      "lastChecked": "2026-12-29T03:57:40.214Z",
       "lastChanged": "2026-12-07T23:02:48.557Z",
       "error": null,
       "digest": "2027年度新卒採用は終了。2028年度向けの募集はまだ掲載なし。",
@@ -24062,8 +24156,8 @@
       "site": "https://goodroid.co.jp/"
     },
     {
-      "lastChecked": "2026-12-26T00:14:00.119Z",
-      "lastChanged": "2026-12-26T01:04:26.594Z",
+      "lastChecked": "2026-12-29T03:57:41.706Z",
+      "lastChanged": "2026-12-29T04:04:34.218Z",
       "error": null,
       "digest": "28卒向け（2028年度）新卒採用をマイナビ2028で2026年10月2日から受付中。締切の記載はなく、定期的なインターンは予定なし。",
       "openings": [
@@ -24071,6 +24165,7 @@
           "title": "2028年度新卒採用",
           "type": "newgrad",
           "roles": [
+            "artist",
             "other"
           ],
           "graduationYears": [
@@ -24079,7 +24174,7 @@
           "applyStart": "2026-10-02",
           "deadline": "",
           "period": "",
-          "format": "unknown",
+          "format": "hybrid",
           "location": "東京都渋谷区代々木",
           "summary": "マイナビ2028からエントリー。デザイナー職はポートフォリオ提出が必須。GWと一次面接はオンライン、最終は原則対面。",
           "sourceUrl": "https://www.a-lim.co.jp/recruit/newgraduate",
@@ -24165,7 +24260,7 @@
       "site": "https://www.unbound-games.co.jp/"
     },
     {
-      "lastChecked": "2026-12-26T00:14:01.770Z",
+      "lastChecked": "2026-12-29T03:57:42.329Z",
       "lastChanged": "2026-12-07T23:02:48.557Z",
       "error": null,
       "digest": "新卒採用エントリーを受付中（卒業年の記載なし）。エンジニア向けインターンも随時受付。",
@@ -24282,8 +24377,8 @@
       }
     },
     {
-      "lastChecked": "2026-12-26T00:14:04.709Z",
-      "lastChanged": "2026-12-26T01:04:26.594Z",
+      "lastChecked": "2026-12-29T03:57:45.748Z",
+      "lastChanged": "2026-12-29T04:04:34.218Z",
       "error": null,
       "digest": "28卒向けにエンジニア・デザイン職・企画職・プロモーション職の新卒募集を職種別に受付中。デザイン職は第一回エントリー締切が2027/4/30、ポートフォリオフィードバック会（1/27開催）の締切は1/19。",
       "openings": [
@@ -24545,7 +24640,7 @@
           "format": "unknown",
           "location": "",
           "summary": "学生3〜4名のチームで新規事業を構想し、AIを使ってプロトタイプを作り経営陣にデモする事業創造インターン。分析・エンジニア志向向けの枠。",
-          "sourceUrl": "https://herp.careers/v1/ensapia/requisition-groups/9f22e2d1-ee29-4ebd-ae87-ae4deb67b7bf",
+          "sourceUrl": "https://herp.careers/v1/ensapia/gn-P6quomEtu",
           "id": "5470fe2bd45c",
           "companyId": "ensapia",
           "firstSeen": "2026-12-11"
@@ -24568,7 +24663,7 @@
           "format": "unknown",
           "location": "",
           "summary": "学生チームで新規事業を構想しプロトタイプを作る事業創造インターンのデザイナー枠。UX設計からAIを使った試作まで担う。",
-          "sourceUrl": "https://herp.careers/v1/ensapia/requisition-groups/912006ac-1dd6-4138-aacb-d986ce8df40f",
+          "sourceUrl": "https://herp.careers/v1/ensapia/nQUincgIc03x",
           "id": "168a235c34ea",
           "companyId": "ensapia",
           "firstSeen": "2026-12-19"
@@ -24612,13 +24707,13 @@
       "site": "https://ensapia.com/",
       "conditions": {
         "salary": 400000,
-        "salaryLabel": "エンジニア 月給40万円〜（固定残業代45時間分含む）／企画職 年収480万円〜（みなし残業含む）／デザイン職 年俸360万〜500万円",
+        "salaryLabel": "エンジニア 月額40万円〜（みなし残業45時間分10万6,650円〜含む）／デザイン職 年俸360万〜500万円／企画職 年収480万円〜（みなし残業あり）",
         "holidays": 120,
         "sourceUrl": "https://herp.careers/v1/ensapia/9Snm_W0uDYn6"
       }
     },
     {
-      "lastChecked": "2026-12-26T00:14:06.446Z",
+      "lastChecked": "2026-12-29T03:57:47.985Z",
       "lastChanged": "2026-12-26T01:04:26.594Z",
       "error": null,
       "digest": "新卒は通年採用で応募期間の制限なし。プログラマ・Webエンジニア・Live2Dデザイナー・進行管理アシスタントを受付中で、選考に実働約2週間のインターンを含む。",
@@ -24846,7 +24941,7 @@
       "site": "https://www.dfx.co.jp/"
     },
     {
-      "lastChecked": "2026-12-26T00:14:08.096Z",
+      "lastChecked": "2026-12-29T03:57:49.911Z",
       "lastChanged": "2026-12-19T12:57:39.486Z",
       "error": null,
       "digest": "卒業年の指定が無い常時募集（VFX・3DCGモデラー等、CG系の学生も応募可）。インターンは問い合わせ制で、28卒向けと明記された募集は無い。",
@@ -24874,10 +24969,10 @@
       }
     },
     {
-      "lastChecked": "2026-12-26T00:14:08.318Z",
-      "lastChanged": "2026-12-26T01:04:26.594Z",
+      "lastChecked": "2026-12-29T03:57:50.587Z",
+      "lastChanged": "2026-12-29T04:04:34.218Z",
       "error": null,
-      "digest": "VFXデザイナー・クライアントエンジニア・モデラー・モーション・2Dデザイナー・バックオフィスの新卒募集ページがあるが、対象の卒業年や締切の記載は無い（クリエイターはスパーククリエイティブでの採用）。",
+      "digest": "27卒の募集は終了。28卒向けの募集はまだ掲載されていない（クリエイターは関連会社のスパーククリエイティブでの採用）。",
       "openings": [],
       "id": "spark-group",
       "name": "スパーク",
@@ -24894,16 +24989,11 @@
       "locations": [
         "東京"
       ],
-      "site": "https://spark-group.jp/",
-      "conditions": {
-        "salary": 300000,
-        "salaryLabel": "大学・大学院卒 月給30万円（固定残業代40時間分を含む目安）",
-        "sourceUrl": "https://spark-group.jp/recruit/287/"
-      }
+      "site": "https://spark-group.jp/"
     },
     {
-      "lastChecked": "2026-12-26T00:14:10.433Z",
-      "lastChanged": "2026-12-26T01:04:26.594Z",
+      "lastChecked": "2026-12-29T03:57:51.393Z",
+      "lastChanged": "2026-12-29T04:04:34.218Z",
       "error": null,
       "digest": "27卒の新卒採用は募集枠に達して2026年10月に終了。28卒向けの募集はまだ掲載なし。",
       "openings": [],
@@ -24929,7 +25019,7 @@
       }
     },
     {
-      "lastChecked": "2026-12-26T00:14:10.978Z",
+      "lastChecked": "2026-12-29T03:57:51.727Z",
       "lastChanged": "2026-12-07T23:02:48.557Z",
       "error": null,
       "digest": "2027卒の採用募集は終了。28卒向けの募集はまだ出ていない。",
@@ -24952,7 +25042,7 @@
       "site": "https://dcg-e.jp/"
     },
     {
-      "lastChecked": "2026-12-26T00:14:11.584Z",
+      "lastChecked": "2026-12-29T03:57:52.108Z",
       "lastChanged": "2026-12-07T23:02:48.557Z",
       "error": null,
       "digest": "新卒採用は27卒分で募集終了。3DCGデザイナーのインターンは随時受付中。",
@@ -25001,7 +25091,7 @@
       "site": "https://www.digisite-g.com/"
     },
     {
-      "lastChecked": "2026-12-26T00:14:11.684Z",
+      "lastChecked": "2026-12-29T03:57:52.553Z",
       "lastChanged": "2026-12-07T23:02:48.557Z",
       "error": null,
       "digest": "",
@@ -25046,7 +25136,7 @@
       "site": "https://goofees.co.jp/"
     },
     {
-      "lastChecked": "2026-12-26T00:14:12.009Z",
+      "lastChecked": "2026-12-29T03:57:54.112Z",
       "lastChanged": "2026-12-07T23:02:48.557Z",
       "error": null,
       "digest": "",
@@ -25068,7 +25158,7 @@
       "site": "https://hinata3.co.jp/"
     },
     {
-      "lastChecked": "2026-12-26T00:14:13.455Z",
+      "lastChecked": "2026-12-29T03:57:55.287Z",
       "lastChanged": "2026-12-07T23:02:48.557Z",
       "error": null,
       "digest": "CGクリエイターを随時募集しており、新卒採用（月給25.74万円）も実施。卒業年や締切の記載はない。",
@@ -25148,7 +25238,7 @@
       }
     },
     {
-      "lastChecked": "2026-12-26T00:14:13.754Z",
+      "lastChecked": "2026-12-29T03:57:55.994Z",
       "lastChanged": "2026-12-07T23:02:48.557Z",
       "error": null,
       "digest": "新卒は東京・福岡ともにプランナー・デザイナー・プログラマーを随時募集（卒業年の記載は無し）。選考は書類・面接（プログラマーは試験あり）。",
@@ -25264,7 +25354,7 @@
       "site": "https://www.sowhat-inc.com/"
     },
     {
-      "lastChecked": "2026-12-26T00:14:15.568Z",
+      "lastChecked": "2026-12-29T03:57:57.879Z",
       "lastChanged": "2026-12-07T23:02:48.557Z",
       "error": null,
       "digest": "",
@@ -25287,7 +25377,7 @@
       "site": "https://esquadra.co.jp/"
     },
     {
-      "lastChecked": "2026-12-26T00:14:15.645Z",
+      "lastChecked": "2026-12-29T03:57:58.049Z",
       "lastChanged": "2026-12-26T01:04:26.594Z",
       "error": null,
       "digest": "2028年3月末卒業見込みの学生を対象に、3DCGアニメーターの新卒を募集中。締切の記載はない。",
@@ -25385,7 +25475,7 @@
       "site": "https://www.kanaban.com/"
     },
     {
-      "lastChecked": "2026-12-26T00:14:16.715Z",
+      "lastChecked": "2026-12-29T03:57:58.136Z",
       "lastChanged": "2026-12-07T23:02:48.557Z",
       "error": null,
       "digest": "新卒採用は【2027年度】の3DCGデザイナー・映像デザイナーのみ掲載。28卒向けの募集は未掲載。",
@@ -25434,7 +25524,7 @@
       "site": "https://flmt.jp/"
     },
     {
-      "lastChecked": "2026-12-26T00:14:19.137Z",
+      "lastChecked": "2026-12-29T03:58:01.935Z",
       "lastChanged": "2026-12-07T23:02:48.557Z",
       "error": null,
       "digest": "",
@@ -25457,7 +25547,7 @@
       "site": "https://pla-neta.co.jp/"
     },
     {
-      "lastChecked": "2026-12-26T00:14:19.883Z",
+      "lastChecked": "2026-12-29T03:58:02.555Z",
       "lastChanged": "2026-12-07T23:02:48.557Z",
       "error": null,
       "digest": "",
@@ -25481,7 +25571,7 @@
       "site": "https://supertrickgames.com/"
     },
     {
-      "lastChecked": "2026-12-26T00:14:21.605Z",
+      "lastChecked": "2026-12-29T03:58:02.909Z",
       "lastChanged": "2026-12-07T23:02:48.557Z",
       "error": null,
       "digest": "28卒向けはマイナビ2028でオープンカンパニーを受付中。詳細な日程・締切はページに記載なし。",
@@ -25547,7 +25637,7 @@
       "site": "https://upc-corp.jp/"
     },
     {
-      "lastChecked": "2026-12-26T00:14:22.369Z",
+      "lastChecked": "2026-12-29T03:58:04.708Z",
       "lastChanged": "2026-12-07T23:02:48.557Z",
       "error": null,
       "digest": "",
@@ -25594,7 +25684,7 @@
       "site": "https://ch-pocket.co.jp/"
     },
     {
-      "lastChecked": "2026-12-26T00:14:22.790Z",
+      "lastChecked": "2026-12-29T03:58:06.007Z",
       "lastChanged": "2026-12-07T23:02:48.557Z",
       "error": null,
       "digest": "27卒向けは2026年3月1日に募集開始。28卒向けの募集はまだ見当たらない。",
@@ -25620,8 +25710,8 @@
       }
     },
     {
-      "lastChecked": "2026-12-26T00:14:23.285Z",
-      "lastChanged": "2026-12-26T01:04:26.594Z",
+      "lastChecked": "2026-12-29T03:58:06.355Z",
+      "lastChanged": "2026-12-29T04:04:34.218Z",
       "error": null,
       "digest": "新卒は27卒の京都イラストレーター募集のみで、28卒向けの募集はまだ掲載なし。",
       "openings": [],
@@ -25710,7 +25800,7 @@
       "site": "https://crico.co.jp/"
     },
     {
-      "lastChecked": "2026-12-26T00:14:24.174Z",
+      "lastChecked": "2026-12-29T03:58:06.387Z",
       "lastChanged": "2026-12-11T14:58:53.980Z",
       "error": null,
       "digest": "27卒・28卒向けに3DCGアニメーターを募集中（メール応募、締切の記載なし）。",
@@ -25791,7 +25881,7 @@
       "site": "https://www.for-the-cause.com/"
     },
     {
-      "lastChecked": "2026-12-26T00:14:24.530Z",
+      "lastChecked": "2026-12-29T03:58:06.706Z",
       "lastChanged": "2026-12-07T23:02:48.557Z",
       "error": null,
       "digest": "2027年度新卒採用は募集終了。28卒向けの募集は掲載なし。",
@@ -25835,7 +25925,7 @@
       "site": "https://www.glitzvisuals.com/"
     },
     {
-      "lastChecked": "2026-12-26T00:14:24.936Z",
+      "lastChecked": "2026-12-29T03:58:06.858Z",
       "lastChanged": "2026-12-07T23:02:48.557Z",
       "error": null,
       "digest": "2027年度新卒の二次募集は選考日程が12月14日の内定発表で終了。28卒向けの募集は掲載なし。",
@@ -25858,7 +25948,7 @@
       "site": "https://spice-group.jp/"
     },
     {
-      "lastChecked": "2026-12-26T00:14:26.033Z",
+      "lastChecked": "2026-12-29T03:58:08.862Z",
       "lastChanged": "2026-12-26T01:04:26.594Z",
       "error": null,
       "digest": "新卒採用ページで3DCGデザイナーと制作進行を募集しているが、対象の卒業年・締切の記載はない。",
@@ -25880,7 +25970,7 @@
       "site": "https://wonderium.com/"
     },
     {
-      "lastChecked": "2026-12-26T00:14:26.718Z",
+      "lastChecked": "2026-12-29T03:58:08.909Z",
       "lastChanged": "2026-12-19T12:57:39.486Z",
       "error": null,
       "digest": "募集要項に新卒の3DCG・2DCG系デザイナー5職種（東京4・大阪1）を掲載中。卒業年・締切の記載は無い。説明会の定期開催は無く、選考は書類と面接のみ。",
@@ -26076,7 +26166,7 @@
       "site": "https://www.avant.co.jp/"
     },
     {
-      "lastChecked": "2026-12-26T00:14:26.725Z",
+      "lastChecked": "2026-12-29T03:58:09.062Z",
       "lastChanged": "2026-12-07T23:02:48.557Z",
       "error": null,
       "digest": "",
@@ -26098,9 +26188,9 @@
       "site": "https://gooneys.co.jp/"
     },
     {
-      "lastChecked": "2026-12-26T00:14:28.958Z",
+      "lastChecked": "2026-12-29T03:58:09.513Z",
       "lastChanged": "2026-12-07T23:02:48.557Z",
-      "error": "HTTP 503",
+      "error": "The operation was aborted due to timeout",
       "digest": "新卒（第2新卒可）のテクニカルアーティスト/リガーを募集中。卒業年や締切の記載は無く、随時応募。",
       "openings": [
         {
@@ -26171,7 +26261,7 @@
       }
     },
     {
-      "lastChecked": "2026-12-26T00:14:29.385Z",
+      "lastChecked": "2026-12-29T03:58:10.318Z",
       "lastChanged": "2026-12-07T23:02:48.557Z",
       "error": null,
       "digest": "現在、新卒採用は実施していない（中途のみ募集）。",
@@ -26215,7 +26305,7 @@
       "site": "https://newstory-inc.com/"
     },
     {
-      "lastChecked": "2026-12-26T00:14:33.088Z",
+      "lastChecked": "2026-12-29T03:58:11.771Z",
       "lastChanged": "2026-12-11T14:58:53.980Z",
       "error": null,
       "digest": "新卒のキャラクターモデラー・背景モデラー・モーションデザイナーを掲載しているが、卒業年・締切・受付状況の記載は無い。",
@@ -26237,7 +26327,7 @@
       "site": "http://million-edge.co.jp/"
     },
     {
-      "lastChecked": "2026-12-26T00:14:34.812Z",
+      "lastChecked": "2026-12-29T03:58:17.256Z",
       "lastChanged": "2026-12-07T23:02:48.557Z",
       "error": null,
       "digest": "",
@@ -26324,7 +26414,7 @@
       "site": "http://decinc2008.com/"
     },
     {
-      "lastChecked": "2026-12-26T00:14:35.197Z",
+      "lastChecked": "2026-12-29T03:58:18.339Z",
       "lastChanged": "2026-12-07T23:02:48.557Z",
       "error": null,
       "digest": "",
@@ -26369,7 +26459,7 @@
       "site": "https://www.modelingbros.com/"
     },
     {
-      "lastChecked": "2026-12-26T00:14:37.758Z",
+      "lastChecked": "2026-12-29T03:58:20.104Z",
       "lastChanged": "2026-12-07T23:02:48.557Z",
       "error": null,
       "digest": "新卒の応募受付は27年度向け（2026年度分は終了）。28卒向けの募集はまだ出ていない。",
@@ -26397,7 +26487,7 @@
       }
     },
     {
-      "lastChecked": "2026-12-26T00:14:38.520Z",
+      "lastChecked": "2026-12-29T03:58:20.192Z",
       "lastChanged": "2026-12-07T23:02:48.557Z",
       "error": null,
       "digest": "",
@@ -26439,7 +26529,7 @@
       "site": "https://tenju.jp/"
     },
     {
-      "lastChecked": "2026-12-26T00:14:38.884Z",
+      "lastChecked": "2026-12-29T03:58:22.018Z",
       "lastChanged": "2026-12-07T23:02:48.557Z",
       "error": null,
       "digest": "",
@@ -26506,7 +26596,7 @@
       "site": "https://www.mythril.co.jp/"
     },
     {
-      "lastChecked": "2026-12-26T00:14:39.699Z",
+      "lastChecked": "2026-12-29T03:58:22.019Z",
       "lastChanged": "2026-12-07T23:02:48.557Z",
       "error": null,
       "digest": "",
@@ -26573,7 +26663,7 @@
       "site": "https://www.volca.tokyo/"
     },
     {
-      "lastChecked": "2026-12-26T00:14:40.388Z",
+      "lastChecked": "2026-12-29T03:58:22.280Z",
       "lastChanged": "2026-12-07T23:02:48.557Z",
       "error": null,
       "digest": "",
@@ -26637,7 +26727,7 @@
       "site": "https://nagoyags.co.jp/"
     },
     {
-      "lastChecked": "2026-12-26T00:14:41.616Z",
+      "lastChecked": "2026-12-29T03:58:22.404Z",
       "lastChanged": "2026-12-07T23:02:48.557Z",
       "error": null,
       "digest": "",
@@ -26660,7 +26750,7 @@
       "site": "http://www.lotus-creative.net/"
     },
     {
-      "lastChecked": "2026-12-26T00:14:42.144Z",
+      "lastChecked": "2026-12-29T03:58:22.522Z",
       "lastChanged": "2026-12-07T23:02:48.557Z",
       "error": null,
       "digest": "",
@@ -26684,7 +26774,7 @@
       "site": "http://www.dh3d.co.jp/"
     },
     {
-      "lastChecked": "2026-12-26T00:14:42.192Z",
+      "lastChecked": "2026-12-29T03:58:23.359Z",
       "lastChanged": "2026-12-07T23:02:48.557Z",
       "error": null,
       "digest": "",
@@ -26706,7 +26796,7 @@
       "site": "http://www.studioanima.co.jp/"
     },
     {
-      "lastChecked": "2026-12-26T00:14:42.605Z",
+      "lastChecked": "2026-12-29T03:58:24.066Z",
       "lastChanged": "2026-12-07T23:02:48.557Z",
       "error": null,
       "digest": "新卒（卒業予定者）をプランナー・2D/3DCGデザイナー・プログラマーで募集。メールで随時応募を受け付けており、締切の記載は無い。卒業年の指定はページに無い。",
@@ -26965,7 +27055,7 @@
       "site": "http://www.griotgroove.com/"
     },
     {
-      "lastChecked": "2026-12-26T00:14:42.882Z",
+      "lastChecked": "2026-12-29T03:58:24.438Z",
       "lastChanged": "2026-12-07T23:02:48.557Z",
       "error": null,
       "digest": "3DCGデザイナーの新卒を随時募集（定員になり次第終了）と書かれているが、卒業年の記載が無く28卒向けと確認できない。",
@@ -27014,7 +27104,7 @@
       "site": "https://www.d-seeds.com/"
     },
     {
-      "lastChecked": "2026-12-26T00:14:43.110Z",
+      "lastChecked": "2026-12-29T03:58:25.559Z",
       "lastChanged": "2026-12-07T23:02:48.557Z",
       "error": null,
       "digest": "",
@@ -27122,7 +27212,7 @@
       "site": "http://artner.jp/"
     },
     {
-      "lastChecked": "2026-12-26T00:14:44.200Z",
+      "lastChecked": "2026-12-29T03:58:25.790Z",
       "lastChanged": "2026-12-07T23:02:48.557Z",
       "error": null,
       "digest": "",
@@ -27189,7 +27279,7 @@
       "site": "http://www.team-nac.com/"
     },
     {
-      "lastChecked": "2026-12-26T00:14:45.049Z",
+      "lastChecked": "2026-12-29T03:58:27.242Z",
       "lastChanged": "2026-12-26T01:04:26.594Z",
       "error": null,
       "digest": "28卒向け冬季インターンは2027年1月に実施（応募は12/18で締切済み）。新卒採用の職種ページは27卒向けのみ。",
@@ -27240,11 +27330,57 @@
       }
     },
     {
-      "lastChecked": "2026-12-26T00:14:45.560Z",
-      "lastChanged": "2026-12-07T23:02:48.557Z",
+      "lastChecked": "2026-12-29T03:58:27.429Z",
+      "lastChanged": "2026-12-29T04:04:34.218Z",
       "error": null,
-      "digest": "",
-      "openings": [],
+      "digest": "2028年4月入社の新卒採用で、CGデザイナーと制作進行を募集中（締切の記載なし）。応募はメールで書類を送る。",
+      "openings": [
+        {
+          "title": "CGデザイナー（2028年4月入社 新卒採用）",
+          "type": "newgrad",
+          "roles": [
+            "artist",
+            "effect"
+          ],
+          "designKinds": [
+            "3d",
+            "motion"
+          ],
+          "graduationYears": [
+            2028
+          ],
+          "applyStart": "",
+          "deadline": "",
+          "period": "",
+          "format": "unknown",
+          "location": "",
+          "summary": "志望パート（モデリング・リギング・アニメーション・エフェクト・コンポジット）を書いた履歴書と作品集をメールで送る。",
+          "sourceUrl": "https://gemba.co.jp/recruit/",
+          "id": "a3b7a47f06aa",
+          "companyId": "gemba",
+          "firstSeen": "2026-12-29"
+        },
+        {
+          "title": "制作進行職（2028年4月入社 新卒採用）",
+          "type": "newgrad",
+          "roles": [
+            "other"
+          ],
+          "graduationYears": [
+            2028
+          ],
+          "applyStart": "",
+          "deadline": "",
+          "period": "",
+          "format": "unknown",
+          "location": "",
+          "summary": "3DCGの制作工程を学び理解している人が対象。履歴書と志望理由をメールで送る。",
+          "sourceUrl": "https://gemba.co.jp/recruit/",
+          "id": "8c50b3730a92",
+          "companyId": "gemba",
+          "firstSeen": "2026-12-29"
+        }
+      ],
       "id": "gemba",
       "name": "GEMBA",
       "tags": [
@@ -27259,10 +27395,15 @@
       "locations": [
         "東京"
       ],
-      "site": "http://www.gemba.co.jp/"
+      "site": "http://www.gemba.co.jp/",
+      "conditions": {
+        "salary": 233400,
+        "salaryLabel": "初任給 23万3,400円（平日30時間の時間外相当分含む・2026年4月実績）",
+        "sourceUrl": "https://gemba.co.jp/recruit/"
+      }
     },
     {
-      "lastChecked": "2026-12-26T00:14:45.850Z",
+      "lastChecked": "2026-12-29T03:58:28.277Z",
       "lastChanged": "2026-12-07T23:02:48.557Z",
       "error": null,
       "digest": "",
@@ -27346,7 +27487,7 @@
       "site": "http://guffaw.co.jp/"
     },
     {
-      "lastChecked": "2026-12-26T00:14:46.718Z",
+      "lastChecked": "2026-12-29T03:58:28.598Z",
       "lastChanged": "2026-12-07T23:02:48.557Z",
       "error": null,
       "digest": "モーションデザイナー(新卒)を随時募集中。締切の記載はなく、作品選考→面接で選考。",
@@ -27455,7 +27596,7 @@
       "site": "http://fun-unit.com/"
     },
     {
-      "lastChecked": "2026-12-26T00:14:47.833Z",
+      "lastChecked": "2026-12-29T03:58:29.019Z",
       "lastChanged": "2026-12-07T23:02:48.557Z",
       "error": null,
       "digest": "新卒（モデラー・アニメーター）の募集ページはあるが、定員に達したとして締め切り済み。",
@@ -27498,7 +27639,7 @@
       "site": "https://www.unicorn-japan.co.jp/"
     },
     {
-      "lastChecked": "2026-12-26T00:14:48.190Z",
+      "lastChecked": "2026-12-29T03:58:29.621Z",
       "lastChanged": "2026-12-07T23:02:48.557Z",
       "error": null,
       "digest": "新卒・第二新卒も応募可（通年のエントリーフォーム）。卒業年や締切の記載は無い。プログラマーは現在募集停止で、デザイナーのみ受付。",
@@ -27615,8 +27756,8 @@
       "site": "https://www.uzuuzu.jp/"
     },
     {
-      "lastChecked": "2026-12-26T00:14:49.576Z",
-      "lastChanged": "2026-12-26T01:04:26.594Z",
+      "lastChecked": "2026-12-29T03:58:29.698Z",
+      "lastChanged": "2026-12-29T04:04:34.218Z",
       "error": null,
       "digest": "",
       "openings": [],
@@ -27658,8 +27799,8 @@
       "site": "https://www.imagio-dev.co.jp/"
     },
     {
-      "lastChecked": "2026-12-26T00:14:49.931Z",
-      "lastChanged": "2026-12-07T23:02:48.557Z",
+      "lastChecked": "2026-12-29T03:58:29.948Z",
+      "lastChanged": "2026-12-29T04:04:34.218Z",
       "error": null,
       "digest": "",
       "openings": [],
@@ -27702,7 +27843,7 @@
       "site": "https://exe-create.sakura.ne.jp/"
     },
     {
-      "lastChecked": "2026-12-26T00:14:50.723Z",
+      "lastChecked": "2026-12-29T03:58:31.924Z",
       "lastChanged": "2026-12-07T23:02:48.557Z",
       "error": null,
       "digest": "",
@@ -27724,7 +27865,7 @@
       "site": "http://pheus.co.jp/"
     },
     {
-      "lastChecked": "2026-12-26T00:14:51.635Z",
+      "lastChecked": "2026-12-29T03:58:32.251Z",
       "lastChanged": "2026-12-07T23:02:48.557Z",
       "error": null,
       "digest": "",
@@ -27851,7 +27992,7 @@
       "site": "https://www.sonzaigames.com/"
     },
     {
-      "lastChecked": "2026-12-26T00:14:52.236Z",
+      "lastChecked": "2026-12-29T03:58:32.252Z",
       "lastChanged": "2026-12-07T23:02:48.557Z",
       "error": null,
       "digest": "",
@@ -27975,7 +28116,7 @@
       "site": "https://chuhailabs.com/"
     },
     {
-      "lastChecked": "2026-12-26T00:14:52.795Z",
+      "lastChecked": "2026-12-29T03:58:33.090Z",
       "lastChanged": "2026-12-07T23:02:48.557Z",
       "error": null,
       "digest": "",
@@ -28017,7 +28158,7 @@
       "site": "https://www.takestick.com/"
     },
     {
-      "lastChecked": "2026-12-26T00:14:53.868Z",
+      "lastChecked": "2026-12-29T03:58:34.494Z",
       "lastChanged": "2026-12-07T23:02:48.557Z",
       "error": null,
       "digest": "",
@@ -28041,7 +28182,7 @@
       "site": "https://sat-box.jp/"
     },
     {
-      "lastChecked": "2026-12-26T00:14:53.946Z",
+      "lastChecked": "2026-12-29T03:58:34.541Z",
       "lastChanged": "2026-12-19T12:57:39.486Z",
       "error": null,
       "digest": "新卒（システムエンジニア・プログラマ）は随時応募で締切なし。現在はプログラマのみ募集で、企画職・デザイナー職はエントリー受付停止中。",
@@ -28129,7 +28270,7 @@
       "site": "https://www.gzoe.co.jp/"
     },
     {
-      "lastChecked": "2026-12-26T00:14:54.008Z",
+      "lastChecked": "2026-12-29T03:58:34.880Z",
       "lastChanged": "2026-12-07T23:02:48.557Z",
       "error": null,
       "digest": "27卒の募集は終了。28卒の募集は詳細が決まり次第、公式サイトで告知予定。",
@@ -28379,7 +28520,7 @@
       "site": "http://www.sss.okinawa/"
     },
     {
-      "lastChecked": "2026-12-26T00:14:54.409Z",
+      "lastChecked": "2026-12-29T03:58:35.401Z",
       "lastChanged": "2026-12-07T23:02:48.557Z",
       "error": null,
       "digest": "28卒向けの総合職（営業・ディレクター・デザイナー・エンジニアなど）をマイページでエントリー受付中。締切の記載なし。",
@@ -28539,7 +28680,7 @@
       "site": "https://rabbittail.studio/"
     },
     {
-      "lastChecked": "2026-12-26T00:14:54.411Z",
+      "lastChecked": "2026-12-29T03:58:35.831Z",
       "lastChanged": "2026-12-07T23:02:48.557Z",
       "error": null,
       "digest": "",
@@ -28606,7 +28747,7 @@
       "site": "https://siriusstudio.co.jp/"
     },
     {
-      "lastChecked": "2026-12-26T00:14:54.484Z",
+      "lastChecked": "2026-12-29T03:58:36.296Z",
       "lastChanged": "2026-12-07T23:02:48.557Z",
       "error": null,
       "digest": "",
@@ -28628,10 +28769,10 @@
       "site": "https://c-gardens.com/"
     },
     {
-      "lastChecked": "2026-12-26T00:14:56.554Z",
-      "lastChanged": "2026-12-26T01:04:26.594Z",
+      "lastChecked": "2026-12-29T03:58:36.648Z",
+      "lastChanged": "2026-12-29T04:04:34.218Z",
       "error": null,
-      "digest": "採用ページに「現在、新卒採用は行っていない」と明記。募集は契約社員の中途採用のみ。",
+      "digest": "採用ページに「現在、新卒採用は行っていない」と明記。募集は実務経験者向けの契約社員のみ。",
       "openings": [],
       "id": "bokehgamestudio",
       "name": "Bokeh Game Studio",
@@ -28674,7 +28815,7 @@
       "site": "https://trys2020.com/"
     },
     {
-      "lastChecked": "2026-12-26T00:14:56.566Z",
+      "lastChecked": "2026-12-29T03:58:37.895Z",
       "lastChanged": "2026-12-07T23:02:48.557Z",
       "error": null,
       "digest": "",
@@ -28696,7 +28837,7 @@
       "site": "https://www.sorairo.jp/"
     },
     {
-      "lastChecked": "2026-12-26T00:14:57.329Z",
+      "lastChecked": "2026-12-29T03:58:38.051Z",
       "lastChanged": "2026-12-07T23:02:48.557Z",
       "error": null,
       "digest": "",
@@ -28718,7 +28859,7 @@
       "site": "https://www.pincool.co.jp/"
     },
     {
-      "lastChecked": "2026-12-26T00:14:58.125Z",
+      "lastChecked": "2026-12-29T03:58:38.312Z",
       "lastChanged": "2026-12-07T23:02:48.557Z",
       "error": null,
       "digest": "",
@@ -28783,7 +28924,7 @@
       "site": "https://www.elementa.co.jp/"
     },
     {
-      "lastChecked": "2026-12-26T00:14:58.509Z",
+      "lastChecked": "2026-12-29T03:58:39.606Z",
       "lastChanged": "2026-12-07T23:02:48.557Z",
       "error": null,
       "digest": "",
@@ -29159,7 +29300,7 @@
       "site": "http://moonisland.jp/"
     },
     {
-      "lastChecked": "2026-12-26T00:14:58.725Z",
+      "lastChecked": "2026-12-29T03:58:39.968Z",
       "lastChanged": "2026-12-26T01:04:26.594Z",
       "error": null,
       "digest": "掲載中の新卒募集はすべて2027年3月卒向け。28卒向けの募集はまだ無い。",
@@ -29192,8 +29333,8 @@
       }
     },
     {
-      "lastChecked": "2026-12-26T00:15:00.097Z",
-      "lastChanged": "2026-12-26T01:04:26.594Z",
+      "lastChecked": "2026-12-29T03:58:40.424Z",
+      "lastChanged": "2026-12-29T04:04:34.218Z",
       "error": null,
       "digest": "27卒の新卒採用は終了。28卒向けの募集はまだ掲載されていない。",
       "openings": [],
@@ -29256,7 +29397,7 @@
       "site": "https://hotarubi.co.jp/"
     },
     {
-      "lastChecked": "2026-12-26T00:15:01.408Z",
+      "lastChecked": "2026-12-29T03:58:41.956Z",
       "lastChanged": "2026-12-26T01:04:26.594Z",
       "error": null,
       "digest": "28卒向けの募集はまだ出ていない。27卒向けの新卒採用（3Dエフェクトデザイナー）は2026年12月25日に募集終了を発表。",
@@ -29433,7 +29574,7 @@
       "site": "https://mitsurugi.co.jp/"
     },
     {
-      "lastChecked": "2026-12-26T00:15:01.485Z",
+      "lastChecked": "2026-12-29T03:58:42.424Z",
       "lastChanged": "2026-12-07T23:02:48.557Z",
       "error": null,
       "digest": "新卒（プランナー・2D/3D・オーサリングデザイナー・プログラマー）を掲載しているが、卒業年・締切の記載が無く28卒向けと確認できない。",
@@ -29706,7 +29847,7 @@
       "site": "https://ravwaff.com/"
     },
     {
-      "lastChecked": "2026-12-26T00:15:02.772Z",
+      "lastChecked": "2026-12-29T03:58:42.642Z",
       "lastChanged": "2026-12-26T01:04:26.594Z",
       "error": null,
       "digest": "新卒の3DCGモーションデザイナーの枠は載っているが、27年卒の募集は終了。28卒向けの案内はまだ無い。",
@@ -29729,7 +29870,7 @@
       "site": "https://huereart.co.jp/"
     },
     {
-      "lastChecked": "2026-12-26T00:15:02.774Z",
+      "lastChecked": "2026-12-29T03:58:44.258Z",
       "lastChanged": "2026-12-07T23:02:48.557Z",
       "error": null,
       "digest": "2027年・2028年3月卒業予定者の新卒採用の予定は無いと明記されている。",
@@ -29815,7 +29956,7 @@
       "site": "https://www.quunplant.com/"
     },
     {
-      "lastChecked": "2026-12-26T00:15:04.058Z",
+      "lastChecked": "2026-12-29T03:58:44.288Z",
       "lastChanged": "2026-12-07T23:02:48.557Z",
       "error": null,
       "digest": "新卒の3DCG背景モデラーは27卒（2027年3月卒業見込み）向けのみで、28卒向けは掲載なし。",
@@ -29858,7 +29999,7 @@
       "site": "https://www.yasudagabou.jp/"
     },
     {
-      "lastChecked": "2026-12-26T00:15:04.524Z",
+      "lastChecked": "2026-12-29T03:58:45.028Z",
       "lastChanged": "2026-12-07T23:02:48.557Z",
       "error": null,
       "digest": "",
@@ -29984,7 +30125,7 @@
       "site": "https://hokusai-design.jp/"
     },
     {
-      "lastChecked": "2026-12-26T00:15:05.196Z",
+      "lastChecked": "2026-12-29T03:58:46.374Z",
       "lastChanged": "2026-12-07T23:02:48.557Z",
       "error": null,
       "digest": "",
@@ -30006,7 +30147,7 @@
       "site": "https://www.wafuanime.com/"
     },
     {
-      "lastChecked": "2026-12-26T00:15:05.435Z",
+      "lastChecked": "2026-12-29T03:58:46.511Z",
       "lastChanged": "2026-12-07T23:02:48.557Z",
       "error": null,
       "digest": "",
@@ -30091,7 +30232,7 @@
       "site": "https://arstechguild.inc/"
     },
     {
-      "lastChecked": "2026-12-26T00:15:06.264Z",
+      "lastChecked": "2026-12-29T03:58:47.252Z",
       "lastChanged": "2026-12-07T23:02:48.557Z",
       "error": null,
       "digest": "",
@@ -30158,7 +30299,7 @@
       "site": "https://www.vivopix.com/"
     },
     {
-      "lastChecked": "2026-12-26T00:15:06.926Z",
+      "lastChecked": "2026-12-29T03:58:47.579Z",
       "lastChanged": "2026-12-07T23:02:48.557Z",
       "error": null,
       "digest": "",
@@ -30275,7 +30416,7 @@
       "site": "https://myg-co.com/"
     },
     {
-      "lastChecked": "2026-12-26T00:15:06.957Z",
+      "lastChecked": "2026-12-29T03:58:48.305Z",
       "lastChanged": "2026-12-26T01:04:26.594Z",
       "error": null,
       "digest": "新卒も中途と同じ枠で随時応募（多くの職種は実務経験が条件）。28卒向けと明記された募集は無く、インターンは現時点で未実施。",
@@ -30344,7 +30485,7 @@
       "site": "https://www.vs-studio.com/"
     },
     {
-      "lastChecked": "2026-12-26T00:15:07.319Z",
+      "lastChecked": "2026-12-29T03:58:49.425Z",
       "lastChanged": "2026-12-07T23:02:48.557Z",
       "error": null,
       "digest": "",
@@ -30407,7 +30548,7 @@
       "site": "https://wargaming.co.jp/"
     },
     {
-      "lastChecked": "2026-12-26T00:15:08.483Z",
+      "lastChecked": "2026-12-29T03:58:49.644Z",
       "lastChanged": "2026-12-07T23:02:48.557Z",
       "error": null,
       "digest": "",
@@ -30450,7 +30591,7 @@
       "site": "https://www.smilegate.com/"
     },
     {
-      "lastChecked": "2026-12-26T00:15:08.835Z",
+      "lastChecked": "2026-12-29T03:58:49.659Z",
       "lastChanged": "2026-12-07T23:02:48.557Z",
       "error": null,
       "digest": "新卒・既卒・中途のエンジニア／クリエイターを随時募集（Web面接可）。卒業年・締切の記載は無い。",
@@ -30576,7 +30717,7 @@
       "site": "https://studioshark.net/"
     },
     {
-      "lastChecked": "2026-12-26T00:15:08.925Z",
+      "lastChecked": "2026-12-29T03:58:50.183Z",
       "lastChanged": "2026-12-26T01:04:26.594Z",
       "error": null,
       "digest": "28卒向けの募集はまだ無し。27卒向けにはマイナビ経由でオンライン会社説明会を開いていた。",
@@ -30755,7 +30896,7 @@
       "site": "https://www.semo.co.jp/"
     },
     {
-      "lastChecked": "2026-12-26T00:15:09.026Z",
+      "lastChecked": "2026-12-29T03:58:50.880Z",
       "lastChanged": "2026-12-07T23:02:48.557Z",
       "error": null,
       "digest": "新卒・未経験向けの職種（エフェクト、遊技機コンポジッター、遊技機制作進行）を常時掲載。卒業年・締切の記載はない。",
@@ -30854,5 +30995,5 @@
     }
   ],
   "targetGraduationYear": 2028,
-  "lastRun": "2026-12-26"
+  "lastRun": "2026-12-29"
 }

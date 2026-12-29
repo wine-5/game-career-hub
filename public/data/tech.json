@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T00:15:40.585Z",
+  "updatedAt": "2026-12-29T03:59:49.164Z",
   "companies": {
     "8ing": [
       {
@@ -497,6 +497,11 @@
       }
     ],
     "cyberagent": [
+      {
+        "name": "Unity",
+        "kind": "engine",
+        "sourceUrl": "https://www.cyberagent.co.jp/careers/students/event/detail/id=33949"
+      },
       {
         "name": "Kotlin",
         "kind": "lang",
@@ -1918,17 +1923,17 @@
       {
         "name": "C++",
         "kind": "lang",
-        "sourceUrl": "https://spark-group.jp/recruit/287/"
+        "sourceUrl": "https://spark-group.jp/recruit/282/"
       },
       {
         "name": "C#",
         "kind": "lang",
-        "sourceUrl": "https://spark-group.jp/recruit/287/"
+        "sourceUrl": "https://spark-group.jp/recruit/282/"
       },
       {
         "name": "Python",
         "kind": "lang",
-        "sourceUrl": "https://spark-group.jp/recruit/290/"
+        "sourceUrl": "https://spark-group.jp/recruit/284/"
       },
       {
         "name": "HLSL",
