@@ -126,6 +126,8 @@ const PATHS = {
     </>
   ),
   chat: <path d="M4 5h16v11H9l-5 4V5ZM8 9h8M8 12h5" />,
+  /** 共有（上向きの矢印） */
+  share: <path d="M12 15V3.5M8 7l4-3.5L16 7M7 11H5v9.5h14V11h-2" />,
   trophy: <path d="M8 4h8v5a4 4 0 0 1-8 0V4ZM8 6H4v1a3 3 0 0 0 4 2.8M16 6h4v1a3 3 0 0 1-4 2.8M12 13v4M8 20h8M9.5 17h5" />,
 } satisfies Record<string, ReactElement>;
 

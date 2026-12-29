@@ -1,10 +1,11 @@
-import { useEffect, useMemo, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import type { CompanyResult, DesignKind, JobsData, Opening, Role } from "./types.ts";
 import { DESIGN_KINDS, ROLES } from "./types.ts";
 import { daysUntil, isNewOpening, openingInPref, sortPrefs, statusOf, withCurrentDeadline } from "./lib/util.ts";
 import { useAuth } from "./lib/auth.tsx";
 import { companyTargets, fold, score } from "./lib/search.ts";
 import { conditionKey, isConditionSort, matchConditions } from "./lib/conditions.ts";
+import { currentParams, readHome, useFilterUrl, writeHome } from "./lib/filterUrl.ts";
 import { Header, type View } from "./components/Header.tsx";
 import { Hero } from "./components/Hero.tsx";
 import { DesignPicker, RolePicker } from "./components/RolePicker.tsx";
@@ -51,7 +52,13 @@ export function App() {
   const auth = useAuth();
   const [data, setData] = useState<JobsData | null>(null);
   const [loadError, setLoadError] = useState(false);
+  // 条件の付いた URL（共有されたリンク）で開いたら、前回の設定よりそちらを優先する
+  const [shared] = useState(() => {
+    const p = currentParams("");
+    return p && readHome(p);
+  });
   const [role, setRole] = useState<Role | "all">(() => {
+    if (shared) return shared.role;
     try {
       return (localStorage.getItem("gch.role") as Role | "all") || "all";
     } catch {
@@ -59,13 +66,25 @@ export function App() {
     }
   });
   const [design, setDesign] = useState<DesignKind | "all">(() => {
+    if (shared) return shared.design;
     try {
       return (localStorage.getItem("gch.design") as DesignKind | "all") || "all";
     } catch {
       return "all";
     }
   });
-  const [filters, setFilters] = useState<Filters>(loadFilters);
+  const [filters, setFilters] = useState<Filters>(() => shared?.filters ?? loadFilters());
+
+  const urlQuery = writeHome({ role, design, filters });
+  // 共有された条件のまま見ているだけなら、開いた人の前回の設定を上書きしない
+  const sharedQuery = useRef(shared && urlQuery);
+  useFilterUrl("", urlQuery, view === "home", (p) => {
+    const s = readHome(p);
+    sharedQuery.current = writeHome(s);
+    setRole(s.role);
+    setDesign(s.design);
+    setFilters(s.filters);
+  });
 
   useEffect(() => {
     fetch(`${import.meta.env.BASE_URL}data/jobs.json`, { cache: "no-cache" })
@@ -76,6 +95,8 @@ export function App() {
   }, []);
 
   useEffect(() => {
+    if (sharedQuery.current === urlQuery) return;
+    sharedQuery.current = null;
     try {
       localStorage.setItem(FILTER_KEY, JSON.stringify(filters));
       localStorage.setItem("gch.role", role);
@@ -83,7 +104,7 @@ export function App() {
     } catch {
       /* 保存できない環境では覚えないだけ */
     }
-  }, [filters, role, design]);
+  }, [filters, role, design, urlQuery]);
 
   // 最後に更新した日。古いデータで無ければ updatedAt の日付（日本時間）を使う
   const lastRun = data?.lastRun ?? (data?.updatedAt ? new Date(data.updatedAt).toLocaleDateString("sv-SE", { timeZone: "Asia/Tokyo" }) : undefined);

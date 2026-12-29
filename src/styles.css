@@ -155,7 +155,8 @@ p { margin: 0; }
 .select select { font: inherit; font-size: 13px; color: var(--text); background: var(--surface); border: 1px solid var(--border-strong); border-radius: 6px; padding: 4px 8px; }
 .check { display: flex; align-items: center; gap: 6px; font-size: 13px; color: var(--text-2); cursor: pointer; }
 .check input { accent-color: var(--accent); width: 16px; height: 16px; }
-.filters__count { margin-left: auto; font-size: 13px; color: var(--text-3); }
+.filters__end { display: flex; align-items: center; gap: 12px; margin-left: auto; }
+.filters__count { font-size: 13px; color: var(--text-3); }
 .filters__count b { font-size: 16px; color: var(--text); }
 
 /* ===== 並び ===== */
@@ -363,7 +364,6 @@ p { margin: 0; }
   .search { flex: 1 1 100%; order: -1; }
   .search input { padding: 9px 0; font-size: 16px; } /* 16px 未満だと iPhone が拡大する */
   .select select { font-size: 14px; padding: 6px 8px; }
-  .filters__count { margin-left: auto; }
   .layout { gap: 14px; }
   .cards, .company-grid { grid-template-columns: 1fr; gap: 10px; }
   .card { padding: 14px; gap: 9px; }

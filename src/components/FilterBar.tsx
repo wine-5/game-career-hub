@@ -1,5 +1,6 @@
 import type { CompanyResult, OpeningType } from "../types.ts";
 import { SearchSuggest } from "./SearchSuggest.tsx";
+import { ShareButton } from "./ShareButton.tsx";
 import { ConditionSelects } from "./ConditionSelects.tsx";
 import { CONDITION_SORT_LABEL, NO_CONDITION, type ConditionFilter, type ConditionSort } from "../lib/conditions.ts";
 import { prefLabel } from "../lib/util.ts";
@@ -97,9 +98,12 @@ export function FilterBar({ f, set, tags, prefs, resultCount, companies }: {
         <input type="checkbox" checked={f.showClosed} onChange={(e) => set({ showClosed: e.target.checked })} />
         締切済みも表示
       </label>
-      <span className="filters__count">
-        <b>{resultCount}</b> 件
-      </span>
+      <div className="filters__end">
+        <span className="filters__count">
+          <b>{resultCount}</b> 件
+        </span>
+        <ShareButton />
+      </div>
     </div>
   );
 }

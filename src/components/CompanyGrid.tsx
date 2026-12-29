@@ -11,27 +11,72 @@ import { SourceLink } from "./SourceLink.tsx";
 import { companyTargets, score } from "../lib/search.ts";
 import { useAuth } from "../lib/auth.tsx";
 import { CONDITION_SORT_LABEL, conditionKey, isConditionSort, matchConditions, NO_CONDITION, type ConditionFilter, type ConditionSort } from "../lib/conditions.ts";
+import { currentParams, readConditions, useFilterUrl, writeConditions } from "../lib/filterUrl.ts";
+import { ShareButton } from "./ShareButton.tsx";
 import { ConditionSelects } from "./ConditionSelects.tsx";
 import { TechChips } from "./TechChips.tsx";
 import { ConditionChips } from "./ConditionChips.tsx";
 
 type CompanySort = "open" | ConditionSort | "name";
 
+interface CompanyState {
+  q: string;
+  pref: string;
+  onlyOpen: boolean;
+  sort: CompanySort;
+  cond: ConditionFilter;
+}
+
+function readCompanies(p: URLSearchParams): CompanyState {
+  const sort = p.get("sort") ?? "";
+  return {
+    q: p.get("q") ?? "",
+    pref: p.get("pref") || "all",
+    onlyOpen: p.get("open") === "1",
+    sort: sort === "name" || isConditionSort(sort) ? sort : "open",
+    cond: readConditions(p),
+  };
+}
+
+function writeCompanies(s: CompanyState): string {
+  const p = new URLSearchParams();
+  if (s.pref !== "all") p.set("pref", s.pref);
+  if (s.q.trim()) p.set("q", s.q.trim());
+  writeConditions(p, s.cond);
+  if (s.onlyOpen) p.set("open", "1");
+  if (s.sort !== "open") p.set("sort", s.sort);
+  return p.toString();
+}
+
 /** お気に入りに会社を入れるときのキー（募集のお気に入りと同じ表に入れる） */
 export const companyFavKey = (id: string) => `company:${id}`;
 
 export function CompanyGrid({ companies }: { companies: CompanyResult[] }) {
-  const [q, setQ] = useState("");
+  // 条件の付いた URL（共有されたリンク）で開いたら、そちらを優先する
+  const [shared] = useState(() => {
+    const p = currentParams("companies");
+    return p && readCompanies(p);
+  });
+  const [q, setQ] = useState(shared?.q ?? "");
   const [pref, setPref] = useState<string>(() => {
+    if (shared) return shared.pref;
     try {
       return localStorage.getItem("gch.companyPref") ?? "all";
     } catch {
       return "all";
     }
   });
-  const [onlyOpen, setOnlyOpen] = useState(false);
-  const [sort, setSort] = useState<CompanySort>("open");
-  const [cond, setCond] = useState<ConditionFilter>(NO_CONDITION);
+  const [onlyOpen, setOnlyOpen] = useState(shared?.onlyOpen ?? false);
+  const [sort, setSort] = useState<CompanySort>(shared?.sort ?? "open");
+  const [cond, setCond] = useState<ConditionFilter>(shared?.cond ?? NO_CONDITION);
+  useFilterUrl("companies", writeCompanies({ q, pref, onlyOpen, sort, cond }), true, (p) => {
+    const s = readCompanies(p);
+    setQ(s.q);
+    setPref(s.pref);
+    setOnlyOpen(s.onlyOpen);
+    setSort(s.sort);
+    setCond(s.cond);
+  });
   const prefs = useMemo(() => sortPrefs(companies.flatMap((c) => c.locations ?? [])), [companies]);
   const prefCount = useMemo(() => {
     const m = new Map<string, number>();
@@ -120,6 +165,7 @@ export function CompanyGrid({ companies }: { companies: CompanyResult[] }) {
           <input type="checkbox" checked={onlyOpen} onChange={(e) => setOnlyOpen(e.target.checked)} />
           募集が載っている会社だけ
         </label>
+        <ShareButton />
       </div>
       <p className="section__lead">
         下のボタンで新卒採用・インターン・給与・企業理念のページへ直接飛べます。「作品」で、その会社が作った・関わったゲームの一覧が見られます。初任給・年間休日・平均残業は、採用ページに数字が書かれている会社だけに出します（その条件で並べる・絞るときは、書かれていない会社は対象外になります）。灰色の会社は、新卒・インターンの募集が見つからない等の理由で自動確認の対象外です。
