@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T03:59:49.164Z",
+  "updatedAt": "2027-01-02T05:46:50.652Z",
   "companies": {
     "8ing": [
       {
@@ -494,6 +494,11 @@
         "name": "Unity",
         "kind": "engine",
         "sourceUrl": "https://crossfd.co.jp/recruit/job/designer.html"
+      },
+      {
+        "name": "C#",
+        "kind": "lang",
+        "sourceUrl": "https://crossfd.co.jp/recruit/job/programmer.html"
       }
     ],
     "cyberagent": [
@@ -1857,6 +1862,11 @@
         "sourceUrl": "https://www.soft-gear.co.jp/recruit/"
       },
       {
+        "name": "自社エンジン",
+        "kind": "engine",
+        "sourceUrl": "https://recruit.jobcan.jp/soft-gear/job_offers/2052223"
+      },
+      {
         "name": "C++",
         "kind": "lang",
         "sourceUrl": "https://www.soft-gear.co.jp/recruit/"
@@ -1867,6 +1877,16 @@
         "sourceUrl": "https://www.soft-gear.co.jp/recruit/"
       },
       {
+        "name": "Python",
+        "kind": "lang",
+        "sourceUrl": "https://recruit.jobcan.jp/soft-gear/job_offers/2052219"
+      },
+      {
+        "name": "JavaScript",
+        "kind": "lang",
+        "sourceUrl": "https://recruit.jobcan.jp/soft-gear/job_offers/2052223"
+      },
+      {
         "name": "Java",
         "kind": "lang",
         "sourceUrl": "https://recruit.jobcan.jp/soft-gear/job_offers/2052219"
@@ -1875,6 +1895,31 @@
         "name": "Kotlin",
         "kind": "lang",
         "sourceUrl": "https://recruit.jobcan.jp/soft-gear/job_offers/2052219"
+      },
+      {
+        "name": "Rust",
+        "kind": "lang",
+        "sourceUrl": "https://recruit.jobcan.jp/soft-gear/job_offers/2052219"
+      },
+      {
+        "name": "Lua",
+        "kind": "lang",
+        "sourceUrl": "https://recruit.jobcan.jp/soft-gear/job_offers/2052219"
+      },
+      {
+        "name": "HLSL",
+        "kind": "gfx",
+        "sourceUrl": "https://recruit.jobcan.jp/soft-gear/job_offers/2052223"
+      },
+      {
+        "name": "DirectX",
+        "kind": "gfx",
+        "sourceUrl": "https://recruit.jobcan.jp/soft-gear/job_offers/2052223"
+      },
+      {
+        "name": "Vulkan",
+        "kind": "gfx",
+        "sourceUrl": "https://recruit.jobcan.jp/soft-gear/job_offers/2052223"
       }
     ],
     "sowhat-inc": [
@@ -3446,6 +3491,18 @@
         "name": "C++",
         "kind": "lang",
         "sourceUrl": "https://www.unico-inc.jp/"
+      }
+    ],
+    "fd-bandainamco": [
+      {
+        "name": "C++",
+        "kind": "lang",
+        "sourceUrl": "https://fd.bandainamco.jp/recruit/"
+      },
+      {
+        "name": "C#",
+        "kind": "lang",
+        "sourceUrl": "https://fd.bandainamco.jp/recruit/"
       }
     ]
   }
