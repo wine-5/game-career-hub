@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T05:48:42.616Z",
+  "updatedAt": "2027-01-02T05:50:52.490Z",
   "model": "claude-code",
   "companies": [
     {
@@ -5268,9 +5268,9 @@
       }
     },
     {
-      "lastChecked": "2027-01-02T05:35:09.589Z",
+      "lastChecked": "2027-01-02T05:51:12.978Z",
       "lastChanged": "2026-12-07T23:02:48.557Z",
-      "error": "HTTP 503",
+      "error": "fetch failed",
       "digest": "新卒採用ページは27卒（2027年3月卒業予定）向けの内容。28卒の募集はまだ見当たらない。",
       "openings": [],
       "id": "sas-tokyo",
@@ -7841,9 +7841,9 @@
       }
     },
     {
-      "lastChecked": "2027-01-02T05:36:41.695Z",
-      "lastChanged": "2026-12-29T04:04:34.218Z",
-      "error": "HTTP 403",
+      "lastChecked": "2027-01-02T05:49:53.831Z",
+      "lastChanged": "2027-01-02T05:50:52.490Z",
+      "error": null,
       "digest": "新卒採用ページに職種一覧（ゲーム開発プログラマー・3DCGデザイナー等）があるが、対象卒業年や募集時期の記載は無い。",
       "openings": [],
       "id": "cshd-cyberstep",
@@ -8113,9 +8113,9 @@
       "site": "https://www.caproduction.co.jp/"
     },
     {
-      "lastChecked": "2027-01-02T05:36:53.703Z",
+      "lastChecked": "2027-01-02T05:51:13.300Z",
       "lastChanged": "2026-12-07T23:02:48.557Z",
-      "error": "HTTP 503",
+      "error": "fetch failed",
       "digest": "新卒採用（プランナー・プログラマー・デザイナー）を通年で受付。締切の記載は無い。インターンは27卒相当（来年度4月入社可の方）のため対象外。",
       "openings": [
         {
@@ -8255,8 +8255,7 @@
       "url": "https://www.xeen.co.jp/recruit/",
       "enabled": true,
       "links": {
-        "newgrad": "https://www.xeen.co.jp/recruit/",
-        "salary": "https://job.mynavi.jp/27/pc/search/corp276781/outline.html#outlineInfoListDescTitle360"
+        "newgrad": "https://www.xeen.co.jp/recruit/"
       },
       "logo": "logos/xeen.png",
       "locations": [
@@ -11021,7 +11020,7 @@
       "site": "http://www.hamster.co.jp/"
     },
     {
-      "lastChecked": "2027-01-02T05:38:43.992Z",
+      "lastChecked": "2027-01-02T05:51:13.310Z",
       "lastChanged": "2026-12-26T01:04:26.594Z",
       "error": "HTTP 503",
       "digest": "28卒・第二新卒向けの募集要項を公開し、採用マイページで登録受付中。2月15日のプログラマー向け仕事紹介イベントは応募受付中で、2〜3月に職種別のオンライン会社説明会を予定。",
@@ -12676,9 +12675,9 @@
       "site": "https://mutan.co.jp/"
     },
     {
-      "lastChecked": "2027-01-02T05:39:19.134Z",
+      "lastChecked": "2027-01-02T05:49:53.840Z",
       "lastChanged": "2026-12-07T23:02:48.557Z",
-      "error": "HTTP 503",
+      "error": null,
       "digest": "",
       "openings": [],
       "id": "mkitchen",
@@ -13710,9 +13709,9 @@
       "site": "https://www.rocketstd.co.jp/"
     },
     {
-      "lastChecked": "2027-01-02T05:39:59.948Z",
+      "lastChecked": "2027-01-02T05:51:15.256Z",
       "lastChanged": "2026-12-19T12:57:39.486Z",
-      "error": "HTTP 503",
+      "error": "fetch failed",
       "digest": "28卒の新卒採用を受付中。デザイナー・プログラマーは第1回が2027年1月31日まで、プランナーは2027年2月16日から受付",
       "openings": [
         {
@@ -14201,9 +14200,9 @@
       }
     },
     {
-      "lastChecked": "2027-01-02T05:40:08.368Z",
+      "lastChecked": "2027-01-02T05:49:53.846Z",
       "lastChanged": "2026-12-19T12:57:39.486Z",
-      "error": "HTTP 403",
+      "error": null,
       "digest": "28卒向けの新卒募集はまだ掲載なし。27卒はエムアップHDの一括採用（配属はFanplus・チケットプラス・VOLZの3社）で、すでに募集終了。",
       "openings": [],
       "id": "creativeplus",
@@ -15812,9 +15811,9 @@
       "site": "https://dom-grp.com/"
     },
     {
-      "lastChecked": "2027-01-02T05:40:31.788Z",
+      "lastChecked": "2027-01-02T05:51:15.409Z",
       "lastChanged": "2026-12-07T23:02:48.557Z",
-      "error": "HTTP 503",
+      "error": "fetch failed",
       "digest": "",
       "openings": [],
       "id": "metasight",
@@ -16662,9 +16661,9 @@
       }
     },
     {
-      "lastChecked": "2027-01-02T05:40:53.563Z",
+      "lastChecked": "2027-01-02T05:49:53.849Z",
       "lastChanged": "2026-12-26T01:04:26.594Z",
-      "error": "HTTP 403",
+      "error": null,
       "digest": "本年度の採用は終了と掲載。28卒向けの募集はまだ出ていない。",
       "openings": [],
       "id": "wizardsoft",
@@ -19604,9 +19603,9 @@
       "site": "https://www.broccoli.co.jp/"
     },
     {
-      "lastChecked": "2027-01-02T05:42:11.944Z",
+      "lastChecked": "2027-01-02T05:49:53.852Z",
       "lastChanged": "2026-12-29T04:04:34.218Z",
-      "error": "HTTP 403",
+      "error": null,
       "digest": "掲載は27卒の案内のみ（サミー株式会社と合同で採用）。28卒向けの募集はまだ出ていない。",
       "openings": [],
       "id": "sammy-net",
@@ -19704,9 +19703,9 @@
       "site": "https://www.auryn.co.jp/"
     },
     {
-      "lastChecked": "2027-01-02T05:42:17.008Z",
+      "lastChecked": "2027-01-02T05:51:36.529Z",
       "lastChanged": "2026-12-07T23:02:48.557Z",
-      "error": "HTTP 503",
+      "error": "fetch failed",
       "digest": "",
       "openings": [],
       "id": "kemco",
@@ -22733,9 +22732,9 @@
       "site": "http://www.magicseed.co.jp/"
     },
     {
-      "lastChecked": "2027-01-02T05:42:48.329Z",
+      "lastChecked": "2027-01-02T05:49:53.858Z",
       "lastChanged": "2026-12-29T04:04:34.218Z",
-      "error": "HTTP 403",
+      "error": null,
       "digest": "",
       "openings": [],
       "id": "masterpiece",
@@ -22945,9 +22944,9 @@
       "site": "https://wize-inc.jp/"
     },
     {
-      "lastChecked": "2027-01-02T05:42:48.548Z",
+      "lastChecked": "2027-01-02T05:51:38.125Z",
       "lastChanged": "2026-12-07T23:02:48.557Z",
-      "error": "HTTP 503",
+      "error": "fetch failed",
       "digest": "新卒ページは2027年卒業予定者向けの内容で、28卒向けの記載は無い。",
       "openings": [],
       "id": "dml",
@@ -23718,9 +23717,9 @@
       "site": "https://bocste.com/"
     },
     {
-      "lastChecked": "2027-01-02T05:43:04.370Z",
+      "lastChecked": "2027-01-02T05:51:38.308Z",
       "lastChanged": "2026-12-07T23:02:48.557Z",
-      "error": "HTTP 503",
+      "error": "fetch failed",
       "digest": "",
       "openings": [],
       "id": "sas-sakata",
@@ -24239,9 +24238,9 @@
       "site": "https://goodroid.co.jp/"
     },
     {
-      "lastChecked": "2027-01-02T05:43:29.474Z",
-      "lastChanged": "2026-12-29T04:04:34.218Z",
-      "error": "HTTP 403",
+      "lastChecked": "2027-01-02T05:49:56.689Z",
+      "lastChanged": "2027-01-02T05:50:52.490Z",
+      "error": null,
       "digest": "28卒向け（2028年度）新卒採用をマイナビ2028で2026年10月2日から受付中。締切の記載はなく、定期的なインターンは予定なし。",
       "openings": [
         {
@@ -25024,9 +25023,9 @@
       "site": "https://www.dfx.co.jp/"
     },
     {
-      "lastChecked": "2027-01-02T05:43:41.247Z",
+      "lastChecked": "2027-01-02T05:49:57.773Z",
       "lastChanged": "2026-12-19T12:57:39.486Z",
-      "error": "HTTP 403",
+      "error": null,
       "digest": "卒業年の指定が無い常時募集（VFX・3DCGモデラー等、CG系の学生も応募可）。インターンは問い合わせ制で、28卒向けと明記された募集は無い。",
       "openings": [],
       "id": "transistorstudio",
@@ -25246,9 +25245,9 @@
       "site": "https://hinata3.co.jp/"
     },
     {
-      "lastChecked": "2027-01-02T05:44:03.689Z",
+      "lastChecked": "2027-01-02T05:49:58.099Z",
       "lastChanged": "2026-12-07T23:02:48.557Z",
-      "error": "HTTP 503",
+      "error": null,
       "digest": "CGクリエイターを随時募集しており、新卒採用（月給25.74万円）も実施。卒業年や締切の記載はない。",
       "openings": [
         {
@@ -25563,9 +25562,9 @@
       "site": "https://www.kanaban.com/"
     },
     {
-      "lastChecked": "2027-01-02T05:44:13.281Z",
+      "lastChecked": "2027-01-02T05:49:58.150Z",
       "lastChanged": "2026-12-07T23:02:48.557Z",
-      "error": "HTTP 503",
+      "error": null,
       "digest": "新卒採用は【2027年度】の3DCGデザイナー・映像デザイナーのみ掲載。28卒向けの募集は未掲載。",
       "openings": [],
       "id": "grg",
@@ -25659,9 +25658,9 @@
       "site": "https://supertrickgames.com/"
     },
     {
-      "lastChecked": "2027-01-02T05:44:19.182Z",
+      "lastChecked": "2027-01-02T05:52:03.091Z",
       "lastChanged": "2026-12-07T23:02:48.557Z",
-      "error": "HTTP 503",
+      "error": "fetch failed",
       "digest": "28卒向けはマイナビ2028でオープンカンパニーを受付中。詳細な日程・締切はページに記載なし。",
       "openings": [
         {
@@ -26845,9 +26844,9 @@
       "site": "http://www.lotus-creative.net/"
     },
     {
-      "lastChecked": "2027-01-02T05:45:05.333Z",
+      "lastChecked": "2027-01-02T05:52:04.648Z",
       "lastChanged": "2026-12-07T23:02:48.557Z",
-      "error": "HTTP 503",
+      "error": "fetch failed",
       "digest": "",
       "openings": [],
       "id": "dh3d",
@@ -26891,9 +26890,9 @@
       "site": "http://www.studioanima.co.jp/"
     },
     {
-      "lastChecked": "2027-01-02T05:45:08.325Z",
+      "lastChecked": "2027-01-02T05:50:07.354Z",
       "lastChanged": "2026-12-07T23:02:48.557Z",
-      "error": "HTTP 503",
+      "error": null,
       "digest": "新卒（卒業予定者）をプランナー・2D/3DCGデザイナー・プログラマーで募集。メールで随時応募を受け付けており、締切の記載は無い。卒業年の指定はページに無い。",
       "openings": [
         {
@@ -30643,9 +30642,9 @@
       "site": "https://wargaming.co.jp/"
     },
     {
-      "lastChecked": "2027-01-02T05:46:13.783Z",
+      "lastChecked": "2027-01-02T05:50:09.638Z",
       "lastChanged": "2026-12-07T23:02:48.557Z",
-      "error": "HTTP 403",
+      "error": null,
       "digest": "",
       "openings": [],
       "id": "ginga",
