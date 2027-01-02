@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T07:30:49.529Z",
+  "updatedAt": "2027-01-02T07:39:27.133Z",
   "companies": {
     "8ing": [
       {
@@ -3651,6 +3651,13 @@
         "name": "DirectX",
         "kind": "gfx",
         "sourceUrl": "https://hrmos.co/pages/cyberagent-group/jobs"
+      }
+    ],
+    "studiorisu": [
+      {
+        "name": "C++",
+        "kind": "lang",
+        "sourceUrl": "http://studiorisu.co.jp/recruit/newgraduates/entry"
       }
     ]
   }

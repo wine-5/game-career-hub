@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T07:33:13.207Z",
+  "updatedAt": "2027-01-02T07:39:43.739Z",
   "model": "claude-code",
   "companies": [
     {
@@ -32210,6 +32210,136 @@
         "holidays": 125,
         "sourceUrl": "https://astropro.co.jp/recruitment/"
       }
+    },
+    {
+      "lastChecked": "2027-01-02T07:39:13.133Z",
+      "lastChanged": "2027-01-02T07:39:43.739Z",
+      "error": null,
+      "digest": "28卒向けのエンジニア（クライアント）とゲームプランナーの新卒採用を掲載中。締切の記載はない。",
+      "openings": [
+        {
+          "title": "【新卒】2028年度 技術職(エンジニア／クライアントサイド) 東京",
+          "type": "newgrad",
+          "roles": [
+            "programmer"
+          ],
+          "graduationYears": [
+            2028
+          ],
+          "applyStart": "",
+          "deadline": "",
+          "period": "",
+          "format": "unknown",
+          "location": "東京都渋谷区",
+          "summary": "コンソール・ソーシャルゲームの設計・開発・運用を担うエンジニア職。",
+          "sourceUrl": "https://www.blazegames.co.jp/recruit/list/ng/",
+          "id": "e9bd0e0b9154",
+          "companyId": "blazegames",
+          "firstSeen": "2027-01-02"
+        },
+        {
+          "title": "【新卒】2028年度 総合職(ゲームプランナー) 東京",
+          "type": "newgrad",
+          "roles": [
+            "planner"
+          ],
+          "graduationYears": [
+            2028
+          ],
+          "applyStart": "",
+          "deadline": "",
+          "period": "",
+          "format": "unknown",
+          "location": "東京都渋谷区",
+          "summary": "ゲームの仕様・シナリオ作成やイベントの企画・運用を担う職種。",
+          "sourceUrl": "https://www.blazegames.co.jp/recruit/list/ng/",
+          "id": "efebdb1b2e11",
+          "companyId": "blazegames",
+          "firstSeen": "2027-01-02"
+        }
+      ],
+      "id": "blazegames",
+      "name": "BlazeGames",
+      "tags": [
+        "開発会社"
+      ],
+      "url": "https://www.blazegames.co.jp/recruit/list/ng/",
+      "enabled": true,
+      "links": {
+        "newgrad": "https://www.blazegames.co.jp/recruit/list/ng/"
+      },
+      "logo": "logos/blazegames.ico",
+      "locations": [
+        "東京"
+      ],
+      "site": "https://www.blazegames.co.jp/",
+      "conditions": {
+        "salary": 310500,
+        "salaryLabel": "学部卒 年俸372.6万円（月310,500円）＋インセンティブ",
+        "sourceUrl": "https://cygames.snar.jp/jobboard/detail.aspx?id=CfXMKAILXam2Lie77tD5LQ"
+      }
+    },
+    {
+      "lastChecked": "2027-01-02T07:39:13.150Z",
+      "lastChanged": "2027-01-02T07:39:43.739Z",
+      "error": null,
+      "digest": "モーション制作のインターンを通年で募集（卒業年の指定なし）。新卒も通年募集だが対象の卒業年は記載がない。",
+      "openings": [
+        {
+          "title": "インターン採用 モーションデザイナー",
+          "type": "internship",
+          "roles": [
+            "artist"
+          ],
+          "designKinds": [
+            "motion"
+          ],
+          "graduationYears": [
+            2028
+          ],
+          "applyStart": "",
+          "deadline": "",
+          "period": "通年で募集",
+          "format": "onsite",
+          "location": "西武新宿線 上井草駅など",
+          "summary": "3DCG・アニメーションを専攻する学生向け。週4〜5日で、ゲームやアニメのモーション制作に参加。",
+          "sourceUrl": "http://studiorisu.co.jp/recruit/internship",
+          "flow": [
+            {
+              "kind": "entry",
+              "label": "応募フォーム"
+            },
+            {
+              "kind": "interview",
+              "label": "面接（作品があれば持参）"
+            },
+            {
+              "kind": "offer",
+              "label": "内定"
+            }
+          ],
+          "flowSourceUrl": "http://studiorisu.co.jp/recruit/internship",
+          "id": "3f6434c32341",
+          "companyId": "studiorisu",
+          "firstSeen": "2027-01-02"
+        }
+      ],
+      "id": "studiorisu",
+      "name": "R.I.S.U",
+      "tags": [
+        "開発会社"
+      ],
+      "url": "http://studiorisu.co.jp/recruit/internship",
+      "enabled": true,
+      "links": {
+        "newgrad": "http://studiorisu.co.jp/recruit/newgraduates",
+        "internship": "http://studiorisu.co.jp/recruit/internship",
+        "philosophy": "http://studiorisu.co.jp/profile#:~:text=R.I.S.U.%E3%81%AE%E3%83%93%E3%82%B8%E3%83%A7%E3%83%B3"
+      },
+      "locations": [
+        "東京"
+      ],
+      "site": "http://studiorisu.co.jp/"
     }
   ],
   "targetGraduationYear": 2028,
