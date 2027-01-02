@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T05:50:52.490Z",
+  "updatedAt": "2027-01-02T07:33:13.207Z",
   "model": "claude-code",
   "companies": [
     {
@@ -1393,10 +1393,10 @@
       }
     },
     {
-      "lastChecked": "2027-01-02T05:32:41.459Z",
-      "lastChanged": "2026-12-07T23:02:48.557Z",
+      "lastChecked": "2027-01-02T07:29:18.185Z",
+      "lastChanged": "2027-01-02T07:33:13.207Z",
       "error": null,
-      "digest": "",
+      "digest": "2028年度新卒採用の募集要項ページはあるが、職種や日程などの詳細は読み取れていない。",
       "openings": [],
       "id": "konami",
       "name": "コナミ",
@@ -1407,7 +1407,7 @@
       "url": "https://www.konami.com/jobs/ja/",
       "enabled": true,
       "links": {
-        "newgrad": "https://www.konami.com/jobs/ja/",
+        "newgrad": "https://www.konami.com/jobs/ja/rec/information/",
         "philosophy": "https://www.konami.com/corporate/ja/#:~:text=%E3%83%91%E3%83%BC%E3%83%91%E3%82%B9%EF%BC%86%E3%83%90%E3%83%AA%E3%83%A5%E3%83%BC"
       },
       "logo": "logos/konami.png",
@@ -1846,8 +1846,8 @@
       }
     },
     {
-      "lastChecked": "2027-01-02T05:33:02.456Z",
-      "lastChanged": "2026-12-26T01:04:26.594Z",
+      "lastChecked": "2027-01-02T07:29:18.207Z",
+      "lastChanged": "2027-01-02T07:33:13.207Z",
       "error": null,
       "digest": "28卒向けの採用情報を公開し、事前登録を受付中。1月27日にプログラマ合同説明会を開催予定。応募の締切はページに記載なし。",
       "openings": [
@@ -3062,11 +3062,80 @@
       }
     },
     {
-      "lastChecked": "2027-01-02T05:33:53.695Z",
-      "lastChanged": "2026-12-26T01:04:26.594Z",
+      "lastChecked": "2027-01-02T07:29:18.209Z",
+      "lastChanged": "2027-01-02T07:33:13.207Z",
       "error": null,
-      "digest": "サムザップ単体での新卒採用は行っておらず、サイバーエージェントグループの新卒採用で受け付けている。",
-      "openings": [],
+      "digest": "サムザップ単体の新卒採用は無く、サイバーエージェントグループの新卒採用で受け付けている。28卒向けにはサムザップの就業型インターン（エンジニア、企画・マーケ）を募集中。",
+      "openings": [
+        {
+          "title": "【CA Tech JOB】ゲーム開発エンジニア募集（バックエンド／クライアント）サムザップ",
+          "type": "internship",
+          "roles": [
+            "programmer"
+          ],
+          "graduationYears": [
+            2028
+          ],
+          "applyStart": "",
+          "deadline": "",
+          "period": "開催日は応相談。締切は定員に達し次第",
+          "format": "hybrid",
+          "location": "東京・渋谷（Abema Towers）",
+          "summary": "バックエンドまたはUnityクライアントの就業型インターン。開発基盤の改善や運用中タイトルの機能実装を担当。",
+          "sourceUrl": "https://www.cyberagent.co.jp/careers/students/event/detail/id=33176",
+          "flow": [
+            {
+              "kind": "entry",
+              "label": "エントリー（実践就業型インターンから）"
+            },
+            {
+              "kind": "es",
+              "label": "書類選考"
+            },
+            {
+              "kind": "interview",
+              "label": "1次面接（エンジニア）"
+            },
+            {
+              "kind": "interview",
+              "label": "2次面接（人事）"
+            },
+            {
+              "kind": "other",
+              "label": "配属部署のエンジニアと面談"
+            },
+            {
+              "kind": "other",
+              "label": "最終合否連絡"
+            }
+          ],
+          "flowSourceUrl": "https://www.cyberagent.co.jp/careers/students/event/detail/id=33176",
+          "id": "bbbb01850f5e",
+          "companyId": "sumzap",
+          "firstSeen": "2027-01-02"
+        },
+        {
+          "title": "【サムザップ】就業型インターン / グローバルカジュアルゲームの企画＆マーケティング",
+          "type": "internship",
+          "roles": [
+            "planner",
+            "other"
+          ],
+          "graduationYears": [
+            2028
+          ],
+          "applyStart": "",
+          "deadline": "",
+          "period": "就業期間は最低1ヶ月〜（中長期も応相談）",
+          "format": "onsite",
+          "location": "東京・渋谷（Abema Towers）",
+          "summary": "カジュアルゲームの企画、開発の進行管理、マーケティングを経験する就業型インターン。28卒以降が対象。",
+          "sourceUrl": "https://hrmos.co/pages/cyberagent-group/jobs/1936019283746394476583049",
+          "id": "87413652faa0",
+          "companyId": "sumzap",
+          "firstSeen": "2027-01-02"
+        }
+      ],
       "id": "sumzap",
       "name": "サムザップ",
       "tags": [
@@ -3075,8 +3144,9 @@
       "url": "https://sumzap.co.jp/recruit/",
       "enabled": true,
       "links": {
-        "newgrad": "https://sumzap.co.jp/recruit/",
-        "philosophy": "https://sumzap.co.jp/svs/#:~:text=Vision"
+        "newgrad": "https://www.cyberagent.co.jp/careers/students/event/detail/id=33176",
+        "philosophy": "https://sumzap.co.jp/svs/#:~:text=Vision",
+        "internship": "https://hrmos.co/pages/cyberagent-group/jobs/1936019283746394476583049"
       },
       "logo": "logos/sumzap.png",
       "locations": [
@@ -3084,8 +3154,8 @@
       ]
     },
     {
-      "lastChecked": "2027-01-02T05:33:56.133Z",
-      "lastChanged": "2027-01-02T05:48:42.616Z",
+      "lastChecked": "2027-01-02T07:29:18.210Z",
+      "lastChanged": "2027-01-02T07:33:13.207Z",
       "error": null,
       "digest": "",
       "openings": [],
@@ -3094,10 +3164,10 @@
       "tags": [
         "モバイル"
       ],
-      "url": "https://www.netmarble.co.jp/recruit/",
+      "url": "https://recruit.netmarble.co.jp/",
       "enabled": true,
       "links": {
-        "newgrad": "https://www.netmarble.co.jp/recruit/"
+        "newgrad": "https://recruit.netmarble.co.jp/entry/"
       },
       "logo": "logos/netmarble.ico",
       "locations": [
@@ -4193,8 +4263,8 @@
       "site": "https://www.upper-ground.jp/"
     },
     {
-      "lastChecked": "2027-01-02T05:34:23.341Z",
-      "lastChanged": "2026-12-19T12:57:39.486Z",
+      "lastChecked": "2027-01-02T07:29:18.211Z",
+      "lastChanged": "2027-01-02T07:33:13.207Z",
       "error": null,
       "digest": "新卒採用はサイバーエージェントグループの新卒採用ページで受付。取得したページに28卒向けの募集内容は無い。",
       "openings": [],
@@ -4206,7 +4276,7 @@
       "url": "https://www.applibot.co.jp/recruit/",
       "enabled": true,
       "links": {
-        "newgrad": "https://www.applibot.co.jp/recruit/",
+        "newgrad": "https://gameengineers.cyberagent.co.jp/",
         "philosophy": "https://www.applibot.co.jp/about/#:~:text=Vision"
       },
       "logo": "logos/applibot.png",
@@ -4430,10 +4500,10 @@
       "site": "https://eelgamestudio.com/"
     },
     {
-      "lastChecked": null,
-      "lastChanged": null,
+      "lastChecked": "2027-01-02T07:29:18.211Z",
+      "lastChanged": "2027-01-02T07:33:13.207Z",
       "error": null,
-      "digest": "",
+      "digest": "職種別の新卒募集要項（UI・プランナー・プログラマー・各種デザイナー）があるが、対象の卒業年と締切の記載は無い。",
       "openings": [],
       "id": "ilinx",
       "name": "イリンクス",
@@ -4441,14 +4511,20 @@
         "開発会社"
       ],
       "url": "https://www.ilinx.co.jp/recruit/",
-      "enabled": false,
-      "note": "新卒・インターンの募集が見当たらない（中途採用のみの可能性）",
-      "links": {},
+      "enabled": true,
+      "links": {
+        "newgrad": "https://www.ilinx.co.jp/recruit/requirements/",
+        "salary": "https://www.ilinx.co.jp/recruit/requirements/#:~:text=%E7%B5%A6%E4%B8%8E"
+      },
       "logo": "logos/ilinx.png",
       "locations": [
         "東京"
       ],
-      "site": "https://www.ilinx.co.jp/"
+      "site": "https://www.ilinx.co.jp/",
+      "conditions": {
+        "holidays": 120,
+        "sourceUrl": "https://www.ilinx.co.jp/recruit/requirements/"
+      }
     },
     {
       "lastChecked": "2027-01-02T05:34:32.181Z",
@@ -4640,10 +4716,10 @@
       "site": "https://www.intsys.co.jp/"
     },
     {
-      "lastChecked": null,
-      "lastChanged": null,
+      "lastChecked": "2027-01-02T07:29:22.706Z",
+      "lastChanged": "2027-01-02T07:33:13.207Z",
       "error": null,
-      "digest": "",
+      "digest": "採用ページはデザイナーとプログラマの応募を随時受付。対象の卒業年の記載は無い。",
       "openings": [],
       "id": "infight",
       "name": "インファイト",
@@ -4652,9 +4728,10 @@
         "札幌"
       ],
       "url": "https://www.infight.co.jp/recruit/",
-      "enabled": false,
-      "note": "新卒・インターンの募集が見当たらない（中途採用のみの可能性）",
-      "links": {},
+      "enabled": true,
+      "links": {
+        "newgrad": "https://www.infight.co.jp/recruit/"
+      },
       "locations": [
         "北海道"
       ],
@@ -5314,20 +5391,83 @@
       "site": "https://www.snk-corp.co.jp/"
     },
     {
-      "lastChecked": "2027-01-02T05:35:16.087Z",
-      "lastChanged": "2026-12-07T23:02:48.557Z",
+      "lastChecked": "2027-01-02T07:29:22.983Z",
+      "lastChanged": "2027-01-02T07:33:13.207Z",
       "error": null,
-      "digest": "",
-      "openings": [],
+      "digest": "28卒向け新卒採用を受付中。書類提出は1期2027年1月20日から3-2期3月31日まで。",
+      "openings": [
+        {
+          "title": "2028年度新卒採用",
+          "type": "newgrad",
+          "roles": [
+            "planner",
+            "artist",
+            "programmer"
+          ],
+          "graduationYears": [
+            2028
+          ],
+          "applyStart": "2026-12-23",
+          "deadline": "2027-01-20",
+          "rounds": [
+            {
+              "label": "1期",
+              "deadline": "2027-01-20"
+            },
+            {
+              "label": "2期",
+              "deadline": "2027-02-17"
+            },
+            {
+              "label": "3-1期",
+              "deadline": "2027-03-17"
+            },
+            {
+              "label": "3-2期",
+              "deadline": "2027-03-31"
+            }
+          ],
+          "period": "書類提出は各締切日23:59まで",
+          "format": "unknown",
+          "location": "",
+          "summary": "ゲームプランナー・グラフィックデザイナー・プログラマを募集。定員に達し次第終了の場合あり。",
+          "sourceUrl": "https://www.nhn-playart.com/news/detail/?id=2640-10876650",
+          "id": "aacbf423905d",
+          "companyId": "nhn-playart",
+          "firstSeen": "2027-01-02"
+        },
+        {
+          "title": "WEB会社説明会",
+          "type": "event",
+          "roles": [
+            "planner",
+            "artist",
+            "programmer"
+          ],
+          "graduationYears": [
+            2028
+          ],
+          "applyStart": "",
+          "deadline": "",
+          "period": "",
+          "format": "online",
+          "location": "",
+          "summary": "仕事内容や働く環境、選考を紹介するWEB説明会。予約はマイナビ2028で受け付け。",
+          "sourceUrl": "https://www.nhn-playart.com/news/detail/?id=2640-10876650",
+          "id": "93f6c7ea20ed",
+          "companyId": "nhn-playart",
+          "firstSeen": "2027-01-02"
+        }
+      ],
       "id": "nhn-playart",
       "name": "NHN PlayArt",
       "tags": [
         "開発会社"
       ],
-      "url": "https://recruit.nhn-japan.com/playart/fresh",
+      "url": "https://www.nhn-playart.com/news/detail/?id=2640-10876650",
       "enabled": true,
       "links": {
-        "newgrad": "https://recruit.nhn-japan.com/playart/fresh"
+        "newgrad": "https://www.nhn-playart.com/news/detail/?id=2640-10876650"
       },
       "logo": "logos/nhn-playart.png",
       "site": "https://www.nhn-playart.com/"
@@ -6396,11 +6536,32 @@
       "site": "http://qdsoft.co.jp/"
     },
     {
-      "lastChecked": "2027-01-02T05:35:48.177Z",
-      "lastChanged": "2026-12-26T01:04:26.594Z",
+      "lastChecked": "2027-01-02T07:29:25.484Z",
+      "lastChanged": "2027-01-02T07:33:13.207Z",
       "error": null,
-      "digest": "新卒採用は親会社サイバーエージェントで実施。自社ページの求人は中途のみで、28卒向けの募集は無い。",
-      "openings": [],
+      "digest": "新卒採用は親会社サイバーエージェントで実施。クライアントエンジニアとTAの学生インターンを募集中（締切の記載なし）。",
+      "openings": [
+        {
+          "title": "【学生インターンシップ】エンジニア（クライアントエンジニア・テクニカルアーティスト）",
+          "type": "internship",
+          "roles": [
+            "programmer"
+          ],
+          "graduationYears": [
+            2028
+          ],
+          "applyStart": "",
+          "deadline": "",
+          "period": "1か月は週5日、2か月は週2〜3日が目安。締切の記載なし",
+          "format": "hybrid",
+          "location": "東京都渋谷区（出社推奨・リモート可）",
+          "summary": "運用中・新規開発中のスマホゲーム開発に参加。Unity等の開発経験が必要。履歴書とESを提出。",
+          "sourceUrl": "https://hrmos.co/pages/cyberagent-group/jobs/1936019283746394476583316",
+          "id": "baa1a55d2df6",
+          "companyId": "qualiarts",
+          "firstSeen": "2027-01-02"
+        }
+      ],
       "id": "qualiarts",
       "name": "QualiArts",
       "tags": [
@@ -6410,7 +6571,8 @@
       "enabled": true,
       "links": {
         "newgrad": "https://qualiarts.jp/recruit",
-        "philosophy": "https://qualiarts.jp/company#:~:text=Philosophy%20(Mission)"
+        "philosophy": "https://qualiarts.jp/company#:~:text=Philosophy%20(Mission)",
+        "internship": "https://hrmos.co/pages/cyberagent-group/jobs/1936019283746394476583316"
       },
       "logo": "logos/qualiarts.png",
       "locations": [
@@ -7093,10 +7255,10 @@
       "site": "https://www.grezzo.co.jp/"
     },
     {
-      "lastChecked": "2027-01-02T05:36:27.237Z",
-      "lastChanged": "2026-12-26T01:04:26.594Z",
+      "lastChecked": "2027-01-02T07:29:25.520Z",
+      "lastChanged": "2027-01-02T07:33:13.207Z",
       "error": null,
-      "digest": "グレンジ単体での新卒採用は行っておらず、エンジニア新卒は親会社サイバーエージェントの採用ページで受け付けている。",
+      "digest": "グレンジ単体の新卒採用は無く、エンジニア新卒は親会社サイバーエージェントで実施。28卒向けと分かる募集は現在ページに無い。",
       "openings": [],
       "id": "grenge",
       "name": "グレンジ",
@@ -7106,7 +7268,7 @@
       "url": "https://www.grenge.co.jp/recruit/",
       "enabled": true,
       "links": {
-        "newgrad": "https://www.grenge.co.jp/recruit/"
+        "newgrad": "https://gameengineers.cyberagent.co.jp/"
       },
       "logo": "logos/grenge.ico",
       "locations": [
@@ -8199,26 +8361,219 @@
       "site": "https://g2-studios.net/"
     },
     {
-      "lastChecked": "2027-01-02T05:36:57.842Z",
-      "lastChanged": "2026-12-07T23:02:48.557Z",
+      "lastChecked": "2027-01-02T07:29:30.930Z",
+      "lastChanged": "2027-01-02T07:33:13.207Z",
       "error": null,
-      "digest": "27新卒採用の告知のみで、28卒向けの掲載なし。2026年3月にポリゴンマジックと合併。",
-      "openings": [],
+      "digest": "ジープラ事業本部の新卒はエンジニア・デザイナー・プランナーを募集。1月19日にオンライン説明会（1月7日の回は満席）。締切の記載なし。",
+      "openings": [
+        {
+          "title": "ゲームエンジニア（ジープラ事業本部）",
+          "type": "newgrad",
+          "roles": [
+            "programmer"
+          ],
+          "graduationYears": [
+            2028
+          ],
+          "applyStart": "",
+          "deadline": "",
+          "period": "募集要項に卒業年と締切の記載なし（27/28新卒向け説明会を開催中）",
+          "format": "unknown",
+          "location": "東京都港区（六本木）",
+          "summary": "F2Pゲームの開発・運用を担当。アプリとインフラの部門があり、適性次第でインフラ経験も積める。",
+          "sourceUrl": "https://polygon-saiyo.com/job-category/new-graduate/166/",
+          "flow": [
+            {
+              "kind": "entry",
+              "label": "エントリー"
+            },
+            {
+              "kind": "es",
+              "label": "書類選考"
+            },
+            {
+              "kind": "interview",
+              "label": "面接"
+            },
+            {
+              "kind": "final",
+              "label": "最終面接"
+            },
+            {
+              "kind": "offer",
+              "label": "内定"
+            }
+          ],
+          "flowSourceUrl": "https://polygon-saiyo.com/job-category/new-graduate/166/",
+          "flowNote": "募集要項に対象の卒業年の記載なし。適性検査・作品選考もあり",
+          "id": "60924e7245e8",
+          "companyId": "geeplus",
+          "firstSeen": "2027-01-02"
+        },
+        {
+          "title": "ゲームデザイナー（ジープラ事業本部）",
+          "type": "newgrad",
+          "roles": [
+            "artist"
+          ],
+          "designKinds": [
+            "2d",
+            "3d",
+            "character",
+            "ui",
+            "graphic"
+          ],
+          "graduationYears": [
+            2028
+          ],
+          "applyStart": "",
+          "deadline": "",
+          "period": "募集要項に卒業年と締切の記載なし（27/28新卒向け説明会を開催中）",
+          "format": "unknown",
+          "location": "東京都港区（六本木）",
+          "summary": "F2PゲームのUI・キャラクター・バナーなどのデザインと運用を担当。作品提出が必須。",
+          "sourceUrl": "https://polygon-saiyo.com/job-category/new-graduate/171/",
+          "flow": [
+            {
+              "kind": "entry",
+              "label": "エントリー"
+            },
+            {
+              "kind": "es",
+              "label": "書類選考"
+            },
+            {
+              "kind": "interview",
+              "label": "面接"
+            },
+            {
+              "kind": "final",
+              "label": "最終面接"
+            },
+            {
+              "kind": "offer",
+              "label": "内定"
+            }
+          ],
+          "flowSourceUrl": "https://polygon-saiyo.com/job-category/new-graduate/171/",
+          "flowNote": "募集要項に対象の卒業年の記載なし。適性検査・作品選考もあり",
+          "id": "d6cef18ff9aa",
+          "companyId": "geeplus",
+          "firstSeen": "2027-01-02"
+        },
+        {
+          "title": "ゲームプランナー（ジープラ事業本部）",
+          "type": "newgrad",
+          "roles": [
+            "planner"
+          ],
+          "graduationYears": [
+            2028
+          ],
+          "applyStart": "",
+          "deadline": "",
+          "period": "募集要項に卒業年と締切の記載なし（27/28新卒向け説明会を開催中）",
+          "format": "unknown",
+          "location": "東京都港区（六本木）",
+          "summary": "F2Pゲームの企画・仕様・シナリオ・パラメータ作成と、リリース後の運用を担当。",
+          "sourceUrl": "https://polygon-saiyo.com/job-category/new-graduate/172/",
+          "flow": [
+            {
+              "kind": "entry",
+              "label": "エントリー"
+            },
+            {
+              "kind": "es",
+              "label": "書類選考"
+            },
+            {
+              "kind": "interview",
+              "label": "面接"
+            },
+            {
+              "kind": "final",
+              "label": "最終面接"
+            },
+            {
+              "kind": "offer",
+              "label": "内定"
+            }
+          ],
+          "flowSourceUrl": "https://polygon-saiyo.com/job-category/new-graduate/172/",
+          "flowNote": "募集要項に対象の卒業年の記載なし。適性検査・作品選考もあり",
+          "id": "3513274f0d2d",
+          "companyId": "geeplus",
+          "firstSeen": "2027-01-02"
+        },
+        {
+          "title": "2027年1月7日（木）27/28新卒向けセミナー",
+          "type": "event",
+          "roles": [
+            "programmer",
+            "planner",
+            "artist",
+            "other"
+          ],
+          "graduationYears": [
+            2027,
+            2028
+          ],
+          "applyStart": "",
+          "deadline": "",
+          "period": "2027年1月7日（木）15:00〜17:30（満席・受付終了）",
+          "format": "online",
+          "location": "",
+          "summary": "会社説明とプランナーの仕事の講義。定員50名で、満席のため受付終了。",
+          "sourceUrl": "https://polygon-saiyo.com/briefing/",
+          "id": "efd495eebc8c",
+          "companyId": "geeplus",
+          "firstSeen": "2027-01-02"
+        },
+        {
+          "title": "2027年1月19日（火）新卒向け会社説明会",
+          "type": "event",
+          "roles": [
+            "programmer",
+            "planner",
+            "artist",
+            "other"
+          ],
+          "graduationYears": [
+            2028
+          ],
+          "applyStart": "",
+          "deadline": "",
+          "period": "2027年1月19日（火）15:00〜17:30",
+          "format": "online",
+          "location": "",
+          "summary": "ポリゴンマジックグループの新卒向けオンライン会社説明会。",
+          "sourceUrl": "https://polygon-saiyo.com/briefing/",
+          "id": "19785e15720f",
+          "companyId": "geeplus",
+          "firstSeen": "2027-01-02"
+        }
+      ],
       "id": "geeplus",
       "name": "ジープラ",
       "tags": [
         "開発会社"
       ],
-      "url": "https://www.geeplus.jp/archives/6293/",
+      "url": "https://polygon-saiyo.com/geeplus/",
       "enabled": true,
       "links": {
-        "newgrad": "https://www.geeplus.jp/archives/6293/"
+        "newgrad": "https://polygon-saiyo.com/job-category/new-graduate/"
       },
       "logo": "logos/geeplus.png",
       "locations": [
         "東京"
       ],
-      "site": "https://www.geeplus.jp/"
+      "site": "https://www.geeplus.jp/",
+      "conditions": {
+        "salary": 280000,
+        "salaryLabel": "280,000円（卒業年次・入社時の実力・年齢による）",
+        "holidays": 120,
+        "sourceUrl": "https://polygon-saiyo.com/job-category/new-graduate/166/"
+      }
     },
     {
       "lastChecked": null,
@@ -9473,10 +9828,10 @@
       "site": "https://tendagames.co.jp/"
     },
     {
-      "lastChecked": "2027-01-02T05:37:54.227Z",
-      "lastChanged": "2027-01-02T05:48:42.616Z",
+      "lastChecked": "2027-01-02T07:30:05.082Z",
+      "lastChanged": "2027-01-02T07:33:13.207Z",
       "error": null,
-      "digest": "",
+      "digest": "インターン紹介ページはあるが募集時期の記載が無い。新卒募集要項は2023年卒向けのままで、28卒向けの募集は確認できない。",
       "openings": [],
       "id": "toydea",
       "name": "トイディア",
@@ -9521,8 +9876,8 @@
       "site": "https://www.toylogic.co.jp/"
     },
     {
-      "lastChecked": "2027-01-02T05:38:04.787Z",
-      "lastChanged": "2026-12-26T01:04:26.594Z",
+      "lastChecked": "2027-01-02T07:30:06.265Z",
+      "lastChanged": "2027-01-02T07:33:13.207Z",
       "error": null,
       "digest": "28卒向けの新卒採用を職種別にプレエントリー受付中。サウンド以外の応募書類の提出期間は1月8日〜21日（ページの年は「2026年」表記のため要確認）、サウンドは4月受付開始予定。会社説明会も申込受付中。",
       "openings": [
@@ -16509,22 +16864,126 @@
       "site": "https://alliance-arts.co.jp/"
     },
     {
-      "lastChecked": null,
-      "lastChanged": null,
+      "lastChecked": "2027-01-02T07:30:06.480Z",
+      "lastChanged": "2027-01-02T07:33:13.207Z",
       "error": null,
-      "digest": "",
-      "openings": [],
+      "digest": "28卒向けにゲームクリエイターとITエンジニアの新卒採用を募集中で、締切の記載は無い。掲載中の説明会は27卒向けのみ。",
+      "openings": [
+        {
+          "title": "新卒採用 ゲームクリエイター",
+          "type": "newgrad",
+          "roles": [
+            "programmer",
+            "planner",
+            "artist"
+          ],
+          "designKinds": [
+            "3d",
+            "character",
+            "background",
+            "motion"
+          ],
+          "graduationYears": [
+            2028
+          ],
+          "applyStart": "",
+          "deadline": "",
+          "period": "",
+          "format": "unknown",
+          "location": "",
+          "summary": "ゲームプログラマー、プランナー、3DCGデザイナーを募集。作品の提出が必要。面接は原則オンライン。",
+          "sourceUrl": "https://www.esmile-soltribe.com/works-game-information/?entry=graduate",
+          "flow": [
+            {
+              "kind": "es",
+              "label": "応募書類提出"
+            },
+            {
+              "kind": "portfolio",
+              "label": "作品選考"
+            },
+            {
+              "kind": "interview",
+              "label": "一次面接"
+            },
+            {
+              "kind": "interview",
+              "label": "二次面接"
+            },
+            {
+              "kind": "final",
+              "label": "最終面接"
+            },
+            {
+              "kind": "offer",
+              "label": "内定"
+            }
+          ],
+          "flowSourceUrl": "https://www.esmile-soltribe.com/works-game-information/?entry=graduate",
+          "id": "bd2d1bc80a9c",
+          "companyId": "esmile-soltribe",
+          "firstSeen": "2027-01-02"
+        },
+        {
+          "title": "新卒採用 ITエンジニア",
+          "type": "newgrad",
+          "roles": [
+            "programmer"
+          ],
+          "graduationYears": [
+            2028
+          ],
+          "applyStart": "",
+          "deadline": "",
+          "period": "",
+          "format": "unknown",
+          "location": "",
+          "summary": "サーバーエンジニアとWebプログラマーを募集。作品の提出は任意で、面接は原則オンライン。",
+          "sourceUrl": "https://www.esmile-soltribe.com/works-system-information/?entry=graduate",
+          "flow": [
+            {
+              "kind": "es",
+              "label": "応募書類提出"
+            },
+            {
+              "kind": "interview",
+              "label": "一次面接"
+            },
+            {
+              "kind": "interview",
+              "label": "二次面接"
+            },
+            {
+              "kind": "final",
+              "label": "最終面接"
+            },
+            {
+              "kind": "offer",
+              "label": "内定"
+            }
+          ],
+          "flowSourceUrl": "https://www.esmile-soltribe.com/works-system-information/?entry=graduate",
+          "id": "eda22b1e510e",
+          "companyId": "esmile-soltribe",
+          "firstSeen": "2027-01-02"
+        }
+      ],
       "id": "esmile-soltribe",
       "name": "イースマイル・ソルトライブ",
       "tags": [],
-      "url": "https://www.esmile-soltribe.com/recruit/",
-      "enabled": false,
-      "note": "新卒・インターンの募集が見当たらない（中途採用のみの可能性）",
+      "url": "https://www.esmile-soltribe.com/recruit/?entry=graduate",
+      "enabled": true,
       "links": {
-        "philosophy": "https://www.esmile-soltribe.com/company-policy/#:~:text=%E4%BC%81%E6%A5%AD%E7%90%86%E5%BF%B5"
+        "philosophy": "https://www.esmile-soltribe.com/company-policy/#:~:text=%E4%BC%81%E6%A5%AD%E7%90%86%E5%BF%B5",
+        "newgrad": "https://www.esmile-soltribe.com/works-game-information/?entry=graduate"
       },
       "logo": "logos/esmile-soltribe.png",
-      "site": "https://www.esmile-soltribe.com/"
+      "site": "https://www.esmile-soltribe.com/",
+      "conditions": {
+        "salary": 236800,
+        "salaryLabel": "試用期間中 月給236,800円（みなし残業20h込）、後268,800円以上（40h込）",
+        "sourceUrl": "https://www.esmile-soltribe.com/works-game-information/?entry=graduate"
+      }
     },
     {
       "lastChecked": null,
@@ -19157,18 +19616,226 @@
       "site": "https://corporate.pokemon.co.jp/"
     },
     {
-      "lastChecked": "2027-01-02T05:41:52.927Z",
-      "lastChanged": "2026-12-07T23:02:48.557Z",
+      "lastChecked": "2027-01-02T07:30:09.682Z",
+      "lastChanged": "2027-01-02T07:33:13.207Z",
       "error": null,
-      "digest": "27卒の新卒採用は2025年10月に開始済み。28卒向けの募集はページに出ていない。",
-      "openings": [],
+      "digest": "映像制作の新卒はエンジニア・デザイナー・プランナー・管理部門を募集。1月19日にオンライン説明会（1月7日の回は満席）。締切の記載なし。",
+      "openings": [
+        {
+          "title": "映像制作エンジニア",
+          "type": "newgrad",
+          "roles": [
+            "programmer"
+          ],
+          "graduationYears": [
+            2028
+          ],
+          "applyStart": "",
+          "deadline": "",
+          "period": "募集要項に卒業年と締切の記載なし（27/28新卒向け説明会を開催中）",
+          "format": "unknown",
+          "location": "東京都港区（六本木）",
+          "summary": "遊技機の液晶映像・ゲーム・VRなどのプログラミングと、データ組み込み環境の構築を担当。",
+          "sourceUrl": "https://polygon-saiyo.com/job-category/new-graduate/167/",
+          "flow": [
+            {
+              "kind": "entry",
+              "label": "エントリー"
+            },
+            {
+              "kind": "es",
+              "label": "書類選考"
+            },
+            {
+              "kind": "interview",
+              "label": "面接"
+            },
+            {
+              "kind": "final",
+              "label": "最終面接"
+            },
+            {
+              "kind": "offer",
+              "label": "内定"
+            }
+          ],
+          "flowSourceUrl": "https://polygon-saiyo.com/job-category/new-graduate/167/",
+          "flowNote": "募集要項に対象の卒業年の記載なし。適性検査・作品選考もあり",
+          "id": "9d1168087083",
+          "companyId": "polygonmagic",
+          "firstSeen": "2027-01-02"
+        },
+        {
+          "title": "映像制作デザイナー",
+          "type": "newgrad",
+          "roles": [
+            "artist"
+          ],
+          "designKinds": [
+            "3d",
+            "character",
+            "ui",
+            "motion",
+            "concept",
+            "movie"
+          ],
+          "graduationYears": [
+            2028
+          ],
+          "applyStart": "",
+          "deadline": "",
+          "period": "募集要項に卒業年と締切の記載なし（27/28新卒向け説明会を開催中）",
+          "format": "unknown",
+          "location": "東京都港区（六本木）",
+          "summary": "キャラクターや美術設定、絵コンテ、UI、3D、モーション、コンポジットなどを担当。作品提出が必須。",
+          "sourceUrl": "https://polygon-saiyo.com/job-category/new-graduate/169/",
+          "flow": [
+            {
+              "kind": "entry",
+              "label": "エントリー"
+            },
+            {
+              "kind": "es",
+              "label": "書類選考"
+            },
+            {
+              "kind": "interview",
+              "label": "面接"
+            },
+            {
+              "kind": "final",
+              "label": "最終面接"
+            },
+            {
+              "kind": "offer",
+              "label": "内定"
+            }
+          ],
+          "flowSourceUrl": "https://polygon-saiyo.com/job-category/new-graduate/169/",
+          "flowNote": "募集要項に対象の卒業年の記載なし。適性検査・作品選考もあり",
+          "id": "54a8a6155126",
+          "companyId": "polygonmagic",
+          "firstSeen": "2027-01-02"
+        },
+        {
+          "title": "映像制作プランナー",
+          "type": "newgrad",
+          "roles": [
+            "planner"
+          ],
+          "graduationYears": [
+            2028
+          ],
+          "applyStart": "",
+          "deadline": "",
+          "period": "募集要項に卒業年と締切の記載なし（27/28新卒向け説明会を開催中）",
+          "format": "unknown",
+          "location": "東京都港区（六本木）／京都市中京区",
+          "summary": "遊技機映像・ゲーム・VRの企画考案と設計書作成を担当。勤務地は六本木か京都を選ぶ。",
+          "sourceUrl": "https://polygon-saiyo.com/job-category/new-graduate/170/",
+          "flow": [
+            {
+              "kind": "entry",
+              "label": "エントリー"
+            },
+            {
+              "kind": "es",
+              "label": "書類選考"
+            },
+            {
+              "kind": "interview",
+              "label": "面接"
+            },
+            {
+              "kind": "final",
+              "label": "最終面接"
+            },
+            {
+              "kind": "offer",
+              "label": "内定"
+            }
+          ],
+          "flowSourceUrl": "https://polygon-saiyo.com/job-category/new-graduate/170/",
+          "flowNote": "募集要項に対象の卒業年の記載なし。適性検査・作品選考もあり",
+          "id": "04166bbd14a4",
+          "companyId": "polygonmagic",
+          "firstSeen": "2027-01-02"
+        },
+        {
+          "title": "バックオフィス（管理部門）",
+          "type": "newgrad",
+          "roles": [
+            "other"
+          ],
+          "graduationYears": [
+            2028
+          ],
+          "applyStart": "",
+          "deadline": "",
+          "period": "締切の記載なし",
+          "format": "unknown",
+          "location": "",
+          "summary": "新卒募集要項に管理部門の区分あり。詳しい条件のページは掲載されていない。",
+          "sourceUrl": "https://polygon-saiyo.com/job-category/new-graduate/",
+          "id": "18c9a1169c4d",
+          "companyId": "polygonmagic",
+          "firstSeen": "2027-01-02"
+        },
+        {
+          "title": "2027年1月7日（木）27/28新卒向けセミナー",
+          "type": "event",
+          "roles": [
+            "programmer",
+            "planner",
+            "artist",
+            "other"
+          ],
+          "graduationYears": [
+            2027,
+            2028
+          ],
+          "applyStart": "",
+          "deadline": "",
+          "period": "2027年1月7日（木）15:00〜17:30（満席・受付終了）",
+          "format": "online",
+          "location": "",
+          "summary": "会社説明とプランナーの仕事の講義。定員50名で、満席のため受付終了。",
+          "sourceUrl": "https://polygon-saiyo.com/briefing/15964/",
+          "id": "4587fe8ec010",
+          "companyId": "polygonmagic",
+          "firstSeen": "2027-01-02"
+        },
+        {
+          "title": "2027年1月19日（火）新卒向け会社説明会",
+          "type": "event",
+          "roles": [
+            "programmer",
+            "planner",
+            "artist",
+            "other"
+          ],
+          "graduationYears": [
+            2028
+          ],
+          "applyStart": "",
+          "deadline": "",
+          "period": "2027年1月19日（火）15:00〜17:30",
+          "format": "online",
+          "location": "",
+          "summary": "ポリゴンマジックグループの新卒向けオンライン会社説明会。",
+          "sourceUrl": "https://polygon-saiyo.com/briefing/",
+          "id": "185c0c81a612",
+          "companyId": "polygonmagic",
+          "firstSeen": "2027-01-02"
+        }
+      ],
       "id": "polygonmagic",
       "name": "ポリゴンマジック",
       "tags": [],
-      "url": "https://www.polygonmagic.com/archives/11117/",
+      "url": "https://polygon-saiyo.com/",
       "enabled": true,
       "links": {
-        "newgrad": "https://www.polygonmagic.com/archives/11117/",
+        "newgrad": "https://polygon-saiyo.com/job-category/new-graduate/",
         "philosophy": "https://www.polygonmagic.com/corporate/mission/#:~:text=MISSION"
       },
       "logo": "logos/polygonmagic.ico",
@@ -19176,9 +19843,11 @@
         "東京"
       ],
       "site": "https://www.polygonmagic.com/",
-      "previous": {
-        "text": "27卒の新卒採用は2025年10月7日にオープン",
-        "sourceUrl": "https://www.polygonmagic.com/archives/11117/"
+      "conditions": {
+        "salary": 280000,
+        "salaryLabel": "280,000円（卒業年次・入社時の実力・年齢による）",
+        "holidays": 120,
+        "sourceUrl": "https://polygon-saiyo.com/job-category/new-graduate/167/"
       }
     },
     {
@@ -19564,11 +20233,398 @@
       "site": "https://gnmd.com/"
     },
     {
-      "lastChecked": "2027-01-02T05:42:08.187Z",
-      "lastChanged": "2026-12-11T14:58:53.980Z",
+      "lastChecked": "2027-01-02T07:30:12.925Z",
+      "lastChanged": "2027-01-02T07:33:13.207Z",
       "error": null,
-      "digest": "",
-      "openings": [],
+      "digest": "28卒向けにエンジニア職の就業型インターンと、28〜30卒向けビジネス職の長期インターンを通年で募集中。締切の記載は無い。",
+      "openings": [
+        {
+          "title": "【28卒 / 就業型インターン】ソフトウェアエンジニア（バックエンド / Go）",
+          "type": "internship",
+          "roles": [
+            "programmer"
+          ],
+          "graduationYears": [
+            2028
+          ],
+          "applyStart": "",
+          "deadline": "",
+          "period": "通年。1ヶ月（延長の可能性あり）",
+          "format": "hybrid",
+          "location": "東京（目黒）",
+          "summary": "Mirrativの開発チームでバックエンドを担当する就業型インターン。1ヶ月・週15時間以上、時給2,000円〜。",
+          "sourceUrl": "https://hrmos.co/pages/mirrativ/jobs/2227",
+          "flow": [
+            {
+              "kind": "es",
+              "label": "応募／書類提出"
+            },
+            {
+              "kind": "interview",
+              "label": "面接1回（オンライン）"
+            },
+            {
+              "kind": "offer",
+              "label": "インターン内定・参加"
+            }
+          ],
+          "flowSourceUrl": "https://hrmos.co/pages/mirrativ/jobs/2227",
+          "id": "de0fc1c24a39",
+          "companyId": "mirrativ",
+          "firstSeen": "2027-01-02"
+        },
+        {
+          "title": "【28卒 / 就業型インターン】ソフトウェアエンジニア（Android / Kotlin）",
+          "type": "internship",
+          "roles": [
+            "programmer"
+          ],
+          "graduationYears": [
+            2028
+          ],
+          "applyStart": "",
+          "deadline": "",
+          "period": "通年。1ヶ月（延長の可能性あり）",
+          "format": "hybrid",
+          "location": "東京（目黒）",
+          "summary": "ゲーム配信アプリMirrativのAndroid開発を担う就業型インターン。週15時間以上、時給2,000円〜。",
+          "sourceUrl": "https://hrmos.co/pages/mirrativ/jobs/2228",
+          "flow": [
+            {
+              "kind": "es",
+              "label": "応募／書類提出"
+            },
+            {
+              "kind": "interview",
+              "label": "面接1回（オンライン）"
+            },
+            {
+              "kind": "offer",
+              "label": "インターン内定・参加"
+            }
+          ],
+          "flowSourceUrl": "https://hrmos.co/pages/mirrativ/jobs/2228",
+          "id": "b5f763c06b5d",
+          "companyId": "mirrativ",
+          "firstSeen": "2027-01-02"
+        },
+        {
+          "title": "【28卒 / 就業型インターン】インフラエンジニア",
+          "type": "internship",
+          "roles": [
+            "programmer"
+          ],
+          "graduationYears": [
+            2028
+          ],
+          "applyStart": "",
+          "deadline": "",
+          "period": "通年。1ヶ月（延長の可能性あり）",
+          "format": "hybrid",
+          "location": "東京（目黒）",
+          "summary": "大規模サービスのインフラチームで働く就業型インターン。1ヶ月・週15時間以上、時給2,000円〜。",
+          "sourceUrl": "https://hrmos.co/pages/mirrativ/jobs/2229",
+          "flow": [
+            {
+              "kind": "es",
+              "label": "応募／書類提出"
+            },
+            {
+              "kind": "interview",
+              "label": "面接1回（オンライン）"
+            },
+            {
+              "kind": "offer",
+              "label": "インターン内定・参加"
+            }
+          ],
+          "flowSourceUrl": "https://hrmos.co/pages/mirrativ/jobs/2229",
+          "id": "1e73b4484097",
+          "companyId": "mirrativ",
+          "firstSeen": "2027-01-02"
+        },
+        {
+          "title": "【28卒 / 就業型インターン】ソフトウェアエンジニア（Unity）",
+          "type": "internship",
+          "roles": [
+            "programmer"
+          ],
+          "graduationYears": [
+            2028
+          ],
+          "applyStart": "",
+          "deadline": "",
+          "period": "通年。1ヶ月（延長の可能性あり）",
+          "format": "hybrid",
+          "location": "東京（目黒）",
+          "summary": "MirrativのUnity開発に携わる就業型インターン。1ヶ月・週15時間以上、時給2,000円〜。",
+          "sourceUrl": "https://hrmos.co/pages/mirrativ/jobs/2230",
+          "flow": [
+            {
+              "kind": "es",
+              "label": "応募／書類提出"
+            },
+            {
+              "kind": "interview",
+              "label": "面接1回（オンライン）"
+            },
+            {
+              "kind": "offer",
+              "label": "インターン内定・参加"
+            }
+          ],
+          "flowSourceUrl": "https://hrmos.co/pages/mirrativ/jobs/2230",
+          "id": "b40fb941c069",
+          "companyId": "mirrativ",
+          "firstSeen": "2027-01-02"
+        },
+        {
+          "title": "【28卒・29卒・30卒 / 長期インターン】プロダクトマネージャー",
+          "type": "internship",
+          "roles": [
+            "planner"
+          ],
+          "graduationYears": [
+            2028,
+            2029,
+            2030
+          ],
+          "applyStart": "",
+          "deadline": "",
+          "period": "通年（枠が埋まり次第終了）。週3日以上・3ヶ月以上",
+          "format": "onsite",
+          "location": "東京（目黒）",
+          "summary": "配信アプリMirrativの機能開発やイベント企画を担う長期インターン。週3日以上・3ヶ月以上。",
+          "sourceUrl": "https://hrmos.co/pages/mirrativ/jobs/4207",
+          "flow": [
+            {
+              "kind": "es",
+              "label": "応募／書類選考"
+            },
+            {
+              "kind": "interview",
+              "label": "1次面接（オンライン）"
+            },
+            {
+              "kind": "interview",
+              "label": "2次面接（オンライン）"
+            },
+            {
+              "kind": "offer",
+              "label": "内定／インターン参加"
+            }
+          ],
+          "flowSourceUrl": "https://hrmos.co/pages/mirrativ/jobs/4207",
+          "id": "a9aadcab56d0",
+          "companyId": "mirrativ",
+          "firstSeen": "2027-01-02"
+        },
+        {
+          "title": "【28卒・29卒・30卒 / 長期インターン】マーケティング",
+          "type": "internship",
+          "roles": [
+            "other"
+          ],
+          "graduationYears": [
+            2028,
+            2029,
+            2030
+          ],
+          "applyStart": "",
+          "deadline": "",
+          "period": "通年（枠が埋まり次第終了）。週3日以上・3ヶ月以上",
+          "format": "hybrid",
+          "location": "東京（目黒）",
+          "summary": "Mirrativのマーケ戦略立案や調査、広告制作ディレクションを担う。週3日以上・3ヶ月以上。",
+          "sourceUrl": "https://hrmos.co/pages/mirrativ/jobs/4208",
+          "flow": [
+            {
+              "kind": "es",
+              "label": "応募／書類選考"
+            },
+            {
+              "kind": "interview",
+              "label": "1次面接（オンライン）"
+            },
+            {
+              "kind": "interview",
+              "label": "2次面接（オンライン）"
+            },
+            {
+              "kind": "offer",
+              "label": "内定／インターン参加"
+            }
+          ],
+          "flowSourceUrl": "https://hrmos.co/pages/mirrativ/jobs/4208",
+          "id": "1a254a0c4adc",
+          "companyId": "mirrativ",
+          "firstSeen": "2027-01-02"
+        },
+        {
+          "title": "【28卒・29卒・30卒 / 長期インターン】データアナリスト",
+          "type": "internship",
+          "roles": [
+            "other"
+          ],
+          "graduationYears": [
+            2028,
+            2029,
+            2030
+          ],
+          "applyStart": "",
+          "deadline": "",
+          "period": "通年（枠が埋まり次第終了）。週3日以上・3ヶ月以上",
+          "format": "hybrid",
+          "location": "東京（目黒）",
+          "summary": "大量のデータでKPI設計や改善企画を担う長期インターン。週3日以上・3ヶ月以上。",
+          "sourceUrl": "https://hrmos.co/pages/mirrativ/jobs/4209",
+          "flow": [
+            {
+              "kind": "es",
+              "label": "応募／書類選考"
+            },
+            {
+              "kind": "interview",
+              "label": "1次面接（オンライン）"
+            },
+            {
+              "kind": "interview",
+              "label": "2次面接（オンライン）"
+            },
+            {
+              "kind": "offer",
+              "label": "内定／インターン参加"
+            }
+          ],
+          "flowSourceUrl": "https://hrmos.co/pages/mirrativ/jobs/4209",
+          "id": "dd30d395c199",
+          "companyId": "mirrativ",
+          "firstSeen": "2027-01-02"
+        },
+        {
+          "title": "【28卒・29卒・30卒 / 長期インターン】ライブゲームディレクター",
+          "type": "internship",
+          "roles": [
+            "planner"
+          ],
+          "graduationYears": [
+            2028,
+            2029,
+            2030
+          ],
+          "applyStart": "",
+          "deadline": "",
+          "period": "通年（枠が埋まり次第終了）。週4日以上・3ヶ月以上",
+          "format": "hybrid",
+          "location": "東京（目黒）",
+          "summary": "ライブゲームの企画・制作・運用改善を担う長期インターン。週4日以上・3ヶ月以上。",
+          "sourceUrl": "https://hrmos.co/pages/mirrativ/jobs/4210",
+          "flow": [
+            {
+              "kind": "es",
+              "label": "応募／書類選考"
+            },
+            {
+              "kind": "interview",
+              "label": "1次面接（オンライン）"
+            },
+            {
+              "kind": "interview",
+              "label": "2次面接（オンライン）"
+            },
+            {
+              "kind": "offer",
+              "label": "内定／インターン参加"
+            }
+          ],
+          "flowSourceUrl": "https://hrmos.co/pages/mirrativ/jobs/4210",
+          "id": "b80c66d8dc13",
+          "companyId": "mirrativ",
+          "firstSeen": "2027-01-02"
+        },
+        {
+          "title": "【28卒・29卒・30卒 / 長期インターン】ビジネス職（オープンポジション）",
+          "type": "internship",
+          "roles": [
+            "planner",
+            "other"
+          ],
+          "graduationYears": [
+            2028,
+            2029,
+            2030
+          ],
+          "applyStart": "",
+          "deadline": "",
+          "period": "通年（枠が埋まり次第終了）。週3日以上・3ヶ月以上",
+          "format": "hybrid",
+          "location": "東京（目黒）",
+          "summary": "PdM・マーケ・分析・ディレクターなどのいずれかに配属される長期インターン。週3日以上。",
+          "sourceUrl": "https://hrmos.co/pages/mirrativ/jobs/4212",
+          "flow": [
+            {
+              "kind": "es",
+              "label": "応募／書類選考"
+            },
+            {
+              "kind": "interview",
+              "label": "1次面接（オンライン）"
+            },
+            {
+              "kind": "interview",
+              "label": "2次面接（オンライン）"
+            },
+            {
+              "kind": "offer",
+              "label": "内定／インターン参加"
+            }
+          ],
+          "flowSourceUrl": "https://hrmos.co/pages/mirrativ/jobs/4212",
+          "id": "73f21965dc83",
+          "companyId": "mirrativ",
+          "firstSeen": "2027-01-02"
+        },
+        {
+          "title": "【長期インターン】縦型ショート動画クリエイター",
+          "type": "internship",
+          "roles": [
+            "planner",
+            "other"
+          ],
+          "graduationYears": [
+            2028
+          ],
+          "applyStart": "",
+          "deadline": "",
+          "period": "通年（枠が埋まり次第終了）。3ヶ月以上",
+          "format": "hybrid",
+          "location": "東京（目黒）",
+          "summary": "ゲーム実況などのショート動画を企画・制作・運用する学生インターン。週20時間以上、時給1,500円。",
+          "sourceUrl": "https://hrmos.co/pages/mirrativ/jobs/4217",
+          "flow": [
+            {
+              "kind": "es",
+              "label": "応募／書類選考"
+            },
+            {
+              "kind": "assignment",
+              "label": "課題選考（ショート動画制作）"
+            },
+            {
+              "kind": "final",
+              "label": "最終面接（オンライン）"
+            },
+            {
+              "kind": "offer",
+              "label": "内定／インターン参加"
+            }
+          ],
+          "flowSourceUrl": "https://hrmos.co/pages/mirrativ/jobs/4217",
+          "id": "bd6407dd6784",
+          "companyId": "mirrativ",
+          "firstSeen": "2027-01-02"
+        }
+      ],
       "id": "mirrativ",
       "name": "ミラティブ",
       "tags": [],
@@ -19576,7 +20632,8 @@
       "enabled": true,
       "links": {
         "newgrad": "https://www.mirrativ.co.jp/recruit/",
-        "philosophy": "https://www.mirrativ.co.jp/#:~:text=Mission"
+        "philosophy": "https://www.mirrativ.co.jp/#:~:text=Mission",
+        "internship": "https://hrmos.co/pages/mirrativ/jobs?jobType=INTN"
       },
       "logo": "logos/mirrativ.png",
       "locations": [
@@ -22635,18 +23692,71 @@
       "site": "https://favary.co.jp/"
     },
     {
-      "lastChecked": "2027-01-02T05:42:44.209Z",
-      "lastChanged": "2026-12-07T23:02:48.557Z",
+      "lastChecked": "2027-01-02T07:30:14.843Z",
+      "lastChanged": "2027-01-02T07:33:13.207Z",
       "error": null,
-      "digest": "",
-      "openings": [],
+      "digest": "28卒向けにITエンジニア・ゲームクリエイター職の早期選考を実施中。締切の記載は無い。",
+      "openings": [
+        {
+          "title": "ITエンジニア・ゲームクリエイター職 早期選考",
+          "type": "newgrad",
+          "roles": [
+            "programmer",
+            "planner",
+            "artist"
+          ],
+          "designKinds": [
+            "2d",
+            "3d"
+          ],
+          "graduationYears": [
+            2028
+          ],
+          "applyStart": "",
+          "deadline": "",
+          "period": "",
+          "format": "unknown",
+          "location": "",
+          "summary": "28卒向けの早期選考。ITエンジニアとゲームプログラマー・プランナー・2D/3Dアーティストを募集。",
+          "sourceUrl": "https://freestyles.jp/%e3%80%9028%e5%8d%92%e5%af%be%e8%b1%a1%e3%80%91it%e3%82%a8%e3%83%b3%e3%82%b8%e3%83%8b%e3%82%a2%e3%83%bb%e3%82%b2%e3%83%bc%e3%83%a0%e3%82%af%e3%83%aa%e3%82%a8%e3%82%a4%e3%82%bf%e3%83%bc%e3%81%ae/",
+          "id": "7b5ed10d73b9",
+          "companyId": "freestyles",
+          "firstSeen": "2027-01-02"
+        },
+        {
+          "title": "オンライン会社説明会・オープンカンパニー",
+          "type": "event",
+          "roles": [
+            "programmer",
+            "planner",
+            "artist"
+          ],
+          "designKinds": [
+            "2d",
+            "3d"
+          ],
+          "graduationYears": [
+            2028
+          ],
+          "applyStart": "",
+          "deadline": "",
+          "period": "",
+          "format": "online",
+          "location": "",
+          "summary": "仕事内容や教育制度、社風を紹介するオンライン開催の会。予約はマイナビ2028から。",
+          "sourceUrl": "https://freestyles.jp/%e3%80%9028%e5%8d%92%e5%af%be%e8%b1%a1%e3%80%91it%e3%82%a8%e3%83%b3%e3%82%b8%e3%83%8b%e3%82%a2%e3%83%bb%e3%82%b2%e3%83%bc%e3%83%a0%e3%82%af%e3%83%aa%e3%82%a8%e3%82%a4%e3%82%bf%e3%83%bc%e3%81%ae/",
+          "id": "9340cd80e317",
+          "companyId": "freestyles",
+          "firstSeen": "2027-01-02"
+        }
+      ],
       "id": "freestyles",
       "name": "フリースタイル",
       "tags": [],
       "url": "https://freestyles.jp/recruit/",
       "enabled": true,
       "links": {
-        "newgrad": "https://freestyles.jp/recruit/",
+        "newgrad": "https://freestyles.jp/%e3%80%9028%e5%8d%92%e5%af%be%e8%b1%a1%e3%80%91it%e3%82%a8%e3%83%b3%e3%82%b8%e3%83%8b%e3%82%a2%e3%83%bb%e3%82%b2%e3%83%bc%e3%83%a0%e3%82%af%e3%83%aa%e3%82%a8%e3%82%a4%e3%82%bf%e3%83%bc%e3%81%ae/",
         "philosophy": "https://freestyles.jp/about/#:~:text=VISION"
       },
       "logo": "logos/freestyles.png",
@@ -23799,43 +24909,45 @@
       "site": "https://www.nintendo-sales.co.jp/"
     },
     {
-      "lastChecked": "2027-01-02T05:43:09.624Z",
-      "lastChanged": "2027-01-02T05:48:42.616Z",
+      "lastChecked": "2027-01-02T07:30:18.267Z",
+      "lastChanged": "2027-01-02T07:33:13.207Z",
       "error": null,
-      "digest": "ソニーミュージックグループ一括の新卒採用。2026年12月10日に「新卒採用2028」特設サイトが公開され応募受付中（締切は未取得）。秋のITエンジニアインターンは締切済み。",
+      "digest": "ソニーミュージックグループ一括の28卒新卒採用を受付中。エントリー締切は2027年1月13日13:00。アニメ・ゲーム総合職コースがある。",
       "openings": [
         {
           "title": "ソニーミュージックグループ 新卒採用2028",
           "type": "newgrad",
           "roles": [
+            "planner",
+            "programmer",
             "other"
           ],
           "graduationYears": [
             2028
           ],
           "applyStart": "2026-12-10",
-          "deadline": "",
-          "period": "",
-          "format": "unknown",
-          "location": "",
-          "summary": "アニプレックスを含むソニーミュージックグループの28卒向け新卒採用。特設サイトが公開され応募受付中。締切は特設サイトで確認。",
-          "sourceUrl": "https://www.sme.co.jp/recruit/",
+          "deadline": "2027-01-13",
+          "period": "締切1/13 13:00。筆記1/23・24、面接2〜4月",
+          "format": "onsite",
+          "location": "東京ほか国内事業所",
+          "summary": "アニプレックスを含むグループの一括採用。アニメ・ゲーム総合職など3コースから1つ選び、ESと動画を提出。",
+          "sourceUrl": "https://graduate28.saiyo.sme.co.jp/recruit-info/",
           "flow": [
             {
               "kind": "entry",
-              "label": "エントリー（ESまたはSNS＋エントリームービー）"
+              "label": "エントリー（ES＋エントリームービー）"
             },
             {
               "kind": "es",
-              "label": "書類選考"
+              "label": "書類選考（1/20合否発表）"
             },
             {
               "kind": "test",
-              "label": "適性検査（対面）"
+              "label": "筆記試験"
             },
             {
               "kind": "interview",
-              "label": "一次面接"
+              "label": "一次面接（適性検査WEBも実施）"
             },
             {
               "kind": "interview",
@@ -23854,8 +24966,7 @@
               "label": "内々定"
             }
           ],
-          "flowSourceUrl": "https://graduate27.saiyo.sme.co.jp/recruit/",
-          "flowNote": "27卒の選考フロー",
+          "flowSourceUrl": "https://graduate28.saiyo.sme.co.jp/recruit-info/",
           "id": "db13d9bf7cda",
           "companyId": "aniplex",
           "firstSeen": "2026-12-11"
@@ -23869,9 +24980,9 @@
       "url": "https://www.sme.co.jp/recruit/",
       "enabled": true,
       "links": {
-        "newgrad": "https://graduate27.saiyo.sme.co.jp/",
+        "newgrad": "https://graduate28.saiyo.sme.co.jp/recruit-info/",
         "internship": "https://internship26sme.saiyo.sme.co.jp/",
-        "salary": "https://graduate27.saiyo.sme.co.jp/recruit/#:~:text=%E5%88%9D%E4%BB%BB%E7%B5%A6",
+        "salary": "https://graduate28.saiyo.sme.co.jp/recruit-info/",
         "philosophy": "https://www.sme.co.jp/sustainability/message/#:~:text=%E3%83%93%E3%82%B8%E3%83%A7%E3%83%B3"
       },
       "logo": "logos/aniplex.png",
@@ -23879,13 +24990,9 @@
         "東京"
       ],
       "site": "https://www.aniplex.co.jp/",
-      "previous": {
-        "text": "27卒の本選考は2025年12月にエントリー開始（2026年1月14日締切）",
-        "sourceUrl": "https://graduate27.saiyo.sme.co.jp/"
-      },
       "conditions": {
         "holidays": 130,
-        "sourceUrl": "https://graduate27.saiyo.sme.co.jp/recruit/"
+        "sourceUrl": "https://graduate28.saiyo.sme.co.jp/recruit-info/"
       }
     },
     {
@@ -25063,10 +26170,7 @@
       ],
       "url": "https://spark-group.jp/recruit/",
       "enabled": true,
-      "links": {
-        "newgrad": "https://spark-group.jp/recruit/287/",
-        "salary": "https://spark-group.jp/recruit/287/#:~:text=%E7%B5%A6%E4%B8%8E"
-      },
+      "links": {},
       "logo": "logos/spark-group.png",
       "locations": [
         "東京"
@@ -28841,11 +29945,34 @@
       "site": "https://siriusstudio.co.jp/"
     },
     {
-      "lastChecked": "2027-01-02T05:45:40.038Z",
-      "lastChanged": "2026-12-07T23:02:48.557Z",
+      "lastChecked": "2027-01-02T07:30:20.419Z",
+      "lastChanged": "2027-01-02T07:33:13.207Z",
       "error": null,
-      "digest": "",
-      "openings": [],
+      "digest": "卒業年の指定が無い新卒採用（シナリオ・サウンド・イラスト・プランナー・制作アシスタント）とインターンの募集ページがある。",
+      "openings": [
+        {
+          "title": "インターンシップ",
+          "type": "internship",
+          "roles": [
+            "planner",
+            "artist",
+            "other"
+          ],
+          "graduationYears": [
+            2028
+          ],
+          "applyStart": "",
+          "deadline": "",
+          "period": "週2日以上",
+          "format": "onsite",
+          "location": "東京都多摩市",
+          "summary": "制作現場で各職種の業務サポートを行うインターン。週2日以上、給与あり。卒業年の指定は無い。",
+          "sourceUrl": "https://c-gardens.com/careers/part-time",
+          "id": "20266b6cb202",
+          "companyId": "c-gardens",
+          "firstSeen": "2027-01-02"
+        }
+      ],
       "id": "c-gardens",
       "name": "C-Garden",
       "tags": [
@@ -28875,10 +30002,7 @@
       ],
       "url": "https://hrmos.co/pages/bokehgamestudio",
       "enabled": true,
-      "links": {
-        "newgrad": "https://hrmos.co/ats/about_newgrads/",
-        "salary": "https://hrmos.co/ats/about_newgrads/#:~:text=%E7%B5%A6%E4%B8%8E%E8%A8%88%E7%AE%97%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0"
-      },
+      "links": {},
       "logo": "logos/bokehgamestudio.png",
       "locations": [
         "東京"

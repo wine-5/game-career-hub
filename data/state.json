@@ -42,7 +42,7 @@
     "hash": "5b1fa6b293db02228e6bac37f4068c0675c76f65"
   },
   "applibot": {
-    "hash": "0052232673446242d44770e393a4222cd66f26f9"
+    "hash": "39da43cc481f17787b21aaef42d23b3afc758c47"
   },
   "aqua-star": {
     "hash": "b5099f7e33a2c52185d3b85cf5eaa01c4d94d0ab"
@@ -198,7 +198,7 @@
     "hash": "e5e100a16ab01bcd3978e71c15b84b25c8548e93"
   },
   "freestyles": {
-    "hash": "ebbf77023cb81da2bd77dd151b839b22ffebcc83"
+    "hash": "94ed7092174b91edcbff52fd208b6d2ec1335c08"
   },
   "furyu": {
     "hash": "9982cd34ced6e41ac306b050304d3371cbff68b5"
@@ -234,7 +234,7 @@
     "hash": "5ca485dec51d7f15adc066642f42495a38816315"
   },
   "geeplus": {
-    "hash": "512f9fa01971ce7cabca7cf7c49a22481f1bdfac"
+    "hash": "f163364c9cef51b9d9402a19adff94d09fc99305"
   },
   "geeq": {
     "hash": "3bd304382f112e2d87bede3053ef13ecb1cbf7b3"
@@ -264,7 +264,7 @@
     "hash": "a57f2b7838036f968d382a4263b6253ba9715d00"
   },
   "grenge": {
-    "hash": "0ab50b7af32c22813094929785622aa1a9102b40"
+    "hash": "1dfd2879aed6d24200fcf5ece127bb0e883cfdc1"
   },
   "gs2": {
     "hash": "1101bca6154b8a0c9fd032aa02c2693e7020b6f8"
@@ -366,7 +366,7 @@
     "hash": "76dee704ff2f66221b40e8b898465eda40dde189"
   },
   "konami": {
-    "hash": "fe8f52ca0b85d62a88602316fdd58c2d7898e786"
+    "hash": "f5144013214d8b5930a69101cf1ed046c7f1bbca"
   },
   "ksol": {
     "hash": "ba4c35cb1d23284d0ea2ce6ba13b5c08b802263a"
@@ -417,7 +417,7 @@
     "hash": "e0f19769d087539720a5d084ab2cf59e74e62c2f"
   },
   "mirrativ": {
-    "hash": "536ed56a57bb84a05655cd457090ec3824ab3b9c"
+    "hash": "70f1ece9bf36676b994ed403f564ffd06e4b239f"
   },
   "mixi": {
     "hash": "acbfef76ed46d0b8da0256c56e5867cf4a4c65b3"
@@ -444,7 +444,7 @@
     "hash": "7f6e8844e50d4928a0633a042bf9fc2f29362781"
   },
   "nhn-playart": {
-    "hash": "c09816e6ab05cd0860c2b6e72bfbbbdf45ca15c6"
+    "hash": "f9757283340cb6839d24cb32dcd7aae9433f7f14"
   },
   "nintendo": {
     "hash": "e3ffa5e708853276f2182e1965d33e860517d1a0"
@@ -477,7 +477,7 @@
     "hash": "abb1a0c95cec3539891e1e41d1a6cf0f27b86507"
   },
   "polygonmagic": {
-    "hash": "e315a713de897e46a767245ff79676584a24dd56"
+    "hash": "1618813b86bb9a3fbc83ad807100c0e6c54f2fc5"
   },
   "polyphony": {
     "hash": "6d58419d07ad3212e2e5d8d469e3d4f38e10793b"
@@ -498,7 +498,7 @@
     "hash": "bb99b0694eff3dc2d1bbd18c79c5cb82ebf966ea"
   },
   "qualiarts": {
-    "hash": "a474c6b4cea309f32e92cda3b68b2e8f74ddff7a"
+    "hash": "d92f0e295dbc269a2e782addf1eb1078add3bf9f"
   },
   "r-force": {
     "hash": "e1e0308a8bb9f08ccbd41c2642d8ae4d21367c1c"
@@ -579,7 +579,7 @@
     "hash": "733432a9b30ebe066192c384bfe39076d456a44e"
   },
   "sumzap": {
-    "hash": "e966a562d5f19d5d79629a5e57a548b80568bbb6"
+    "hash": "b43f2034822e5a45ef814e22fa7af8064f67a7a0"
   },
   "sun-denshi": {
     "hash": "a5290c76d31dfa928a2c3c94b9e8d8c99f508b97"
@@ -690,7 +690,7 @@
     "hash": "b8c1e41c9c6b052d13f3d471c5b78e571bbea4ef"
   },
   "aniplex": {
-    "hash": "598e8533a6ff5a8d758bc3510778977fc38ee054"
+    "hash": "ad0dedc0a2f61646ec31a9af90c694f2f80f169a"
   },
   "anycolor": {
     "hash": "59632bbbe7cd9d873168c220ac2ee373ead419ad"
@@ -996,6 +996,15 @@
     "hash": "5fc493002a21902e090c18a3ea712554b3757280"
   },
   "netmarble": {
-    "hash": "acf80f47dddd8a7c4e842dbb3889d43518bba080"
+    "hash": "d66322bc68ad5633cc6850b03954c813616e4f14"
+  },
+  "esmile-soltribe": {
+    "hash": "d1c88cf8c3f95c8a33d9173e38bbb97740a4035a"
+  },
+  "ilinx": {
+    "hash": "7a8fd83c5a40d6796d10734390ccc5f25f2eba50"
+  },
+  "infight": {
+    "hash": "44d3d0f6f9400cef7499deffad938af93dc0c3d2"
   }
 }

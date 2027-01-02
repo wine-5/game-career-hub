@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T05:52:33.912Z",
+  "updatedAt": "2027-01-02T07:30:49.529Z",
   "companies": {
     "8ing": [
       {
@@ -1668,7 +1668,7 @@
       {
         "name": "Unreal Engine",
         "kind": "engine",
-        "sourceUrl": "https://hrmos.co/pages/cyberagent-group/jobs/0000678"
+        "sourceUrl": "https://hrmos.co/pages/cyberagent-group/jobs/1936019283746394476583316"
       },
       {
         "name": "Unity",
@@ -1678,17 +1678,22 @@
       {
         "name": "C#",
         "kind": "lang",
-        "sourceUrl": "https://hrmos.co/pages/cyberagent-group/jobs/0000643"
+        "sourceUrl": "https://hrmos.co/pages/cyberagent-group/jobs/1936019283746394476583316"
       },
       {
         "name": "Python",
         "kind": "lang",
-        "sourceUrl": "https://hrmos.co/pages/cyberagent-group/jobs/2034180316537065476"
+        "sourceUrl": "https://hrmos.co/pages/cyberagent-group/jobs/1936019283746394476583316"
       },
       {
         "name": "Go",
         "kind": "lang",
         "sourceUrl": "https://hrmos.co/pages/cyberagent-group/jobs/2004419278284361751"
+      },
+      {
+        "name": "DirectX",
+        "kind": "gfx",
+        "sourceUrl": "https://hrmos.co/pages/cyberagent-group/jobs/1936019283746394476583316"
       }
     ],
     "raylinestudio": [
@@ -3503,6 +3508,149 @@
         "name": "C#",
         "kind": "lang",
         "sourceUrl": "https://fd.bandainamco.jp/recruit/"
+      }
+    ],
+    "applibot": [
+      {
+        "name": "Unity",
+        "kind": "engine",
+        "sourceUrl": "https://gameengineers.cyberagent.co.jp/"
+      }
+    ],
+    "ilinx": [
+      {
+        "name": "Unreal Engine",
+        "kind": "engine",
+        "sourceUrl": "https://www.ilinx.co.jp/recruit/requirements/new/51/"
+      },
+      {
+        "name": "Unity",
+        "kind": "engine",
+        "sourceUrl": "https://www.ilinx.co.jp/recruit/requirements/new/51/"
+      },
+      {
+        "name": "C++",
+        "kind": "lang",
+        "sourceUrl": "https://www.ilinx.co.jp/recruit/requirements/new/20/"
+      },
+      {
+        "name": "C#",
+        "kind": "lang",
+        "sourceUrl": "https://www.ilinx.co.jp/recruit/requirements/career/31/"
+      },
+      {
+        "name": "Python",
+        "kind": "lang",
+        "sourceUrl": "https://www.ilinx.co.jp/recruit/requirements/new/23/"
+      },
+      {
+        "name": "HLSL",
+        "kind": "gfx",
+        "sourceUrl": "https://www.ilinx.co.jp/recruit/requirements/career/31/"
+      },
+      {
+        "name": "GLSL",
+        "kind": "gfx",
+        "sourceUrl": "https://www.ilinx.co.jp/recruit/requirements/career/31/"
+      }
+    ],
+    "mirrativ": [
+      {
+        "name": "Unreal Engine",
+        "kind": "engine",
+        "sourceUrl": "https://hrmos.co/pages/mirrativ/jobs"
+      },
+      {
+        "name": "Unity",
+        "kind": "engine",
+        "sourceUrl": "https://hrmos.co/pages/mirrativ/jobs?jobType=INTN"
+      },
+      {
+        "name": "Godot",
+        "kind": "engine",
+        "sourceUrl": "https://hrmos.co/pages/mirrativ/jobs?jobType=INTN"
+      },
+      {
+        "name": "C#",
+        "kind": "lang",
+        "sourceUrl": "https://hrmos.co/pages/mirrativ/jobs?jobType=INTN"
+      },
+      {
+        "name": "TypeScript",
+        "kind": "lang",
+        "sourceUrl": "https://hrmos.co/pages/mirrativ/jobs?jobType=INTN"
+      },
+      {
+        "name": "JavaScript",
+        "kind": "lang",
+        "sourceUrl": "https://hrmos.co/privacypolicy/"
+      },
+      {
+        "name": "Kotlin",
+        "kind": "lang",
+        "sourceUrl": "https://hrmos.co/pages/mirrativ/jobs?jobType=INTN"
+      },
+      {
+        "name": "Swift",
+        "kind": "lang",
+        "sourceUrl": "https://hrmos.co/pages/mirrativ/jobs?jobType=INTN"
+      }
+    ],
+    "sumzap": [
+      {
+        "name": "Unreal Engine",
+        "kind": "engine",
+        "sourceUrl": "https://hrmos.co/pages/cyberagent-group/jobs"
+      },
+      {
+        "name": "Unity",
+        "kind": "engine",
+        "sourceUrl": "https://www.cyberagent.co.jp/careers/students/event/detail/id=33176"
+      },
+      {
+        "name": "C#",
+        "kind": "lang",
+        "sourceUrl": "https://hrmos.co/pages/cyberagent-group/jobs"
+      },
+      {
+        "name": "Python",
+        "kind": "lang",
+        "sourceUrl": "https://hrmos.co/pages/cyberagent-group/jobs"
+      },
+      {
+        "name": "TypeScript",
+        "kind": "lang",
+        "sourceUrl": "https://hrmos.co/pages/cyberagent-group/jobs"
+      },
+      {
+        "name": "JavaScript",
+        "kind": "lang",
+        "sourceUrl": "https://hrmos.co/pages/cyberagent-group/jobs"
+      },
+      {
+        "name": "Java",
+        "kind": "lang",
+        "sourceUrl": "https://hrmos.co/pages/cyberagent-group/jobs"
+      },
+      {
+        "name": "Kotlin",
+        "kind": "lang",
+        "sourceUrl": "https://hrmos.co/pages/cyberagent-group/jobs"
+      },
+      {
+        "name": "Swift",
+        "kind": "lang",
+        "sourceUrl": "https://hrmos.co/pages/cyberagent-group/jobs"
+      },
+      {
+        "name": "Go",
+        "kind": "lang",
+        "sourceUrl": "https://www.cyberagent.co.jp/careers/students/tech/internship/"
+      },
+      {
+        "name": "DirectX",
+        "kind": "gfx",
+        "sourceUrl": "https://hrmos.co/pages/cyberagent-group/jobs"
       }
     ]
   }
