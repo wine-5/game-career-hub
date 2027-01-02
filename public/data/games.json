@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T07:29:05.462Z",
+  "updatedAt": "2027-01-02T07:39:12.414Z",
   "companies": {
     "2011": {
       "games": [],
@@ -47177,6 +47177,14 @@
         }
       ],
       "checked": "2026-12-06"
+    },
+    "studiorisu": {
+      "games": [],
+      "checked": "2027-01-02"
+    },
+    "blazegames": {
+      "games": [],
+      "checked": "2027-01-02"
     }
   }
 }
